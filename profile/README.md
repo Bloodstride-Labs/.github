@@ -8,9 +8,11 @@
 
 ### [Maskstride](https://github.com/Bloodstride-Labs/maskstride)
 
-Segment images, clean masks, label connected regions and measure object overlap across frames. The Blood kernel packs binary masks into bits, skips regions that cannot intersect and returns pairwise IoU or Dice. Use it through NumPy, call Blood directly or try the WebAssembly example.
+Maskstride 0.3.0 adds video files, opt-in camera capture and contour detection. Process a frame, trace the outline of each object, and compare masks with IoU or Dice. Use the NumPy adapter, call Blood directly or [try your own video in the browser](https://maskstride.vercel.app/#vision).
 
-[Try it live](https://maskstride.vercel.app/#vision) · [Download v0.2.0](https://github.com/Bloodstride-Labs/maskstride/releases/tag/v0.2.0) · [Read the code](https://github.com/Bloodstride-Labs/maskstride/tree/main/native) · [Run the benchmarks](https://github.com/Bloodstride-Labs/maskstride/blob/main/BENCHMARKS.md)
+On one Windows laptop, Maskstride had lower median latency in 18 of 18 tested OpenCV workflows and lower p95 latency in 17. OpenCV led at p95 on binary thresholding. [Explore the measurements](https://maskstride.vercel.app/#bench).
+
+[Try it live](https://maskstride.vercel.app/#vision) · [Download v0.3.0](https://github.com/Bloodstride-Labs/maskstride/releases/tag/v0.3.0) · [Read the code](https://github.com/Bloodstride-Labs/maskstride/tree/main/native) · [Run the benchmarks](https://github.com/Bloodstride-Labs/maskstride/blob/main/BENCHMARKS.md)
 
 ## Projects open for exploration
 
