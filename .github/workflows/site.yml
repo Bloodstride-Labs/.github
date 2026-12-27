@@ -11,6 +11,13 @@ jobs:
           test -s profile/README.md
           test -s PROJECTS.md
           node --check site/flare.js
+          node tests/contribute.cjs
+          for project in runmask peakstride; do
+            node --check "site/$project/demo.mjs"
+            node --check "site/$project/$project.mjs"
+            test -s "site/$project/$project.wasm"
+            grep -Fq "github.com/Bloodstride-Labs/$project" profile/README.md
+          done
           for f in index.html logo.png icon.png space.woff2 brand.css FONT-LICENSE.txt; do test -s "site/$f"; done
           for project in maskstride framegate windowjoin pulse-asgi; do
             grep -Fq "github.com/Bloodstride-Labs/$project" profile/README.md

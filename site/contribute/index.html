@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Start contributing · Bloodstride Labs</title>
-<meta name="description" content="Browse first contributions in Python, browser code, tests and documentation across four Bloodstride Labs projects.">
+<meta name="description" content="Browse first contributions in Python, browser code, tests and documentation across six Bloodstride Labs projects.">
 <meta name="theme-color" content="#0d090b">
 <link rel="canonical" href="https://bloodstride-labs.vercel.app/contribute/">
 <link rel="icon" href="/icon.png">
@@ -25,8 +25,8 @@
     <a href="#setup">How to set up and send a PR ↓</a>
   </div>
   <div id="filters" hidden>
-    <label>Project<select id="project"><option value="">All projects</option><option value="maskstride">Maskstride</option><option value="framegate">Framegate</option><option value="windowjoin">Windowjoin</option><option value="pulse-asgi">Pulse ASGI</option></select></label>
-    <label>Skill<select id="kind"><option value="">All skills</option><option value="Browser">Browser · HTML &amp; JS</option><option value="Python">Python</option><option value="Tests">Testing</option><option value="Docs">Documentation</option></select></label>
+    <label>Project<select id="project"><option value="">All projects</option><option value="maskstride">Maskstride</option><option value="framegate">Framegate</option><option value="windowjoin">Windowjoin</option><option value="pulse-asgi">Pulse ASGI</option><option value="runmask">Runmask</option><option value="peakstride">Peakstride</option></select></label>
+    <label>Skill<select id="kind"><option value="">All skills</option><option value="Browser">Browser · HTML &amp; JS</option><option value="Python">Python</option><option value="Blood">Blood</option><option value="Tests">Testing</option><option value="Docs">Documentation</option></select></label>
     <label>Difficulty<select id="level"><option value="">All levels</option><option>Starter</option><option>Intermediate</option></select></label>
     <button type="button" id="clear">Reset filters</button>
   </div>
@@ -162,14 +162,79 @@
       </li>
     </ul>
   </section>
+  <section class="group" data-project="runmask" aria-labelledby="runmask">
+    <div class="group-top">
+      <h2 id="runmask"><img alt="" width="36" height="36" src="/runmask/mark.svg">Runmask</h2>
+      <div><a href="https://github.com/Bloodstride-Labs/runmask/blob/main/CONTRIBUTING.md">Setup guide ↗</a><a href="https://github.com/Bloodstride-Labs/runmask/discussions/5">Ask a question ↗</a></div>
+    </div>
+    <ul>
+      <li data-kind="Docs" data-level="Starter" data-issue="2">
+        <a href="https://github.com/Bloodstride-Labs/runmask/issues/2">
+          <small><span>#2 · Docs</span>Starter</small>
+          <strong>Explain column-first runs <span aria-hidden="true">↗</span></strong>
+          <p>Draw the six-pixel example and check its counts.</p>
+          <b>Diagrams · Node.js</b>
+        </a>
+      </li>
+      <li data-kind="Browser" data-level="Starter" data-issue="3">
+        <a href="https://github.com/Bloodstride-Labs/runmask/issues/3">
+          <small><span>#3 · Browser</span>Starter</small>
+          <strong>Center the second mask <span aria-hidden="true">↗</span></strong>
+          <p>Add a button to reset the offset while keeping the chosen shape.</p>
+          <b>JavaScript · HTML</b>
+        </a>
+      </li>
+      <li data-kind="Tests Blood" data-level="Intermediate" data-issue="4">
+        <a href="https://github.com/Bloodstride-Labs/runmask/issues/4">
+          <small><span>#4 · Tests</span>Intermediate</small>
+          <strong>Protect the overlap counters <span aria-hidden="true">↗</span></strong>
+          <p>Test invalid runs and undersized outputs with sentinel values.</p>
+          <b>Blood</b>
+        </a>
+      </li>
+    </ul>
+  </section>
+  <section class="group" data-project="peakstride" aria-labelledby="peakstride">
+    <div class="group-top">
+      <h2 id="peakstride"><img alt="" width="36" height="36" src="/peakstride/mark.svg">Peakstride</h2>
+      <div><a href="https://github.com/Bloodstride-Labs/peakstride/blob/main/CONTRIBUTING.md">Setup guide ↗</a><a href="https://github.com/Bloodstride-Labs/peakstride/discussions/5">Ask a question ↗</a></div>
+    </div>
+    <ul>
+      <li data-kind="Docs" data-level="Starter" data-issue="2">
+        <a href="https://github.com/Bloodstride-Labs/peakstride/issues/2">
+          <small><span>#2 · Docs</span>Starter</small>
+          <strong>Explain RMS for a short final window <span aria-hidden="true">↗</span></strong>
+          <p>Show why sample counts matter with a three-sample example.</p>
+          <b>Audio · Node.js</b>
+        </a>
+      </li>
+      <li data-kind="Browser" data-level="Starter" data-issue="3">
+        <a href="https://github.com/Bloodstride-Labs/peakstride/issues/3">
+          <small><span>#3 · Browser</span>Starter</small>
+          <strong>Add an isolated negative impulse <span aria-hidden="true">↗</span></strong>
+          <p>Make a single peak visible at every zoom level.</p>
+          <b>JavaScript · HTML</b>
+        </a>
+      </li>
+      <li data-kind="Tests Blood" data-level="Intermediate" data-issue="4">
+        <a href="https://github.com/Bloodstride-Labs/peakstride/issues/4">
+          <small><span>#4 · Tests</span>Intermediate</small>
+          <strong>Reject conflicting stereo counts <span aria-hidden="true">↗</span></strong>
+          <p>Test a pair of summary records with mismatched counts.</p>
+          <b>Blood</b>
+        </a>
+      </li>
+    </ul>
+  </section>
   </div>
   <section class="slice" id="setup">
     <div class="tag">From a fork to a pull request</div>
     <h2>Your first change</h2>
     <ol>
       <li><h3>Choose your setup</h3><p>Starter tasks use a browser, a release wheel or the bundled WebAssembly module. Intermediate tasks may need a local build or extra test dependencies. Check the project’s setup guide.</p></li>
-      <li><h3>Run the example</h3><p>Fork the repo, clone your fork and branch from the default branch. For a browser task, run this from the repo root and open <a href="http://127.0.0.1:8000/">localhost on port 8000</a>.</p>
-        <pre><code>python -m http.server 8000 --bind 127.0.0.1 --directory site</code></pre></li>
+      <li><h3>Run the example</h3><p>Fork the repo, clone your fork and branch from the default branch. For a browser task, use <code>web</code> for Runmask and Peakstride, or <code>site</code> for the other projects. Run the matching command from the repo root and open <a href="http://127.0.0.1:8000/">localhost on port 8000</a>.</p>
+        <pre><code>python -m http.server 8000 --bind 127.0.0.1 --directory site
+python -m http.server 8000 --bind 127.0.0.1 --directory web</code></pre></li>
       <li><h3>Share the result</h3><p>Run the checks listed in the issue. Open a focused pull request, link the issue and describe what you tested. If you get stuck, ask in the project’s welcome discussion with a small example.</p></li>
     </ol>
   </section>

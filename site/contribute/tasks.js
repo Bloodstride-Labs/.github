@@ -16,7 +16,7 @@
       for (const task of group.querySelectorAll('[data-issue]')) {
         const data = task.dataset
         task.hidden = !match || data.unavailable === 'yes' ||
-          (kind.value !== '' && kind.value !== data.kind) ||
+          (kind.value !== '' && !data.kind.split(' ').includes(kind.value)) ||
           (level.value !== '' && level.value !== data.level)
         if (!task.hidden) visible++
       }
