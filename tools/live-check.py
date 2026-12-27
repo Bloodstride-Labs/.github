@@ -9,6 +9,10 @@ import urllib.request
 
 LABS = 'https://bloodstride-labs.vercel.app'
 PAGES = {
+    'csvstride': (LABS+'/csvstride', ['Csvstride','Delimited data','Setup'], 'csvstride.wasm'),
+    'jsonstride': (LABS+'/jsonstride', ['Jsonstride','JSON tools','Setup'], 'jsonstride.wasm'),
+    'textstride': (LABS+'/textstride', ['Textstride','Fuzzy search','Setup'], 'textstride.wasm'),
+    'forgestride': (LABS+'/forgestride', ['Forgestride','GitHub REST SDK','Setup'], 'forgestride.wasm'),
     'sheetstride': (LABS+'/sheetstride', ['Sheetstride','Excel tables','Setup'], 'sheetstride.wasm'),
     'docstride': (LABS+'/docstride', ['Docstride','Word reports','Setup'], 'docstride.wasm'),
     'pagestride': (LABS+'/pagestride', ['Pagestride','PDF generation','Setup'], 'pagestride.wasm'),
