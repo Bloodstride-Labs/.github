@@ -1,0 +1,34 @@
+<p align="center"><img src="https://raw.githubusercontent.com/Bloodstride-Labs/maskstride/main/site/logo.png" width="96" alt="Bloodstride Labs"></p>
+
+<h1 align="center">Bloodstride Labs</h1>
+
+<p align="center">Open-source libraries in <a href="https://github.com/anomalyco/blood">Blood</a> for computer vision and data processing.</p>
+
+<p align="center"><a href="https://github.com/Bloodstride-Labs/maskstride">Maskstride</a> · <a href="https://github.com/Bloodstride-Labs/maskstride/blob/main/BENCHMARKS.md">Benchmarks</a> · <a href="https://github.com/Bloodstride-Labs/.github/blob/main/PROJECTS.md">Project briefs</a></p>
+
+## Available now
+
+### [Maskstride](https://github.com/Bloodstride-Labs/maskstride)
+
+Compare object silhouettes across frames or score predicted masks against labeled examples. The Blood kernel packs binary masks into bits, skips regions that cannot intersect and returns pairwise IoU or Dice. Use it through NumPy, call Blood directly or try the WebAssembly example.
+
+[Download v0.1.0](https://github.com/Bloodstride-Labs/maskstride/releases/tag/v0.1.0) · [Read the code](https://github.com/Bloodstride-Labs/maskstride/tree/main/native) · [Run the benchmarks](https://github.com/Bloodstride-Labs/maskstride/blob/main/BENCHMARKS.md)
+
+## Projects open for exploration
+
+These are independent proposals. Each brief includes input shapes, difficult cases and existing implementations to measure against.
+
+| Area | Briefs |
+| --- | --- |
+| Computer vision | Framegate for detecting changed regions · Runmask for mask interchange |
+| Tabular data | Windowjoin for as-of joins · Spancheck for column validation |
+| Machine learning | Ranktile for batched top-k · Tokenbatch for variable-length inputs |
+| Streaming | Tracefold for latency summaries · Wavebins for audio previews |
+
+[Read all eight briefs and copy the parallel work prompts](https://github.com/Bloodstride-Labs/.github/blob/main/PROJECTS.md)
+
+## Work with us
+
+[Open a proposal](https://github.com/Bloodstride-Labs/.github/issues/new) with a real workload and a small input that demonstrates it. For an existing brief, check the issues for an owner first. Keep each library independent and write its core in Blood. For comparisons use existing releases of established tools, verify the outputs, then share timings and failures.
+
+Founded by [Harshit Gupta](https://github.com/harshitgupta31415). Bloodstride Labs is an independent community organization.
