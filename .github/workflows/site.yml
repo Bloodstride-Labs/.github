@@ -15,6 +15,7 @@ jobs:
           grep -Fq "github.com/Bloodstride-Labs/bloodframe" profile/README.md
           node --check site/flare.js
           node tests/contribute.cjs
+          node tests/directory.cjs
           for project in csvstride jsonstride textstride forgestride runmask peakstride sheetstride pagestride docstride mathstride; do
             node --check "site/$project/demo.mjs"
             node --check "site/$project/$project.mjs"
