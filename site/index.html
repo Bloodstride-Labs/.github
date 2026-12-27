@@ -4,144 +4,208 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Bloodstride Labs — Open-source tools written in Blood</title>
 <meta name="theme-color" content="#0d090b">
-<meta name="description" content="Explore 15 projects for GitHub, CSV, JSON, text, documents, data analysis and media.">
+<meta name="description" content="Explore 15 open-source Blood projects for GitHub, data, documents, web services, vision and audio. Find demos, source code and contributor tasks.">
 <meta property="og:image" content="https://bloodstride-labs.vercel.app/logo.png"><link rel="canonical" href="https://bloodstride-labs.vercel.app/">
-<meta property="og:title" content="Bloodstride Labs"><meta property="og:description" content="Open-source software for images, video, audio, time series and Python web services.">
+<meta property="og:title" content="Bloodstride Labs"><meta property="og:description" content="Explore 15 open-source Blood projects for GitHub, data, documents, web services, vision and audio.">
 <link rel="icon" href="./icon.png"><link rel="preload" href="./space.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="./brand.css">
-<script defer src="./github-stars.js"></script>
-<link rel="stylesheet" href="./family.css"><script defer src="./family.js"></script>
+<link rel="stylesheet" href="./directory.css">
+<script defer src="./project-stars.js"></script>
+<script defer src="./directory.js"></script>
 </head>
 <body data-view="lab">
-<div class="family" role="navigation" aria-label="Bloodstride projects">
-<a href="https://bloodstride-labs.vercel.app/"><svg aria-hidden="true" viewBox="0 0 20 26"><path fill="#ff4d37" d="M10 0C8 6 1 11 1 17a9 9 0 0018 0C19 11 12 6 10 0Z"/><path fill="#8a0c1c" d="M10 9v15c9-2 8-8 0-15Z"/></svg>Bloodstride Labs</a>
-<a href="https://bloodstride-labs.vercel.app/#measurements">Compare</a><a href="https://bloodstride-labs.vercel.app/contribute">Contribute</a>
-<select aria-label="Switch project"><option value="https://bloodstride-labs.vercel.app/#projects">All projects</option><option value="https://maskstride.vercel.app/" >Maskstride</option><option value="https://framegate.vercel.app/" >Framegate</option><option value="https://windowjoin.vercel.app/" >Windowjoin</option><option value="https://pulse-asgi.vercel.app/" >Pulse ASGI</option><option value="https://runmask.vercel.app" >Runmask</option><option value="https://peakstride-two.vercel.app" >Peakstride</option><option value="https://bloodstride-labs.vercel.app/bloodframe">Bloodframe</option><option value="https://bloodstride-labs.vercel.app/sheetstride">Sheetstride</option><option value="https://bloodstride-labs.vercel.app/docstride">Docstride</option><option value="https://bloodstride-labs.vercel.app/pagestride">Pagestride</option><option value="https://bloodstride-labs.vercel.app/mathstride">Mathstride</option><option value="https://bloodstride-labs.vercel.app/csvstride">Csvstride</option><option value="https://bloodstride-labs.vercel.app/jsonstride">Jsonstride</option><option value="https://bloodstride-labs.vercel.app/textstride">Textstride</option><option value="https://bloodstride-labs.vercel.app/forgestride">Forgestride</option></select></div>
-<header><div class="wrap bar"><a class="brand" href="#"><img src="./logo.png" width="40" height="40" alt="">Bloodstride Labs</a>
-<nav><a href="#projects">Projects</a><a href="#measurements">Benchmarks</a><a href="#research">Roadmap</a><a href="#contribute">Contribute</a><a class="gh" href="https://github.com/Bloodstride-Labs">Follow on GitHub ↗</a></nav></div></header>
+<header><div class="wrap bar">
+  <a class="brand" href="#"><img src="./logo.png" width="40" height="40" alt="">Bloodstride Labs</a>
+  <nav aria-label="Main">
+    <a href="#projects">Projects</a>
+    <a href="#measurements">Benchmarks</a>
+    <a href="/contribute">Contribute</a>
+    <a class="gh" href="https://github.com/Bloodstride-Labs">GitHub ↗</a>
+  </nav>
+</div></header>
 <main>
-<div class="top"><div class="wrap"><div class="pitch">
-<div class="tag"><i></i>Independent · Open source</div>
-<h1>Open-source<br>tools in <em>Blood.</em></h1>
-<p class="lead">Build with the GitHub REST SDK, parse CSV, query JSON or match text. Explore 15 projects with interactive examples and source code.</p>
-<div class="calls"><a href="/forgestride">GitHub SDK ↗</a><a href="#projects">Projects ↓</a><a href="#contribute">Start contributing ↓</a></div></div>
-<canvas id="flare" aria-hidden="true"></canvas><button type="button" id="motion" aria-label="Pause motion">Ⅱ Pause motion</button>
-</div></div>
-<div class="wrap">
-<section class="slice" id="projects">
-<div class="tag">01 &nbsp; / &nbsp; Project directory</div>
-<h2>Choose a project.</h2>
-<div class="projectGrid">
-<article class="project" id="csvstride">
-<div class="projectMeta"><img src="/csvstride/mark.svg" alt="" width="50" height="50"><a href="https://github.com/Bloodstride-Labs/csvstride/tree/main/native">Source ↗</a></div>
-<div class="tag">Delimited data</div><h3><a href="/csvstride">Csvstride</a></h3>
-<p>Parse quoted CSV, TSV and pipe-delimited tables without losing embedded newlines or leading zeros.</p><div class="projectLinks"><a href="/csvstride">Parse rows ↗</a><a class="github-star" data-star-repo="Bloodstride-Labs/csvstride" href="https://github.com/Bloodstride-Labs/csvstride" aria-label="Star csvstride on GitHub" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.9L12 18l-6.2 3.1L7 14.2 2 9.3l6.9-1Z"/></svg>Star<small class="star-extra">on GitHub</small><span class="star-count" hidden></span></a></div>
-</article>
-<article class="project" id="jsonstride">
-<div class="projectMeta"><img src="/jsonstride/mark.svg" alt="" width="50" height="50"><a href="https://github.com/Bloodstride-Labs/jsonstride/tree/main/native">Source ↗</a></div>
-<div class="tag">JSON tools</div><h3><a href="/jsonstride">Jsonstride</a></h3>
-<p>Select nested values with JSON Pointer and compact JSON without rounding large identifiers.</p><div class="projectLinks"><a href="/jsonstride">Select JSON ↗</a><a class="github-star" data-star-repo="Bloodstride-Labs/jsonstride" href="https://github.com/Bloodstride-Labs/jsonstride" aria-label="Star jsonstride on GitHub" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.9L12 18l-6.2 3.1L7 14.2 2 9.3l6.9-1Z"/></svg>Star<small class="star-extra">on GitHub</small><span class="star-count" hidden></span></a></div>
-</article>
-<article class="project" id="textstride">
-<div class="projectMeta"><img src="/textstride/mark.svg" alt="" width="50" height="50"><a href="https://github.com/Bloodstride-Labs/textstride/tree/main/native">Source ↗</a></div>
-<div class="tag">Fuzzy search</div><h3><a href="/textstride">Textstride</a></h3>
-<p>Match misspelled labels using Unicode edit distance, a distance cutoff and stable ranking.</p><div class="projectLinks"><a href="/textstride">Rank labels ↗</a><a class="github-star" data-star-repo="Bloodstride-Labs/textstride" href="https://github.com/Bloodstride-Labs/textstride" aria-label="Star textstride on GitHub" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.9L12 18l-6.2 3.1L7 14.2 2 9.3l6.9-1Z"/></svg>Star<small class="star-extra">on GitHub</small><span class="star-count" hidden></span></a></div>
-</article>
-<article class="project" id="forgestride">
-<div class="projectMeta"><img src="/forgestride/mark.svg" alt="" width="50" height="50"><a href="https://github.com/Bloodstride-Labs/forgestride/tree/main/native">Source ↗</a></div>
-<div class="tag">GitHub REST SDK</div><h3><a href="/forgestride">Forgestride</a></h3>
-<p>Use GitHub repositories, issues, pull requests, releases and commits from Node, TypeScript, Python or a browser.</p><div class="projectLinks"><a href="/forgestride">Open SDK ↗</a><a class="github-star" data-star-repo="Bloodstride-Labs/forgestride" href="https://github.com/Bloodstride-Labs/forgestride" aria-label="Star forgestride on GitHub" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.9L12 18l-6.2 3.1L7 14.2 2 9.3l6.9-1Z"/></svg>Star<small class="star-extra">on GitHub</small><span class="star-count" hidden></span></a></div>
-</article>
-
-<article class="project" id="sheetstride">
-<div class="projectMeta"><img src="/sheetstride/mark.svg" alt="" width="50" height="50"><a href="https://github.com/Bloodstride-Labs/sheetstride/tree/main/native">Source ↗</a></div>
-<div class="tag">Excel tables</div><h3><a href="/sheetstride">Sheetstride</a></h3>
-<p>Turn tab-separated rows into an Excel workbook with filters, frozen headers and typed numbers.</p><div class="projectLinks"><a href="/sheetstride">Try XLSX export ↗</a><a class="github-star" data-star-repo="Bloodstride-Labs/sheetstride" href="https://github.com/Bloodstride-Labs/sheetstride" aria-label="Star sheetstride on GitHub" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.9L12 18l-6.2 3.1L7 14.2 2 9.3l6.9-1Z"/></svg>Star<small class="star-extra">on GitHub</small><span class="star-count" hidden></span></a></div>
-</article>
-<article class="project" id="docstride">
-<div class="projectMeta"><img src="/docstride/mark.svg" alt="" width="50" height="50"><a href="https://github.com/Bloodstride-Labs/docstride/tree/main/native">Source ↗</a></div>
-<div class="tag">Word reports</div><h3><a href="/docstride">Docstride</a></h3>
-<p>Write editable Word documents with headings, tables and page breaks from plain text.</p><div class="projectLinks"><a href="/docstride">Try DOCX export ↗</a><a class="github-star" data-star-repo="Bloodstride-Labs/docstride" href="https://github.com/Bloodstride-Labs/docstride" aria-label="Star docstride on GitHub" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.9L12 18l-6.2 3.1L7 14.2 2 9.3l6.9-1Z"/></svg>Star<small class="star-extra">on GitHub</small><span class="star-count" hidden></span></a></div>
-</article>
-<article class="project" id="pagestride">
-<div class="projectMeta"><img src="/pagestride/mark.svg" alt="" width="50" height="50"><a href="https://github.com/Bloodstride-Labs/pagestride/tree/main/native">Source ↗</a></div>
-<div class="tag">PDF generation</div><h3><a href="/pagestride">Pagestride</a></h3>
-<p>Create paginated A4 PDFs with wrapped text, section headings and page numbers.</p><div class="projectLinks"><a href="/pagestride">Try PDF export ↗</a><a class="github-star" data-star-repo="Bloodstride-Labs/pagestride" href="https://github.com/Bloodstride-Labs/pagestride" aria-label="Star pagestride on GitHub" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.9L12 18l-6.2 3.1L7 14.2 2 9.3l6.9-1Z"/></svg>Star<small class="star-extra">on GitHub</small><span class="star-count" hidden></span></a></div>
-</article>
-<article class="project" id="mathstride">
-<div class="projectMeta"><img src="/mathstride/mark.svg" alt="" width="50" height="50"><a href="https://github.com/Bloodstride-Labs/mathstride/tree/main/native">Source ↗</a></div>
-<div class="tag">Numerical computing</div><h3><a href="/mathstride">Mathstride</a></h3>
-<p>Summarize numeric data, fit a line and multiply rectangular matrices in double precision.</p><div class="projectLinks"><a href="/mathstride">Explore the calculator ↗</a><a class="github-star" data-star-repo="Bloodstride-Labs/mathstride" href="https://github.com/Bloodstride-Labs/mathstride" aria-label="Star mathstride on GitHub" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.9L12 18l-6.2 3.1L7 14.2 2 9.3l6.9-1Z"/></svg>Star<small class="star-extra">on GitHub</small><span class="star-count" hidden></span></a></div>
-</article>
-
-<article class="project" id="maskstride">
-<div class="projectMeta"><img src="./maskstride.png" alt="" width="50" height="50"><a href="https://github.com/Bloodstride-Labs/maskstride/releases/tag/v0.3.0">v0.3.0 ↗</a></div>
-<div class="tag">Computer vision</div><h3><a href="https://maskstride.vercel.app/">Maskstride</a></h3>
-<p>Segment photos and video, trace object outlines and holes, and compare masks with IoU or Dice.</p><div class="projectLinks"><a href="https://maskstride.vercel.app/#vision">Try the image lab ↗</a><a class="github-star" data-star-repo="Bloodstride-Labs/maskstride" href="https://github.com/Bloodstride-Labs/maskstride" aria-label="Star maskstride on GitHub" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.9L12 18l-6.2 3.1L7 14.2 2 9.3l6.9-1Z"/></svg>Star<small class="star-extra">on GitHub</small><span class="star-count" hidden></span></a></div>
-</article>
-<article class="project" id="framegate">
-<div class="projectMeta"><img src="./framegate.svg" alt="" width="50" height="50"><a href="https://github.com/Bloodstride-Labs/framegate/releases/tag/v0.1.5">v0.1.5 ↗</a></div>
-<div class="tag">Video processing</div><h3><a href="https://framegate.vercel.app/">Framegate</a></h3>
-<p>Count changed pixels between frames and find the bounds of the motion in one pass. Inspect a tile grid for local changes.</p><div class="projectLinks"><a href="https://framegate.vercel.app/">Explore Framegate ↗</a><a class="github-star" data-star-repo="Bloodstride-Labs/framegate" href="https://github.com/Bloodstride-Labs/framegate" aria-label="Star framegate on GitHub" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.9L12 18l-6.2 3.1L7 14.2 2 9.3l6.9-1Z"/></svg>Star<small class="star-extra">on GitHub</small><span class="star-count" hidden></span></a></div>
-</article>
-<article class="project" id="windowjoin">
-<div class="projectMeta"><img src="./windowjoin.svg" alt="" width="50" height="50"><a href="https://github.com/Bloodstride-Labs/windowjoin/releases/tag/v0.6.0">v0.6.0 ↗</a></div>
-<div class="tag">Time series</div><h3><a href="https://windowjoin.vercel.app/">Windowjoin</a></h3>
-<p>Build a grouped index once and reuse it across batches. Match events to earlier, later or nearest readings with NumPy or Arrow.</p><div class="projectLinks"><a href="https://windowjoin.vercel.app/#lookup">Try a lookup ↗</a><a class="github-star" data-star-repo="Bloodstride-Labs/windowjoin" href="https://github.com/Bloodstride-Labs/windowjoin" aria-label="Star windowjoin on GitHub" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.9L12 18l-6.2 3.1L7 14.2 2 9.3l6.9-1Z"/></svg>Star<small class="star-extra">on GitHub</small><span class="star-count" hidden></span></a></div>
-</article>
-<article class="project" id="pulse-asgi">
-<div class="projectMeta"><img src="./pulse-asgi.svg" alt="" width="50" height="50"><a href="https://github.com/Bloodstride-Labs/pulse-asgi/releases/tag/v0.1.0a5">Alpha · v0.1.0a5 ↗</a></div>
-<div class="tag">Python server</div><h3><a href="https://pulse-asgi.vercel.app/">Pulse ASGI</a></h3>
-<p>Serve FastAPI and Starlette applications over HTTP/1.1 and WebSockets. This experimental alpha targets Linux x86-64.</p><div class="projectLinks"><a href="https://pulse-asgi.vercel.app/">Explore Pulse ↗</a><a class="github-star" data-star-repo="Bloodstride-Labs/pulse-asgi" href="https://github.com/Bloodstride-Labs/pulse-asgi" aria-label="Star pulse-asgi on GitHub" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.9L12 18l-6.2 3.1L7 14.2 2 9.3l6.9-1Z"/></svg>Star<small class="star-extra">on GitHub</small><span class="star-count" hidden></span></a></div>
-</article>
-<article class="project" id="runmask">
-<div class="projectMeta"><img src="/runmask/mark.svg" alt="" width="50" height="50"><a href="https://github.com/Bloodstride-Labs/runmask/tree/main/native">Source ↗</a></div>
-<div class="tag">Mask encoding</div><h3><a href="https://runmask.vercel.app">Runmask</a></h3>
-<p>Read COCO segmentation masks, convert between pixels and runs, and measure area, bounding boxes and overlap.</p><div class="projectLinks"><a href="https://runmask.vercel.app">Inspect a mask ↗</a><a class="github-star" data-star-repo="Bloodstride-Labs/runmask" href="https://github.com/Bloodstride-Labs/runmask" aria-label="Star runmask on GitHub" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.9L12 18l-6.2 3.1L7 14.2 2 9.3l6.9-1Z"/></svg>Star<small class="star-extra">on GitHub</small><span class="star-count" hidden></span></a></div>
-</article>
-<article class="project" id="bloodframe">
-<div class="projectMeta"><img src="/bloodframe/mark.svg" alt="" width="50" height="50"><a href="https://github.com/Bloodstride-Labs/bloodframe/tree/main/native">Source ↗</a></div>
-<div class="tag">Columnar analytics</div><h3><a href="https://bloodframe.vercel.app">Bloodframe</a></h3>
-<p>Filter nullable columns, group integer values and compute rolling statistics. The query engine is experimental.</p><div class="projectLinks"><a href="https://bloodframe.vercel.app">Query a table ↗</a><a class="github-star" data-star-repo="Bloodstride-Labs/bloodframe" href="https://github.com/Bloodstride-Labs/bloodframe" aria-label="Star bloodframe on GitHub" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.9L12 18l-6.2 3.1L7 14.2 2 9.3l6.9-1Z"/></svg>Star<small class="star-extra">on GitHub</small><span class="star-count" hidden></span></a></div>
-</article>
-<article class="project" id="peakstride">
-<div class="projectMeta"><img src="/peakstride/mark.svg" alt="" width="50" height="50"><a href="https://github.com/Bloodstride-Labs/peakstride/tree/main/native">Source ↗</a></div>
-<div class="tag">Audio waveforms</div><h3><a href="https://peakstride-two.vercel.app">Peakstride</a></h3>
-<p>Summarize multichannel PCM16 samples. Merge waveform windows while preserving peaks, energy and exact sample counts.</p><div class="projectLinks"><a href="https://peakstride-two.vercel.app">Explore waveforms ↗</a><a class="github-star" data-star-repo="Bloodstride-Labs/peakstride" href="https://github.com/Bloodstride-Labs/peakstride" aria-label="Star peakstride on GitHub" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.9L12 18l-6.2 3.1L7 14.2 2 9.3l6.9-1Z"/></svg>Star<small class="star-extra">on GitHub</small><span class="star-count" hidden></span></a></div>
-</article>
-</div></section>
-<section class="slice feature" id="contribute" aria-labelledby="start-heading">
-  <div>
-    <div class="tag">02 &nbsp; / &nbsp; Community</div>
-    <h2 id="start-heading">Start contributing</h2>
-    <p class="detail">Improve a report preview, test a numeric edge case or write a runnable example. You can start with the tools you already know.</p>
-    <div class="calls"><a href="/contribute/">Find a first task →</a><a href="https://github.com/issues?q=org%3ABloodstride-Labs%20is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22%20no%3Aassignee">Open issues ↗</a></div>
+  <div class="top"><div class="wrap"><div class="pitch">
+    <div class="tag"><i></i>Bloodstride Labs · 15 projects</div>
+    <h1>Open-source<br>tools in <em>Blood.</em></h1>
+    <p class="lead">Work with data, documents, media and web APIs. Try a library in your browser or pick a task on GitHub.</p>
+    <div class="calls"><a href="#projects">Explore projects ↓</a><a href="/contribute">Start contributing →</a></div>
   </div>
-  <div class="paths" aria-label="First tasks by project">
-<a href="/contribute/?project=csvstride"><img width="32" height="32" alt="" src="/csvstride/mark.svg"><span>Csvstride<small>Delimited data, browser examples and tests</small></span><b aria-hidden="true">→</b></a>
-<a href="/contribute/?project=jsonstride"><img width="32" height="32" alt="" src="/jsonstride/mark.svg"><span>Jsonstride<small>JSON tools, browser examples and tests</small></span><b aria-hidden="true">→</b></a>
-<a href="/contribute/?project=textstride"><img width="32" height="32" alt="" src="/textstride/mark.svg"><span>Textstride<small>Fuzzy search, browser examples and tests</small></span><b aria-hidden="true">→</b></a>
-<a href="/contribute/?project=forgestride"><img width="32" height="32" alt="" src="/forgestride/mark.svg"><span>Forgestride<small>GitHub REST SDK, browser examples and tests</small></span><b aria-hidden="true">→</b></a>
-
-<a href="/contribute/?project=sheetstride"><img width="32" height="32" alt="" src="/sheetstride/mark.svg"><span>Sheetstride<small>Excel tables, browser examples and tests</small></span><b aria-hidden="true">→</b></a>
-<a href="/contribute/?project=docstride"><img width="32" height="32" alt="" src="/docstride/mark.svg"><span>Docstride<small>Word reports, browser examples and tests</small></span><b aria-hidden="true">→</b></a>
-<a href="/contribute/?project=pagestride"><img width="32" height="32" alt="" src="/pagestride/mark.svg"><span>Pagestride<small>PDF generation, browser examples and tests</small></span><b aria-hidden="true">→</b></a>
-<a href="/contribute/?project=mathstride"><img width="32" height="32" alt="" src="/mathstride/mark.svg"><span>Mathstride<small>Numerical computing, browser examples and tests</small></span><b aria-hidden="true">→</b></a>
-
-    <a href="/contribute/?project=maskstride"><img width="32" height="32" alt="" src="./maskstride.png"><span>Maskstride<small>NumPy, Python and browser APIs</small></span><b aria-hidden="true">→</b></a>
-<a href="/contribute/?project=framegate"><img width="32" height="32" alt="" src="./framegate.svg"><span>Framegate<small>Python, JavaScript and WebAssembly</small></span><b aria-hidden="true">→</b></a>
-<a href="/contribute/?project=windowjoin"><img width="32" height="32" alt="" src="./windowjoin.svg"><span>Windowjoin<small>NumPy, Python and keyboard navigation</small></span><b aria-hidden="true">→</b></a>
-<a href="/contribute/?project=pulse-asgi"><img width="32" height="32" alt="" src="./pulse-asgi.svg"><span>Pulse ASGI<small>FastAPI, Python and accessible HTML</small></span><b aria-hidden="true">→</b></a>
-<a href="/contribute/?project=runmask"><img width="32" height="32" alt="" src="/runmask/mark.svg"><span>Runmask<small>Image data, JavaScript and Blood</small></span><b aria-hidden="true">→</b></a>
-<a href="/contribute/?project=peakstride"><img width="32" height="32" alt="" src="/peakstride/mark.svg"><span>Peakstride<small>Audio, JavaScript and Blood</small></span><b aria-hidden="true">→</b></a>
-<a href="/contribute/?project=bloodframe"><img width="32" height="32" alt="" src="/bloodframe/mark.svg"><span>Bloodframe<small>Tables, queries and Blood</small></span><b aria-hidden="true">→</b></a>
-  </div>
-</section>
-<section class="slice" id="measurements">
-  <div class="tag">03 &nbsp; / &nbsp; Benchmarks</div>
-  <h2>Compare the workflows.</h2>
-  <p class="detail">Pick a workload to see the measured alternatives, timing conditions and raw results. Each project has its own test setup.</p>
-  <p class="fine">Bloodframe is experimental. <a href="https://github.com/Bloodstride-Labs/bloodframe/milestones">Follow its development roadmap ↗</a></p>
-  <div class="studyList">
+  <canvas id="flare" aria-hidden="true"></canvas><button type="button" id="motion" aria-label="Pause motion">Ⅱ Pause motion</button>
+  </div></div>
+  <div class="wrap">
+    <section class="slice directory" id="projects" aria-labelledby="directory-title">
+      <div class="section-title">
+        <h2 id="directory-title">Projects</h2>
+        <label id="search-box" hidden><span>Search projects</span><input type="search" id="search" placeholder="Search by name or task" autocomplete="off"></label>
+      </div>
+      <div class="categories" hidden role="group" aria-label="Filter by area">
+        <button type="button" data-filter="all" aria-pressed="true">All projects</button>
+        <button type="button" data-filter="api" aria-pressed="false">GitHub &amp; web services</button>
+        <button type="button" data-filter="data" aria-pressed="false">Data &amp; analytics</button>
+        <button type="button" data-filter="text" aria-pressed="false">Parsing &amp; search</button>
+        <button type="button" data-filter="docs" aria-pressed="false">Documents</button>
+        <button type="button" data-filter="media" aria-pressed="false">Vision &amp; audio</button>
+      </div>
+      <div class="summary" hidden><span role="status" id="result"></span><button type="button" id="reset" hidden>Clear filters</button></div>
+      <section class="collection" data-group="api" aria-labelledby="group-api">
+        <h3 id="group-api">GitHub &amp; web services</h3>
+        <article id="forgestride" data-terms="sdk node octokit issues pulls repositories">
+          <img src="/forgestride/mark.svg" width="40" height="40" alt="">
+          <div><h4><a href="/forgestride">Forgestride</a></h4><p>Access GitHub’s REST API from Python, JavaScript or TypeScript.</p></div>
+          <div class="actions">
+            <a href="/forgestride" aria-label="Try Forgestride">Demo ↗</a>
+            <a href="/contribute?project=forgestride" aria-label="Contribute to Forgestride">Tasks</a>
+            <a class="github-star" data-star-repo="Bloodstride-Labs/forgestride" href="https://github.com/Bloodstride-Labs/forgestride" aria-label="Star forgestride on GitHub" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.9L12 18l-6.2 3.1L7 14.2 2 9.3l6.9-1Z"/></svg>Star<small class="star-extra">on GitHub</small><span class="star-count" hidden></span></a>
+          </div>
+        </article>
+        <article id="pulse-asgi" data-terms="server websockets python uvicorn">
+          <img src="./pulse-asgi.svg" width="40" height="40" alt="">
+          <div><h4><a href="https://pulse-asgi.vercel.app/">Pulse ASGI</a></h4><p>Serve FastAPI and Starlette apps on Linux. Experimental alpha.</p></div>
+          <div class="actions">
+            <a href="https://pulse-asgi.vercel.app/" aria-label="Try Pulse ASGI">Demo ↗</a>
+            <a href="/contribute?project=pulse-asgi" aria-label="Contribute to Pulse ASGI">Tasks</a>
+            <a class="github-star" data-star-repo="Bloodstride-Labs/pulse-asgi" href="https://github.com/Bloodstride-Labs/pulse-asgi" aria-label="Star pulse-asgi on GitHub" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.9L12 18l-6.2 3.1L7 14.2 2 9.3l6.9-1Z"/></svg>Star<small class="star-extra">on GitHub</small><span class="star-count" hidden></span></a>
+          </div>
+        </article>
+      </section>
+      <section class="collection" data-group="data" aria-labelledby="group-data">
+        <h3 id="group-data">Data &amp; analytics</h3>
+        <article id="bloodframe" data-terms="dataframe pandas tables experimental">
+          <img src="/bloodframe/mark.svg" width="40" height="40" alt="">
+          <div><h4><a href="https://bloodframe.vercel.app">Bloodframe</a></h4><p>Filter columns, group rows and calculate rolling statistics.</p></div>
+          <div class="actions">
+            <a href="https://bloodframe.vercel.app" aria-label="Try Bloodframe">Demo ↗</a>
+            <a href="/contribute?project=bloodframe" aria-label="Contribute to Bloodframe">Tasks</a>
+            <a class="github-star" data-star-repo="Bloodstride-Labs/bloodframe" href="https://github.com/Bloodstride-Labs/bloodframe" aria-label="Star bloodframe on GitHub" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.9L12 18l-6.2 3.1L7 14.2 2 9.3l6.9-1Z"/></svg>Star<small class="star-extra">on GitHub</small><span class="star-count" hidden></span></a>
+          </div>
+        </article>
+        <article id="windowjoin" data-terms="asof join numpy arrow timeseries">
+          <img src="./windowjoin.svg" width="40" height="40" alt="">
+          <div><h4><a href="https://windowjoin.vercel.app/">Windowjoin</a></h4><p>Match time-series events to the nearest reading in each group.</p></div>
+          <div class="actions">
+            <a href="https://windowjoin.vercel.app/#lookup" aria-label="Try Windowjoin">Demo ↗</a>
+            <a href="/contribute?project=windowjoin" aria-label="Contribute to Windowjoin">Tasks</a>
+            <a class="github-star" data-star-repo="Bloodstride-Labs/windowjoin" href="https://github.com/Bloodstride-Labs/windowjoin" aria-label="Star windowjoin on GitHub" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.9L12 18l-6.2 3.1L7 14.2 2 9.3l6.9-1Z"/></svg>Star<small class="star-extra">on GitHub</small><span class="star-count" hidden></span></a>
+          </div>
+        </article>
+        <article id="mathstride" data-terms="regression variance statistics math">
+          <img src="/mathstride/mark.svg" width="40" height="40" alt="">
+          <div><h4><a href="/mathstride">Mathstride</a></h4><p>Fit a line, summarize samples or multiply matrices.</p></div>
+          <div class="actions">
+            <a href="/mathstride" aria-label="Try Mathstride">Demo ↗</a>
+            <a href="/contribute?project=mathstride" aria-label="Contribute to Mathstride">Tasks</a>
+            <a class="github-star" data-star-repo="Bloodstride-Labs/mathstride" href="https://github.com/Bloodstride-Labs/mathstride" aria-label="Star mathstride on GitHub" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.9L12 18l-6.2 3.1L7 14.2 2 9.3l6.9-1Z"/></svg>Star<small class="star-extra">on GitHub</small><span class="star-count" hidden></span></a>
+          </div>
+        </article>
+      </section>
+      <section class="collection" data-group="text" aria-labelledby="group-text">
+        <h3 id="group-text">Parsing &amp; search</h3>
+        <article id="csvstride" data-terms="delimited spreadsheet">
+          <img src="/csvstride/mark.svg" width="40" height="40" alt="">
+          <div><h4><a href="/csvstride">Csvstride</a></h4><p>Parse CSV and TSV with quoted fields and multiline values.</p></div>
+          <div class="actions">
+            <a href="/csvstride" aria-label="Try Csvstride">Demo ↗</a>
+            <a href="/contribute?project=csvstride" aria-label="Contribute to Csvstride">Tasks</a>
+            <a class="github-star" data-star-repo="Bloodstride-Labs/csvstride" href="https://github.com/Bloodstride-Labs/csvstride" aria-label="Star csvstride on GitHub" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.9L12 18l-6.2 3.1L7 14.2 2 9.3l6.9-1Z"/></svg>Star<small class="star-extra">on GitHub</small><span class="star-count" hidden></span></a>
+          </div>
+        </article>
+        <article id="jsonstride" data-terms="pointer compact">
+          <img src="/jsonstride/mark.svg" width="40" height="40" alt="">
+          <div><h4><a href="/jsonstride">Jsonstride</a></h4><p>Extract JSON values by path while preserving large numbers.</p></div>
+          <div class="actions">
+            <a href="/jsonstride" aria-label="Try Jsonstride">Demo ↗</a>
+            <a href="/contribute?project=jsonstride" aria-label="Contribute to Jsonstride">Tasks</a>
+            <a class="github-star" data-star-repo="Bloodstride-Labs/jsonstride" href="https://github.com/Bloodstride-Labs/jsonstride" aria-label="Star jsonstride on GitHub" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.9L12 18l-6.2 3.1L7 14.2 2 9.3l6.9-1Z"/></svg>Star<small class="star-extra">on GitHub</small><span class="star-count" hidden></span></a>
+          </div>
+        </article>
+        <article id="textstride" data-terms="levenshtein fuzzy search">
+          <img src="/textstride/mark.svg" width="40" height="40" alt="">
+          <div><h4><a href="/textstride">Textstride</a></h4><p>Rank approximate matches using Unicode edit distance.</p></div>
+          <div class="actions">
+            <a href="/textstride" aria-label="Try Textstride">Demo ↗</a>
+            <a href="/contribute?project=textstride" aria-label="Contribute to Textstride">Tasks</a>
+            <a class="github-star" data-star-repo="Bloodstride-Labs/textstride" href="https://github.com/Bloodstride-Labs/textstride" aria-label="Star textstride on GitHub" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.9L12 18l-6.2 3.1L7 14.2 2 9.3l6.9-1Z"/></svg>Star<small class="star-extra">on GitHub</small><span class="star-count" hidden></span></a>
+          </div>
+        </article>
+      </section>
+      <section class="collection" data-group="docs" aria-labelledby="group-docs">
+        <h3 id="group-docs">Documents</h3>
+        <article id="sheetstride" data-terms="xlsx workbook spreadsheet">
+          <img src="/sheetstride/mark.svg" width="40" height="40" alt="">
+          <div><h4><a href="/sheetstride">Sheetstride</a></h4><p>Export Excel tables with filters and frozen headers.</p></div>
+          <div class="actions">
+            <a href="/sheetstride" aria-label="Try Sheetstride">Demo ↗</a>
+            <a href="/contribute?project=sheetstride" aria-label="Contribute to Sheetstride">Tasks</a>
+            <a class="github-star" data-star-repo="Bloodstride-Labs/sheetstride" href="https://github.com/Bloodstride-Labs/sheetstride" aria-label="Star sheetstride on GitHub" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.9L12 18l-6.2 3.1L7 14.2 2 9.3l6.9-1Z"/></svg>Star<small class="star-extra">on GitHub</small><span class="star-count" hidden></span></a>
+          </div>
+        </article>
+        <article id="docstride" data-terms="docx word processing">
+          <img src="/docstride/mark.svg" width="40" height="40" alt="">
+          <div><h4><a href="/docstride">Docstride</a></h4><p>Create editable Word reports with headings and tables.</p></div>
+          <div class="actions">
+            <a href="/docstride" aria-label="Try Docstride">Demo ↗</a>
+            <a href="/contribute?project=docstride" aria-label="Contribute to Docstride">Tasks</a>
+            <a class="github-star" data-star-repo="Bloodstride-Labs/docstride" href="https://github.com/Bloodstride-Labs/docstride" aria-label="Star docstride on GitHub" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.9L12 18l-6.2 3.1L7 14.2 2 9.3l6.9-1Z"/></svg>Star<small class="star-extra">on GitHub</small><span class="star-count" hidden></span></a>
+          </div>
+        </article>
+        <article id="pagestride" data-terms="pdf printable reports">
+          <img src="/pagestride/mark.svg" width="40" height="40" alt="">
+          <div><h4><a href="/pagestride">Pagestride</a></h4><p>Generate paginated A4 PDFs from plain text.</p></div>
+          <div class="actions">
+            <a href="/pagestride" aria-label="Try Pagestride">Demo ↗</a>
+            <a href="/contribute?project=pagestride" aria-label="Contribute to Pagestride">Tasks</a>
+            <a class="github-star" data-star-repo="Bloodstride-Labs/pagestride" href="https://github.com/Bloodstride-Labs/pagestride" aria-label="Star pagestride on GitHub" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.9L12 18l-6.2 3.1L7 14.2 2 9.3l6.9-1Z"/></svg>Star<small class="star-extra">on GitHub</small><span class="star-count" hidden></span></a>
+          </div>
+        </article>
+      </section>
+      <section class="collection" data-group="media" aria-labelledby="group-media">
+        <h3 id="group-media">Vision &amp; audio</h3>
+        <article id="maskstride" data-terms="opencv camera dice iou">
+          <img src="./maskstride.png" width="40" height="40" alt="">
+          <div><h4><a href="https://maskstride.vercel.app/">Maskstride</a></h4><p>Segment images and video, trace contours and measure overlap.</p></div>
+          <div class="actions">
+            <a href="https://maskstride.vercel.app/#vision" aria-label="Try Maskstride">Demo ↗</a>
+            <a href="/contribute?project=maskstride" aria-label="Contribute to Maskstride">Tasks</a>
+            <a class="github-star" data-star-repo="Bloodstride-Labs/maskstride" href="https://github.com/Bloodstride-Labs/maskstride" aria-label="Star maskstride on GitHub" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.9L12 18l-6.2 3.1L7 14.2 2 9.3l6.9-1Z"/></svg>Star<small class="star-extra">on GitHub</small><span class="star-count" hidden></span></a>
+          </div>
+        </article>
+        <article id="runmask" data-terms="segmentation rle run length">
+          <img src="/runmask/mark.svg" width="40" height="40" alt="">
+          <div><h4><a href="https://runmask.vercel.app">Runmask</a></h4><p>Encode and decode COCO masks and calculate bounding boxes.</p></div>
+          <div class="actions">
+            <a href="https://runmask.vercel.app" aria-label="Try Runmask">Demo ↗</a>
+            <a href="/contribute?project=runmask" aria-label="Contribute to Runmask">Tasks</a>
+            <a class="github-star" data-star-repo="Bloodstride-Labs/runmask" href="https://github.com/Bloodstride-Labs/runmask" aria-label="Star runmask on GitHub" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.9L12 18l-6.2 3.1L7 14.2 2 9.3l6.9-1Z"/></svg>Star<small class="star-extra">on GitHub</small><span class="star-count" hidden></span></a>
+          </div>
+        </article>
+        <article id="framegate" data-terms="camera difference opencv">
+          <img src="./framegate.svg" width="40" height="40" alt="">
+          <div><h4><a href="https://framegate.vercel.app/">Framegate</a></h4><p>Count changed pixels and locate motion between video frames.</p></div>
+          <div class="actions">
+            <a href="https://framegate.vercel.app/" aria-label="Try Framegate">Demo ↗</a>
+            <a href="/contribute?project=framegate" aria-label="Contribute to Framegate">Tasks</a>
+            <a class="github-star" data-star-repo="Bloodstride-Labs/framegate" href="https://github.com/Bloodstride-Labs/framegate" aria-label="Star framegate on GitHub" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.9L12 18l-6.2 3.1L7 14.2 2 9.3l6.9-1Z"/></svg>Star<small class="star-extra">on GitHub</small><span class="star-count" hidden></span></a>
+          </div>
+        </article>
+        <article id="peakstride" data-terms="audio sound rms peaks">
+          <img src="/peakstride/mark.svg" width="40" height="40" alt="">
+          <div><h4><a href="https://peakstride-two.vercel.app">Peakstride</a></h4><p>Build waveform previews from multichannel PCM samples.</p></div>
+          <div class="actions">
+            <a href="https://peakstride-two.vercel.app" aria-label="Try Peakstride">Demo ↗</a>
+            <a href="/contribute?project=peakstride" aria-label="Contribute to Peakstride">Tasks</a>
+            <a class="github-star" data-star-repo="Bloodstride-Labs/peakstride" href="https://github.com/Bloodstride-Labs/peakstride" aria-label="Star peakstride on GitHub" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.9L12 18l-6.2 3.1L7 14.2 2 9.3l6.9-1Z"/></svg>Star<small class="star-extra">on GitHub</small><span class="star-count" hidden></span></a>
+          </div>
+        </article>
+      </section>
+    </section>
+    <section id="contribute" class="invitation">
+      <div><h2>Make your first contribution.</h2>
+      <p>Find an open issue by skill, project or difficulty.</p></div>
+      <div class="calls"><a href="/contribute?level=Starter">Starter tasks →</a><a href="/contribute?level=Advanced">Larger features →</a></div>
+    </section>
+    <section class="slice" id="measurements">
+      <h2>Benchmarks</h2>
+      <p class="detail">Choose a workload to see the test conditions and raw results.</p>
+      <div class="studyList">
   <a href="https://framegate.vercel.app/#benchmarks"><span><strong>Framegate</strong><small>Changed pixels and bounds</small></span><span>OpenCV, NumPy, Rust wide and Rust imageproc</span><b aria-hidden="true">↗</b></a>
   <a href="https://maskstride.vercel.app/#bench"><span><strong>Maskstride</strong><small>Mask overlap and image processing</small></span><span>OpenCV, NumPy, packed NumPy, pycocotools, Rust ultrafast-pycocotools and Pillow</span><b aria-hidden="true">↗</b></a>
   <a href="https://windowjoin.vercel.app/#cost"><span><strong>Windowjoin</strong><small>As-of joins · SQL results on compact keys</small></span><span>pandas, Polars, DuckDB and Iceblood</span><b aria-hidden="true">↗</b></a>
@@ -149,10 +213,12 @@
   <a href="https://peakstride-two.vercel.app#benchmarks"><span><strong>Peakstride</strong><small>Mono and stereo PCM16 summaries</small></span><span>NumPy reshape and NumPy reduceat</span><b aria-hidden="true">↗</b></a>
   </div>
 </section>
-<section class="slice" id="research"><div class="tag">04 &nbsp; / &nbsp; Research</div><h2>What should we build next?</h2>
-<p class="detail">We’re exploring ways to exchange compressed masks, check column data and prepare batches of tokens. Bring a real example and a way to measure the result.</p>
-<div class="calls"><a href="https://github.com/Bloodstride-Labs/.github/blob/main/PROJECTS.md">Read the roadmap ↗</a><a href="https://github.com/Bloodstride-Labs/.github/issues">Propose an idea ↗</a></div>
-</section></div></main>
+    <section id="research" class="invitation">
+      <h2>What’s next?</h2>
+      <div class="calls"><a href="https://github.com/Bloodstride-Labs/.github/blob/main/PROJECTS.md">Read the roadmap ↗</a><a href="https://github.com/Bloodstride-Labs/.github/issues/new">Propose a project ↗</a></div>
+    </section>
+  </div>
+</main>
 <footer><div class="wrap bar"><a class="brand" href="#"><img src="./logo.png" width="32" height="32" alt="">Bloodstride Labs</a><a href="https://github.com/Bloodstride-Labs/.github">Site source ↗</a><a href="https://github.com/harshitgupta31415">Harshit Gupta ↗</a><a href="https://github.com/Bloodstride-Labs">GitHub ↗</a></div></footer>
 <script src="./flare.js"></script>
 </body></html>
