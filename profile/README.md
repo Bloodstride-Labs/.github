@@ -1,10 +1,10 @@
-<p align="center"><img src="https://raw.githubusercontent.com/Bloodstride-Labs/maskstride/main/site/logo.png" width="96" alt="Bloodstride Labs"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/Bloodstride-Labs/.github/main/site/logo.png" width="96" alt="Bloodstride Labs"></p>
 
 <h1 align="center">Bloodstride Labs</h1>
 
 <p align="center">Open-source libraries in <a href="https://github.com/anomalyco/blood">Blood</a> for computer vision and data processing.</p>
 
-<p align="center"><a href="https://github.com/Bloodstride-Labs/maskstride">Maskstride</a> · <a href="https://github.com/Bloodstride-Labs/maskstride/blob/main/BENCHMARKS.md">Benchmarks</a> · <a href="https://github.com/Bloodstride-Labs/.github/blob/main/PROJECTS.md">Project briefs</a></p>
+<p align="center"><a href="https://github.com/Bloodstride-Labs/maskstride">Maskstride</a> · <a href="https://github.com/Bloodstride-Labs/maskstride/blob/main/BENCHMARKS.md">Benchmarks</a> · <a href="https://github.com/Bloodstride-Labs/.github/blob/main/PROJECTS.md">Roadmap</a></p>
 
 ## Available now
 
@@ -16,16 +16,17 @@ Compare object silhouettes across frames or score predicted masks against labele
 
 ## Projects open for exploration
 
-These are independent proposals. Each brief includes input shapes, difficult cases and existing implementations to measure against.
+These are independent proposals. These directions are being evaluated against existing tools.
 
 | Area | Briefs |
 | --- | --- |
+| Python servers | ASGI compatibility and performance against Uvicorn and Granian |
 | Computer vision | Framegate for detecting changed regions · Runmask for mask interchange |
 | Tabular data | Windowjoin for as-of joins · Spancheck for column validation |
 | Machine learning | Ranktile for batched top-k · Tokenbatch for variable-length inputs |
 | Streaming | Tracefold for latency summaries · Wavebins for audio previews |
 
-[Read all eight briefs and copy the parallel work prompts](https://github.com/Bloodstride-Labs/.github/blob/main/PROJECTS.md)
+[Explore the research roadmap](https://github.com/Bloodstride-Labs/.github/blob/main/PROJECTS.md)
 
 ## Work with us
 

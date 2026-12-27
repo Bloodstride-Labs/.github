@@ -1,0 +1,14 @@
+name: Check profile and site
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          test -s profile/README.md
+          test -s PROJECTS.md
+          node --check site/flare.js
+          for f in index.html logo.png icon.png space.woff2 brand.css FONT-LICENSE.txt; do test -s "site/$f"; done

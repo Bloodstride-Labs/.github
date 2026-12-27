@@ -1,5 +1,3 @@
 # Bloodstride Labs
 
-The [public profile](profile/README.md) introduces the work. The [parallel project briefs](PROJECTS.md) define eight independent research assignments with acceptance criteria.
-
-Use an issue to coordinate ownership before you start a brief.
+The [organization profile](profile/README.md) introduces the libraries. See the [research roadmap](PROJECTS.md) for open questions. The organization homepage is a static site in [site/](site/). Preview with `python -m http.server 8000 --directory site`.
