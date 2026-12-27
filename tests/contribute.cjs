@@ -9,6 +9,9 @@ const choices = Object.fromEntries([...html.matchAll(/<select id="(\w+)">([\s\S]
   .map(([,id,body]) => [id,[...body.matchAll(/<option(?: value="([^"]*)")?>([^<]+)</g)]
     .map(([,value,label])=>({value:value??label}))]))
 const origin = 'https://bloodstride-labs.vercel.app/contribute'
+const nav = html.match(/<select aria-label="Switch project">([\s\S]+?)<\/select>/)[1]
+const urls = [...nav.matchAll(/value="([^"]+)"/g)].map(m => new URL(m[1]).href)
+assert.equal(new Set(urls).size, choices.project.length)
 async function test(mode) {
   const groups = [...html.matchAll(/data-project="([^"]+)"([\s\S]*?)<\/section>/g)].map(([,project,body])=>{
     const tasks = [...body.matchAll(/data-kind="([^"]+)" data-level="([^"]+)" data-issue="(\d+)"[^>]*>\s*<a href="([^"]+)"/g)]
