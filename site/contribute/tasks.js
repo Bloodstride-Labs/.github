@@ -80,4 +80,4 @@
     }
   }
   groups.forEach(check)
-})
+})()
