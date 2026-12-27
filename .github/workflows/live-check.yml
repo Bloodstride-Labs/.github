@@ -17,4 +17,6 @@ jobs:
         with:
           persist-credentials: false
       - name: Check public deployments and contributor queues
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: python3 tools/live-check.py

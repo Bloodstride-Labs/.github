@@ -17,6 +17,11 @@ const groups=[...html.matchAll(/data-group="([^"]+)"[\s\S]*?<h3[^>]*>([^<]+)<\/h
         assert(markup.includes('data-star-repo="'+repo+'"'))
         assert(markup.includes('href="https://github.com/'+repo+'"'))
         assert(markup.includes('href="/contribute?project='+id+'"'))
+        assert(markup.includes('href="/docs/'+id+'/"'))
+        const guide=fs.readFileSync('site/docs/'+id+'/index.html','utf8')
+        for(const required of ['<h1>', 'Expected result', '<pre><code>', 'github.com/'+repo, '/contribute?project='+id]) assert(guide.includes(required),id)
+        const measured=['pulse-asgi','framegate','windowjoin','maskstride','peakstride'].includes(id)
+        assert.equal(guide.includes('class="figures"'),measured)
         const textContent=markup.replace(/<[^>]*>/g,' ')
         return {id,dataset:{terms},querySelector:()=>({textContent})}
       })
