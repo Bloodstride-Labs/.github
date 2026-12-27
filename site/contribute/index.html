@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Start contributing · Bloodstride Labs</title>
-<meta name="description" content="Browse first contributions in Python, browser code, tests and documentation across eleven Bloodstride Labs projects.">
+<meta name="description" content="Browse first contributions in Python, browser code, tests and documentation across fifteen Bloodstride Labs projects.">
 <meta name="theme-color" content="#0d090b">
 <link rel="canonical" href="https://bloodstride-labs.vercel.app/contribute/">
 <link rel="icon" href="/icon.png">
@@ -17,7 +17,7 @@
 <div class="family" role="navigation" aria-label="Bloodstride projects">
 <a href="https://bloodstride-labs.vercel.app/"><svg aria-hidden="true" viewBox="0 0 20 26"><path fill="#ff4d37" d="M10 0C8 6 1 11 1 17a9 9 0 0018 0C19 11 12 6 10 0Z"/><path fill="#8a0c1c" d="M10 9v15c9-2 8-8 0-15Z"/></svg>Bloodstride Labs</a>
 <a href="https://bloodstride-labs.vercel.app/#measurements">Compare</a><a href="https://bloodstride-labs.vercel.app/contribute">Contribute</a>
-<select aria-label="Switch project"><option value="https://bloodstride-labs.vercel.app/#projects">All projects</option><option value="https://maskstride.vercel.app/" >Maskstride</option><option value="https://framegate.vercel.app/" >Framegate</option><option value="https://windowjoin.vercel.app/" >Windowjoin</option><option value="https://pulse-asgi.vercel.app/" >Pulse ASGI</option><option value="https://runmask.vercel.app" >Runmask</option><option value="https://peakstride-two.vercel.app" >Peakstride</option><option value="https://bloodstride-labs.vercel.app/bloodframe">Bloodframe</option><option value="https://bloodstride-labs.vercel.app/sheetstride">Sheetstride</option><option value="https://bloodstride-labs.vercel.app/docstride">Docstride</option><option value="https://bloodstride-labs.vercel.app/pagestride">Pagestride</option><option value="https://bloodstride-labs.vercel.app/mathstride">Mathstride</option></select></div>
+<select aria-label="Switch project"><option value="https://bloodstride-labs.vercel.app/#projects">All projects</option><option value="https://maskstride.vercel.app/" >Maskstride</option><option value="https://framegate.vercel.app/" >Framegate</option><option value="https://windowjoin.vercel.app/" >Windowjoin</option><option value="https://pulse-asgi.vercel.app/" >Pulse ASGI</option><option value="https://runmask.vercel.app" >Runmask</option><option value="https://peakstride-two.vercel.app" >Peakstride</option><option value="https://bloodstride-labs.vercel.app/bloodframe">Bloodframe</option><option value="https://bloodstride-labs.vercel.app/sheetstride">Sheetstride</option><option value="https://bloodstride-labs.vercel.app/docstride">Docstride</option><option value="https://bloodstride-labs.vercel.app/pagestride">Pagestride</option><option value="https://bloodstride-labs.vercel.app/mathstride">Mathstride</option><option value="https://bloodstride-labs.vercel.app/csvstride">Csvstride</option><option value="https://bloodstride-labs.vercel.app/jsonstride">Jsonstride</option><option value="https://bloodstride-labs.vercel.app/textstride">Textstride</option><option value="https://bloodstride-labs.vercel.app/forgestride">Forgestride</option></select></div>
 <header class="wrap bar">
   <a class="brand" href="/"><img src="/logo.png" width="40" height="40" alt="">Bloodstride Labs</a>
   <a href="/#projects">Projects ↗</a>
@@ -30,7 +30,7 @@
     <a href="#setup">How to set up and send a PR ↓</a>
   </div>
   <div id="filters" hidden>
-    <label>Project<select id="project"><option value="">All projects</option><option value="sheetstride">Sheetstride</option><option value="docstride">Docstride</option><option value="pagestride">Pagestride</option><option value="mathstride">Mathstride</option><option value="bloodframe">Bloodframe</option><option value="maskstride">Maskstride</option><option value="framegate">Framegate</option><option value="windowjoin">Windowjoin</option><option value="pulse-asgi">Pulse ASGI</option><option value="runmask">Runmask</option><option value="peakstride">Peakstride</option></select></label>
+    <label>Project<select id="project"><option value="">All projects</option><option value="csvstride">Csvstride</option><option value="jsonstride">Jsonstride</option><option value="textstride">Textstride</option><option value="forgestride">Forgestride</option><option value="sheetstride">Sheetstride</option><option value="docstride">Docstride</option><option value="pagestride">Pagestride</option><option value="mathstride">Mathstride</option><option value="bloodframe">Bloodframe</option><option value="maskstride">Maskstride</option><option value="framegate">Framegate</option><option value="windowjoin">Windowjoin</option><option value="pulse-asgi">Pulse ASGI</option><option value="runmask">Runmask</option><option value="peakstride">Peakstride</option></select></label>
     <label>Skill<select id="kind"><option value="">All skills</option><option value="Browser">Browser · HTML &amp; JS</option><option value="Python">Python</option><option value="Blood">Blood</option><option value="Tests">Testing</option><option value="Docs">Documentation</option></select></label>
     <label>Difficulty<select id="level"><option value="">All levels</option><option>Starter</option><option>Intermediate</option></select></label>
     <button type="button" id="clear">Reset filters</button>
@@ -39,6 +39,87 @@
     <a href="https://github.com/issues?q=org%3ABloodstride-Labs%20is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22%20no%3Aassignee">All open beginner issues ↗</a>
   </div>
   <div id="groups">
+  <section class="group" data-project="csvstride" aria-labelledby="csvstride">
+    <div class="group-top">
+      <h2 id="csvstride"><img alt="" width="36" height="36" src="/csvstride/mark.svg">Csvstride</h2>
+      <div><a href="https://github.com/Bloodstride-Labs/csvstride/blob/main/CONTRIBUTING.md">Setup guide ↗</a><a href="https://github.com/Bloodstride-Labs/csvstride/discussions/5">Ask a question ↗</a></div>
+    </div>
+    <ul>
+      <li data-kind="Browser" data-level="Starter" data-issue="2">
+        <a href="https://github.com/Bloodstride-Labs/csvstride/issues/2"><small><span>#2 · Browser</span>Starter</small>
+        <strong>Show row width differences in the CSV demo ↗</strong><p>Add an optional relaxed mode that uses strict false and reports which rows differ from the first row.</p><b>web/demo.mjs</b></a>
+      </li>
+      <li data-kind="Tests Blood" data-level="Intermediate" data-issue="3">
+        <a href="https://github.com/Bloodstride-Labs/csvstride/issues/3"><small><span>#3 · Tests Blood</span>Intermediate</small>
+        <strong>Check BOM and CRLF handling together ↗</strong><p>Add a regression for a UTF-8 BOM followed by a quoted column and a trailing CRLF.</p><b>native/lib_tests.blood</b></a>
+      </li>
+      <li data-kind="Docs" data-level="Starter" data-issue="4">
+        <a href="https://github.com/Bloodstride-Labs/csvstride/issues/4"><small><span>#4 · Docs</span>Starter</small>
+        <strong>Document a safe TSV to records workflow ↗</strong><p>Use records with a tab delimiter on a two-column table with leading-zero IDs.</p><b>README.md</b></a>
+      </li>
+    </ul>
+  </section>
+  <section class="group" data-project="jsonstride" aria-labelledby="jsonstride">
+    <div class="group-top">
+      <h2 id="jsonstride"><img alt="" width="36" height="36" src="/jsonstride/mark.svg">Jsonstride</h2>
+      <div><a href="https://github.com/Bloodstride-Labs/jsonstride/blob/main/CONTRIBUTING.md">Setup guide ↗</a><a href="https://github.com/Bloodstride-Labs/jsonstride/discussions/5">Ask a question ↗</a></div>
+    </div>
+    <ul>
+      <li data-kind="Browser" data-level="Starter" data-issue="2">
+        <a href="https://github.com/Bloodstride-Labs/jsonstride/issues/2"><small><span>#2 · Browser</span>Starter</small>
+        <strong>Provide a one-click reset to the document root ↗</strong><p>Add a Show entire document action that clears the pointer while preserving user JSON.</p><b>web/demo.mjs</b></a>
+      </li>
+      <li data-kind="Tests" data-level="Starter" data-issue="3">
+        <a href="https://github.com/Bloodstride-Labs/jsonstride/issues/3"><small><span>#3 · Tests</span>Starter</small>
+        <strong>Cover escaped keys and empty-key paths together ↗</strong><p>Use a key containing both a slash and a tilde under an empty key.</p><b>tests/check.mjs</b></a>
+      </li>
+      <li data-kind="Docs" data-level="Starter" data-issue="4">
+        <a href="https://github.com/Bloodstride-Labs/jsonstride/issues/4"><small><span>#4 · Docs</span>Starter</small>
+        <strong>Explain how numeric keys differ from array indexes ↗</strong><p>Show an object with the key 01 and contrast it with an array at the same path.</p><b>README.md</b></a>
+      </li>
+    </ul>
+  </section>
+  <section class="group" data-project="textstride" aria-labelledby="textstride">
+    <div class="group-top">
+      <h2 id="textstride"><img alt="" width="36" height="36" src="/textstride/mark.svg">Textstride</h2>
+      <div><a href="https://github.com/Bloodstride-Labs/textstride/blob/main/CONTRIBUTING.md">Setup guide ↗</a><a href="https://github.com/Bloodstride-Labs/textstride/discussions/5">Ask a question ↗</a></div>
+    </div>
+    <ul>
+      <li data-kind="Browser" data-level="Starter" data-issue="2">
+        <a href="https://github.com/Bloodstride-Labs/textstride/issues/2"><small><span>#2 · Browser</span>Starter</small>
+        <strong>Make the edit cutoff adjustable in the demo ↗</strong><p>Add a labeled cutoff selector that defaults to three.</p><b>web/demo.mjs</b></a>
+      </li>
+      <li data-kind="Tests Blood" data-level="Intermediate" data-issue="3">
+        <a href="https://github.com/Bloodstride-Labs/textstride/issues/3"><small><span>#3 · Tests Blood</span>Intermediate</small>
+        <strong>Check composed and decomposed accents in the native suite ↗</strong><p>Add equivalent-looking text encoded as one scalar versus a base letter plus a combining accent.</p><b>native/lib_tests.blood</b></a>
+      </li>
+      <li data-kind="Docs" data-level="Starter" data-issue="4">
+        <a href="https://github.com/Bloodstride-Labs/textstride/issues/4"><small><span>#4 · Docs</span>Starter</small>
+        <strong>Show how to normalize labels while preserving original spelling ↗</strong><p>Normalize a query and candidates with NFC before ranking.</p><b>README.md</b></a>
+      </li>
+    </ul>
+  </section>
+  <section class="group" data-project="forgestride" aria-labelledby="forgestride">
+    <div class="group-top">
+      <h2 id="forgestride"><img alt="" width="36" height="36" src="/forgestride/mark.svg">Forgestride</h2>
+      <div><a href="https://github.com/Bloodstride-Labs/forgestride/blob/main/CONTRIBUTING.md">Setup guide ↗</a><a href="https://github.com/Bloodstride-Labs/forgestride/discussions/5">Ask a question ↗</a></div>
+    </div>
+    <ul>
+      <li data-kind="Python" data-level="Starter" data-issue="2">
+        <a href="https://github.com/Bloodstride-Labs/forgestride/issues/2"><small><span>#2 · Python</span>Starter</small>
+        <strong>Test the Python page cap without any live requests ↗</strong><p>Use the existing fake transport with a response containing a next link and only pull requests.</p><b>tests/test_client.py</b></a>
+      </li>
+      <li data-kind="Tests" data-level="Starter" data-issue="3">
+        <a href="https://github.com/Bloodstride-Labs/forgestride/issues/3"><small><span>#3 · Tests</span>Starter</small>
+        <strong>Exercise cancellation with a mocked JavaScript transport ↗</strong><p>Inject a fetch double that observes the provided AbortSignal.</p><b>tests/check.mjs</b></a>
+      </li>
+      <li data-kind="Docs" data-level="Starter" data-issue="4">
+        <a href="https://github.com/Bloodstride-Labs/forgestride/issues/4"><small><span>#4 · Docs</span>Starter</small>
+        <strong>Add side-by-side examples of conditional reads using ETags ↗</strong><p>Show the same read in both languages using the returned ETag.</p><b>README.md</b></a>
+      </li>
+    </ul>
+  </section>
+
   <section class="group" data-project="sheetstride" aria-labelledby="sheetstride">
     <div class="group-top">
       <h2 id="sheetstride"><img alt="" width="36" height="36" src="/sheetstride/mark.svg">Sheetstride</h2>
@@ -317,7 +398,7 @@
     <h2>Your first change</h2>
     <ol>
       <li><h3>Choose your setup</h3><p>Starter tasks use a browser, a release wheel or the bundled WebAssembly module. Intermediate tasks may need a local build or extra test dependencies. Check the project’s setup guide.</p></li>
-      <li><h3>Run the example</h3><p>Fork the repo, clone your fork and branch from the default branch. For a browser task, use <code>web</code> for Runmask, Peakstride, Bloodframe and the four document and math projects, or <code>site</code> for the other projects. Run the matching command from the repo root and open <a href="http://127.0.0.1:8000/">localhost on port 8000</a>.</p>
+      <li><h3>Run the example</h3><p>Fork the repo, clone your fork and branch from the default branch. For a browser task, use <code>web</code> for the new libraries and SDK. For Maskstride, Framegate, Windowjoin or Pulse ASGI, use <code>site</code>. Run the matching command from the repo root and open <a href="http://127.0.0.1:8000/">localhost on port 8000</a>.</p>
         <pre><code>python -m http.server 8000 --bind 127.0.0.1 --directory site
 python -m http.server 8000 --bind 127.0.0.1 --directory web</code></pre></li>
       <li><h3>Share the result</h3><p>Run the checks listed in the issue. Open a focused pull request, link the issue and describe what you tested. If you get stuck, ask in the project’s welcome discussion with a small example.</p></li>
