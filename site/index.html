@@ -2,40 +2,60 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Bloodstride Labs — Open-source libraries written in Blood</title>
+<title>Bloodstride Labs — Open-source tools written in Blood</title>
 <meta name="theme-color" content="#0d090b">
-<meta name="description" content="Open-source libraries for computer vision and data processing. Try Maskstride and explore independent project briefs for the Blood language.">
+<meta name="description" content="Explore Maskstride, Framegate, Windowjoin and Pulse ASGI, built in Blood for computer vision, time series and Python web services.">
 <meta property="og:image" content="https://bloodstride-labs.vercel.app/logo.png"><link rel="canonical" href="https://bloodstride-labs.vercel.app/">
-<meta property="og:title" content="Bloodstride Labs"><meta property="og:description" content="Libraries written in Blood, with real applications and reproducible benchmarks.">
+<meta property="og:title" content="Bloodstride Labs"><meta property="og:description" content="Open-source software for images, video, time series and Python web services.">
 <link rel="icon" href="./icon.png"><link rel="preload" href="./space.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="./brand.css">
 </head>
 <body data-view="lab">
 <header><div class="wrap bar"><a class="brand" href="#"><img src="./logo.png" width="40" height="40" alt="">Bloodstride Labs</a>
-<nav><a href="#projects">Projects</a><a href="#research">Research</a><a href="https://github.com/Bloodstride-Labs/.github/blob/main/PROJECTS.md">Contribute</a><a class="gh" href="https://github.com/Bloodstride-Labs">GitHub ↗</a></nav></div></header>
+<nav><a href="#projects">Projects</a><a href="#research">Roadmap</a><a href="https://github.com/Bloodstride-Labs/.github/blob/main/PROJECTS.md">Contribute</a><a class="gh" href="https://github.com/Bloodstride-Labs">GitHub ↗</a></nav></div></header>
 <main>
 <div class="top"><div class="wrap"><div class="pitch">
 <div class="tag"><i></i>Independent · Open source</div>
-<h1>Performance<br>libraries in <em>Blood.</em></h1>
-<p class="lead">We build tools for computer vision and data processing, then measure them against the libraries developers already use.</p>
-<div class="calls"><a href="#projects">Explore projects ↓</a><a href="#research">Pick a research brief</a></div></div>
+<h1>Open-source<br>tools in <em>Blood.</em></h1>
+<p class="lead">Process images and video, look up time-series events or serve a Python app. Explore four projects with source code, releases and working examples.</p>
+<div class="calls"><a href="#projects">Explore projects ↓</a><a href="#research">Read the roadmap</a></div></div>
 <canvas id="flare" aria-hidden="true"></canvas><button type="button" id="motion" aria-label="Pause motion">Ⅱ Pause motion</button>
 </div></div>
 <div class="wrap">
-<section class="slice feature" id="projects">
-<div><div class="tag">01 &nbsp; / &nbsp; Released · v0.3.0</div>
-<h2>Maskstride</h2><p class="detail">Trace contours, label objects and compare masks. Version 0.3.0 supports video files and opt-in camera capture. Try a photo or video locally in your browser.</p>
-<div class="calls"><a href="https://maskstride.vercel.app/#vision" id="demo">Try Maskstride ↗</a><a href="https://github.com/Bloodstride-Labs/maskstride">Source code ↗</a></div></div>
-<div class="statbox"><div class="tag">v0.3.0 · CPU benchmarks</div><b>18 / 18</b><span>Lower median latency than the tested OpenCV workflows on one Windows laptop. Maskstride led in 17 cases at p95, with OpenCV ahead on binary thresholding.</span><p class="fine">Intel i5-13420H · <a href="https://maskstride.vercel.app/#bench">Explore all measurements ↗</a></p></div>
+<section class="slice" id="projects">
+<div class="tag">01 &nbsp; / &nbsp; Project directory</div>
+<h2>Choose a project.</h2>
+<div class="projectGrid">
+<article class="project" id="maskstride">
+<div class="projectMeta"><img src="./maskstride.png" alt="" width="50" height="50"><a href="https://github.com/Bloodstride-Labs/maskstride/releases/tag/v0.3.0">v0.3.0 ↗</a></div>
+<div class="tag">Computer vision</div><h3><a href="https://maskstride.vercel.app/">Maskstride</a></h3>
+<p>Segment photos and video, trace object outlines and holes, and compare masks with IoU or Dice.</p><div class="projectLinks"><a href="https://maskstride.vercel.app/#vision">Try the image lab ↗</a><a href="https://github.com/Bloodstride-Labs/maskstride">GitHub ↗</a></div>
+</article>
+<article class="project" id="framegate">
+<div class="projectMeta"><img src="./framegate.svg" alt="" width="50" height="50"><a href="https://github.com/Bloodstride-Labs/framegate/releases/tag/v0.1.2">v0.1.2 ↗</a></div>
+<div class="tag">Video processing</div><h3><a href="https://framegate.vercel.app/">Framegate</a></h3>
+<p>Count changed pixels between frames and find the bounds of the motion in one pass. Inspect a tile grid for local changes.</p><div class="projectLinks"><a href="https://framegate.vercel.app/">Explore Framegate ↗</a><a href="https://github.com/Bloodstride-Labs/framegate">GitHub ↗</a></div>
+</article>
+<article class="project" id="windowjoin">
+<div class="projectMeta"><img src="./windowjoin.svg" alt="" width="50" height="50"><a href="https://github.com/Bloodstride-Labs/windowjoin/releases/tag/v0.2.0">v0.2.0 ↗</a></div>
+<div class="tag">Time series</div><h3><a href="https://windowjoin.vercel.app/">Windowjoin</a></h3>
+<p>Build a grouped index once and reuse it across batches. Match events to earlier, later or nearest readings with NumPy or Arrow.</p><div class="projectLinks"><a href="https://windowjoin.vercel.app/#lookup">Try a lookup ↗</a><a href="https://github.com/Bloodstride-Labs/windowjoin">GitHub ↗</a></div>
+</article>
+<article class="project" id="pulse-asgi">
+<div class="projectMeta"><img src="./pulse-asgi.svg" alt="" width="50" height="50"><a href="https://github.com/Bloodstride-Labs/pulse-asgi/releases/tag/v0.1.0a2">Alpha · v0.1.0a2 ↗</a></div>
+<div class="tag">Python server</div><h3><a href="https://pulse-asgi.vercel.app/">Pulse ASGI</a></h3>
+<p>Serve FastAPI and Starlette applications over HTTP/1.1 and WebSockets. This experimental alpha targets Linux x86-64.</p><div class="projectLinks"><a href="https://pulse-asgi.vercel.app/">Explore Pulse ↗</a><a href="https://github.com/Bloodstride-Labs/pulse-asgi">GitHub ↗</a></div>
+</article>
+</div></section>
+<section class="slice feature" id="measurements">
+<div><div class="tag">02 &nbsp; / &nbsp; Benchmarks</div><h2>Compare Maskstride with OpenCV.</h2>
+<p class="detail">Explore 15 mask comparisons and three image workflows. Switch between the median and the 95th percentile to see how the results change.</p>
+<div class="calls"><a href="https://maskstride.vercel.app/#bench">Explore measurements ↗</a><a href="https://github.com/Bloodstride-Labs/maskstride/blob/v0.3.0/BENCHMARKS.md">Method ↗</a></div></div>
+<div class="statbox"><div class="tag">Maskstride · v0.3.0</div><b>18 / 18</b><span>Lower median latency than the tested OpenCV workflows on one Windows laptop. Maskstride led in 17 cases at p95, with OpenCV ahead on binary thresholding.</span><p class="fine">Intel Core i5-13420H · 30 overlap samples and 100 image samples per method</p></div>
 </section>
-<section class="slice" id="research"><div class="tag">02 &nbsp; / &nbsp; Open questions</div><h2>What should we build next?</h2>
-<p class="detail">These are proposals. Open a proposal to see the question and how we would test it.</p>
-<div class="rows">
-<details open><summary><small>01</small>A Blood server for FastAPI</summary><div class="detail">Can an existing Python app run with lower tail latency? Compare the same ASGI application with Uvicorn and Granian. Start with protocol compatibility and a working request lifecycle.</div></details>
-<details><summary><small>02</small>Framegate</summary><div class="detail">Count changed pixels and locate motion in one pass. Compare against OpenCV on still frames, local movement and full-frame camera shifts.</div></details>
-<details><summary><small>03</small>Windowjoin</summary><div class="detail">Prepare a time-series index once. Measure when repeated lookups pay for the preparation cost compared with pandas, Polars and Iceblood.</div></details>
-<details><summary><small>04</small>Runmask</summary><div class="detail">Turn segmentation masks into compact COCO runs and back. Measure exact round trips, peak memory and time spent converting between formats.</div></details>
-</div><p class="fine"><a href="https://github.com/Bloodstride-Labs/.github/blob/main/PROJECTS.md">Read the roadmap ↗</a> &nbsp; · &nbsp; <a href="https://github.com/Bloodstride-Labs/.github/issues">Coordinate a contribution ↗</a></p>
+<section class="slice" id="research"><div class="tag">03 &nbsp; / &nbsp; Research</div><h2>What should we build next?</h2>
+<p class="detail">We’re exploring ways to exchange compressed masks, check column data and prepare batches of tokens. Bring a real example and a way to measure the result.</p>
+<div class="calls"><a href="https://github.com/Bloodstride-Labs/.github/blob/main/PROJECTS.md">Read the roadmap ↗</a><a href="https://github.com/Bloodstride-Labs/.github/issues">Propose an idea ↗</a></div>
 </section></div></main>
-<footer><div class="wrap bar"><a class="brand" href="#"><img src="./logo.png" width="32" height="32" alt="">Bloodstride Labs</a><a href="https://github.com/harshitgupta31415">Harshit Gupta ↗</a><a href="https://github.com/Bloodstride-Labs">GitHub ↗</a></div></footer>
+<footer><div class="wrap bar"><a class="brand" href="#"><img src="./logo.png" width="32" height="32" alt="">Bloodstride Labs</a><a href="https://github.com/Bloodstride-Labs/.github">Site source ↗</a><a href="https://github.com/harshitgupta31415">Harshit Gupta ↗</a><a href="https://github.com/Bloodstride-Labs">GitHub ↗</a></div></footer>
 <script src="./flare.js"></script>
 </body></html>

@@ -1,12 +1,20 @@
 # Research roadmap
 
-[Maskstride](https://github.com/Bloodstride-Labs/maskstride) is available now. The following proposals have no release date. Check [open issues](https://github.com/Bloodstride-Labs/.github/issues) before starting a contribution.
+## Active repositories
+
+| Repository | What it does | Links |
+| --- | --- | --- |
+| **[Maskstride](https://github.com/Bloodstride-Labs/maskstride)** | Segment photos and video, trace object outlines and holes, and compare masks with IoU or Dice. | [v0.3.0](https://github.com/Bloodstride-Labs/maskstride/releases/tag/v0.3.0) · [Website](https://maskstride.vercel.app/) |
+| **[Framegate](https://github.com/Bloodstride-Labs/framegate)** | Count changed pixels between frames and find the bounds of the motion in one pass. Inspect a tile grid for local changes. | [v0.1.2](https://github.com/Bloodstride-Labs/framegate/releases/tag/v0.1.2) · [Website](https://framegate.vercel.app/) |
+| **[Windowjoin](https://github.com/Bloodstride-Labs/windowjoin)** | Build a grouped index once and reuse it across batches. Match events to earlier, later or nearest readings with NumPy or Arrow. | [v0.2.0](https://github.com/Bloodstride-Labs/windowjoin/releases/tag/v0.2.0) · [Website](https://windowjoin.vercel.app/) |
+| **[Pulse ASGI](https://github.com/Bloodstride-Labs/pulse-asgi)** | Serve FastAPI and Starlette applications over HTTP/1.1 and WebSockets. This experimental alpha targets Linux x86-64. | [Alpha · v0.1.0a2](https://github.com/Bloodstride-Labs/pulse-asgi/releases/tag/v0.1.0a2) · [Website](https://pulse-asgi.vercel.app/) |
+
+## Open questions
+
+These are proposals. Check [open issues](https://github.com/Bloodstride-Labs/.github/issues) before starting a contribution.
 
 | Focus | Research question | Comparison |
 | --- | --- | --- |
-| ASGI | Can a Blood HTTP server run unchanged FastAPI applications with lower p99 latency at comparable throughput? | [Uvicorn](https://uvicorn.dev/concepts/asgi/) and [Granian](https://github.com/emmett-framework/granian) |
-| Framegate | Does counting changes and finding their extent in a single pass reduce frame time? | [OpenCV](https://github.com/opencv/opencv) and NumPy |
-| Windowjoin | When does preparing a grouped lookup index pay off across repeated as-of joins? | [Polars](https://docs.pola.rs/user-guide/transformations/joins/), pandas and [Iceblood](https://github.com/nicosuave/iceblood) |
 | Runmask | Can COCO masks be decoded to packed bits with fewer temporary allocations? | pycocotools and [ultrafast-pycocotools](https://github.com/developer0hye/ultrafast-pycocotools) |
 
 Other areas of interest include column validation, batched ranking, token batching, waveform summaries and service trace aggregation.
