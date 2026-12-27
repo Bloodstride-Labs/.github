@@ -13,6 +13,19 @@
 | **[Runmask](https://github.com/Bloodstride-Labs/runmask)** | Encode and decode binary masks in column order. Count pixels and measure intersection and union directly from uncompressed runs. | [Demo](https://bloodstride-labs.vercel.app/runmask) · [Source](https://github.com/Bloodstride-Labs/runmask/tree/main/native) | [![Star runmask on GitHub](https://img.shields.io/github/stars/Bloodstride-Labs/runmask?style=flat&label=Star%20on%20GitHub&color=ef4b37)](https://github.com/Bloodstride-Labs/runmask) |
 | **[Peakstride](https://github.com/Bloodstride-Labs/peakstride)** | Summarize multichannel PCM16 samples. Merge waveform windows while preserving peaks, energy and exact sample counts. | [Demo](https://bloodstride-labs.vercel.app/peakstride) · [Source](https://github.com/Bloodstride-Labs/peakstride/tree/main/native) | [![Star peakstride on GitHub](https://img.shields.io/github/stars/Bloodstride-Labs/peakstride?style=flat&label=Star%20on%20GitHub&color=ef4b37)](https://github.com/Bloodstride-Labs/peakstride) |
 
+## Benchmark comparisons
+
+Each study lists its workload, hardware and timing method. Compare engines within the same run. The tables include cases where another implementation was faster.
+
+| Project | Other workflows | Measurement |
+| --- | --- | --- |
+| [Framegate](https://framegate.vercel.app/#benchmarks) | OpenCV, NumPy, Rust wide and Rust imageproc | Changed pixels and bounds |
+| [Maskstride](https://maskstride.vercel.app/#bench) | OpenCV, NumPy, packed NumPy, pycocotools, Rust ultrafast-pycocotools and Pillow | Mask overlap and image processing |
+| [Windowjoin](https://windowjoin.vercel.app/#cost) | pandas, Polars, DuckDB and Iceblood | As-of joins · SQL results on compact keys |
+| [Pulse ASGI](https://pulse-asgi.vercel.app/#benchmarks) | Uvicorn, Granian and Hypercorn | Throughput and p99 latency |
+| [Runmask](https://bloodstride-labs.vercel.app/runmask#benchmarks) | NumPy, pycocotools and Rust ultrafast-pycocotools | Raw and prepared mask IoU |
+| [Peakstride](https://bloodstride-labs.vercel.app/peakstride#benchmarks) | NumPy reshape and NumPy reduceat | Mono and stereo PCM16 summaries |
+
 ## Start contributing
 
 [Find a first task by project or skill](https://bloodstride-labs.vercel.app/contribute/) · [All unassigned good first issues on GitHub](https://github.com/issues?q=org%3ABloodstride-Labs%20is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22%20no%3Aassignee)
@@ -40,7 +53,13 @@ The homepage lives in [site/](site/). Preview it with `python -m http.server 800
 
 ## Updating the demos
 
-- [Runmask source](https://github.com/Bloodstride-Labs/runmask/tree/f3c2d847075901e7255c9bd52bea2049bbff3b35/web) · [Runmask demo](https://bloodstride-labs.vercel.app/runmask)
-- [Peakstride source](https://github.com/Bloodstride-Labs/peakstride/tree/de3d85eb4354a8b42c6c0adae8db4b0dc37b1b79/web) · [Peakstride demo](https://bloodstride-labs.vercel.app/peakstride)
+- [Runmask source](https://github.com/Bloodstride-Labs/runmask/tree/9a44f0e752581182b62b7572f92f6379898dc2b0/web) · [Runmask demo](https://bloodstride-labs.vercel.app/runmask)
+- [Peakstride source](https://github.com/Bloodstride-Labs/peakstride/tree/8b5baf05defb0b935e77314b7c8fe70cd969bc9b/web) · [Peakstride demo](https://bloodstride-labs.vercel.app/peakstride)
 
 Copy the verified web directory into the matching site folder with its MIT license. Set the HTML base to the project subdirectory and test the bundled WebAssembly module before deployment.
+
+## Automated checks
+
+Each project runs a read-only Site checks workflow for pushes and pull requests. It checks local links, asset syntax and module headers, then uploads a seven-day static preview artifact. Vercel publication remains manual.
+
+The [deployment and contributor monitor](https://github.com/Bloodstride-Labs/.github/actions/workflows/live-check.yml) runs at 06:23 UTC daily and on demand. Its run summary links open PRs awaiting a first run approval or with a failed run on the current commit. Failed public-site checks or an unavailable queue fail the job. The monitor uses public endpoints without credentials and never approves a workflow, publishes a comment or merges a change. Run it after each deployment.

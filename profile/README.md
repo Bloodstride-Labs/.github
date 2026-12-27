@@ -15,6 +15,19 @@
 | **[Runmask](https://github.com/Bloodstride-Labs/runmask)** | Encode and decode binary masks in column order. Count pixels and measure intersection and union directly from uncompressed runs. | [Demo](https://bloodstride-labs.vercel.app/runmask) · [Source](https://github.com/Bloodstride-Labs/runmask/tree/main/native) | [![Star runmask on GitHub](https://img.shields.io/github/stars/Bloodstride-Labs/runmask?style=flat&label=Star%20on%20GitHub&color=ef4b37)](https://github.com/Bloodstride-Labs/runmask) |
 | **[Peakstride](https://github.com/Bloodstride-Labs/peakstride)** | Summarize multichannel PCM16 samples. Merge waveform windows while preserving peaks, energy and exact sample counts. | [Demo](https://bloodstride-labs.vercel.app/peakstride) · [Source](https://github.com/Bloodstride-Labs/peakstride/tree/main/native) | [![Star peakstride on GitHub](https://img.shields.io/github/stars/Bloodstride-Labs/peakstride?style=flat&label=Star%20on%20GitHub&color=ef4b37)](https://github.com/Bloodstride-Labs/peakstride) |
 
+## Benchmark comparisons
+
+Each study lists its workload, hardware and timing method. Compare engines within the same run. The tables include cases where another implementation was faster.
+
+| Project | Other workflows | Measurement |
+| --- | --- | --- |
+| [Framegate](https://framegate.vercel.app/#benchmarks) | OpenCV, NumPy, Rust wide and Rust imageproc | Changed pixels and bounds |
+| [Maskstride](https://maskstride.vercel.app/#bench) | OpenCV, NumPy, packed NumPy, pycocotools, Rust ultrafast-pycocotools and Pillow | Mask overlap and image processing |
+| [Windowjoin](https://windowjoin.vercel.app/#cost) | pandas, Polars, DuckDB and Iceblood | As-of joins · SQL results on compact keys |
+| [Pulse ASGI](https://pulse-asgi.vercel.app/#benchmarks) | Uvicorn, Granian and Hypercorn | Throughput and p99 latency |
+| [Runmask](https://bloodstride-labs.vercel.app/runmask#benchmarks) | NumPy, pycocotools and Rust ultrafast-pycocotools | Raw and prepared mask IoU |
+| [Peakstride](https://bloodstride-labs.vercel.app/peakstride#benchmarks) | NumPy reshape and NumPy reduceat | Mono and stereo PCM16 summaries |
+
 ## Start contributing
 
 [Find a first task by project or skill](https://bloodstride-labs.vercel.app/contribute/) · [All unassigned good first issues on GitHub](https://github.com/issues?q=org%3ABloodstride-Labs%20is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22%20no%3Aassignee)

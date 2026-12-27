@@ -12,7 +12,7 @@
 </head>
 <body data-view="lab">
 <header><div class="wrap bar"><a class="brand" href="#"><img src="./logo.png" width="40" height="40" alt="">Bloodstride Labs</a>
-<nav><a href="#projects">Projects</a><a href="#research">Roadmap</a><a href="#contribute">Contribute</a><a class="gh" href="https://github.com/Bloodstride-Labs">Follow on GitHub ↗</a></nav></div></header>
+<nav><a href="#projects">Projects</a><a href="#measurements">Benchmarks</a><a href="#research">Roadmap</a><a href="#contribute">Contribute</a><a class="gh" href="https://github.com/Bloodstride-Labs">Follow on GitHub ↗</a></nav></div></header>
 <main>
 <div class="top"><div class="wrap"><div class="pitch">
 <div class="tag"><i></i>Independent · Open source</div>
@@ -73,11 +73,18 @@
 <a href="/contribute/?project=peakstride"><img width="32" height="32" alt="" src="/peakstride/mark.svg"><span>Peakstride<small>Audio, JavaScript and Blood</small></span><b aria-hidden="true">→</b></a>
   </div>
 </section>
-<section class="slice feature" id="measurements">
-<div><div class="tag">03 &nbsp; / &nbsp; Benchmarks</div><h2>Compare Maskstride with OpenCV.</h2>
-<p class="detail">Explore 15 mask comparisons and three image workflows. Switch between the median and the 95th percentile to see how the results change.</p>
-<div class="calls"><a href="https://maskstride.vercel.app/#bench">Explore measurements ↗</a><a href="https://github.com/Bloodstride-Labs/maskstride/blob/v0.3.0/BENCHMARKS.md">Method ↗</a></div></div>
-<div class="statbox"><div class="tag">Maskstride · v0.3.0</div><b>18 / 18</b><span>Lower median latency than the tested OpenCV workflows on one Windows laptop. Maskstride led in 17 cases at p95, with OpenCV ahead on binary thresholding.</span><p class="fine">Intel Core i5-13420H · 30 overlap samples and 100 image samples per method</p></div>
+<section class="slice" id="measurements">
+  <div class="tag">03 &nbsp; / &nbsp; Benchmarks</div>
+  <h2>Compare the workflows.</h2>
+  <p class="detail">Pick a workload to see the measured alternatives, timing conditions and raw results. Each project has its own test setup.</p>
+  <div class="studyList">
+  <a href="https://framegate.vercel.app/#benchmarks"><span><strong>Framegate</strong><small>Changed pixels and bounds</small></span><span>OpenCV, NumPy, Rust wide and Rust imageproc</span><b aria-hidden="true">↗</b></a>
+  <a href="https://maskstride.vercel.app/#bench"><span><strong>Maskstride</strong><small>Mask overlap and image processing</small></span><span>OpenCV, NumPy, packed NumPy, pycocotools, Rust ultrafast-pycocotools and Pillow</span><b aria-hidden="true">↗</b></a>
+  <a href="https://windowjoin.vercel.app/#cost"><span><strong>Windowjoin</strong><small>As-of joins · SQL results on compact keys</small></span><span>pandas, Polars, DuckDB and Iceblood</span><b aria-hidden="true">↗</b></a>
+  <a href="https://pulse-asgi.vercel.app/#benchmarks"><span><strong>Pulse ASGI</strong><small>Throughput and p99 latency</small></span><span>Uvicorn, Granian and Hypercorn</span><b aria-hidden="true">↗</b></a>
+  <a href="https://bloodstride-labs.vercel.app/runmask#benchmarks"><span><strong>Runmask</strong><small>Raw and prepared mask IoU</small></span><span>NumPy, pycocotools and Rust ultrafast-pycocotools</span><b aria-hidden="true">↗</b></a>
+  <a href="https://bloodstride-labs.vercel.app/peakstride#benchmarks"><span><strong>Peakstride</strong><small>Mono and stereo PCM16 summaries</small></span><span>NumPy reshape and NumPy reduceat</span><b aria-hidden="true">↗</b></a>
+  </div>
 </section>
 <section class="slice" id="research"><div class="tag">04 &nbsp; / &nbsp; Research</div><h2>What should we build next?</h2>
 <p class="detail">We’re exploring ways to exchange compressed masks, check column data and prepare batches of tokens. Bring a real example and a way to measure the result.</p>
