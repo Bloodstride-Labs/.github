@@ -1,6 +1,4 @@
-<p align="center"><img src="https://raw.githubusercontent.com/Bloodstride-Labs/.github/main/site/logo.png" width="96" alt="Bloodstride Labs"></p>
-
-<h1 align="center">Bloodstride Labs</h1>
+<a href="https://bloodstride-labs.vercel.app/"><img src="https://raw.githubusercontent.com/Bloodstride-Labs/.github/main/profile/orbit.svg" width="100%" alt="Bloodstride Labs — open the live website"></a>
 
 <p align="center">Open-source libraries in <a href="https://github.com/anomalyco/blood">Blood</a> for computer vision and data processing.</p>
 
