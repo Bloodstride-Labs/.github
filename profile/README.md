@@ -4,7 +4,7 @@
 
 <p align="center">Open-source libraries in <a href="https://github.com/anomalyco/blood">Blood</a> for computer vision and data processing.</p>
 
-<p align="center"><a href="https://github.com/Bloodstride-Labs/maskstride">Maskstride</a> · <a href="https://github.com/Bloodstride-Labs/maskstride/blob/main/BENCHMARKS.md">Benchmarks</a> · <a href="https://github.com/Bloodstride-Labs/.github/blob/main/PROJECTS.md">Roadmap</a></p>
+<p align="center"><a href="https://bloodstride-labs.vercel.app">Website</a> · <a href="https://maskstride.vercel.app">Maskstride demo</a> · <a href="https://github.com/Bloodstride-Labs/maskstride/blob/main/BENCHMARKS.md">Benchmarks</a> · <a href="https://github.com/Bloodstride-Labs/.github/blob/main/PROJECTS.md">Roadmap</a></p>
 
 ## Available now
 
@@ -12,7 +12,7 @@
 
 Compare object silhouettes across frames or score predicted masks against labeled examples. The Blood kernel packs binary masks into bits, skips regions that cannot intersect and returns pairwise IoU or Dice. Use it through NumPy, call Blood directly or try the WebAssembly example.
 
-[Download v0.1.0](https://github.com/Bloodstride-Labs/maskstride/releases/tag/v0.1.0) · [Read the code](https://github.com/Bloodstride-Labs/maskstride/tree/main/native) · [Run the benchmarks](https://github.com/Bloodstride-Labs/maskstride/blob/main/BENCHMARKS.md)
+[Try it live](https://maskstride.vercel.app/#demo) · [Download v0.1.0](https://github.com/Bloodstride-Labs/maskstride/releases/tag/v0.1.0) · [Read the code](https://github.com/Bloodstride-Labs/maskstride/tree/main/native) · [Run the benchmarks](https://github.com/Bloodstride-Labs/maskstride/blob/main/BENCHMARKS.md)
 
 ## Projects open for exploration
 
