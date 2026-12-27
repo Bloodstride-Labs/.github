@@ -8,9 +8,9 @@
 
 ### [Maskstride](https://github.com/Bloodstride-Labs/maskstride)
 
-Compare object silhouettes across frames or score predicted masks against labeled examples. The Blood kernel packs binary masks into bits, skips regions that cannot intersect and returns pairwise IoU or Dice. Use it through NumPy, call Blood directly or try the WebAssembly example.
+Segment images, clean masks, label connected regions and measure object overlap across frames. The Blood kernel packs binary masks into bits, skips regions that cannot intersect and returns pairwise IoU or Dice. Use it through NumPy, call Blood directly or try the WebAssembly example.
 
-[Try it live](https://maskstride.vercel.app/#demo) · [Download v0.1.0](https://github.com/Bloodstride-Labs/maskstride/releases/tag/v0.1.0) · [Read the code](https://github.com/Bloodstride-Labs/maskstride/tree/main/native) · [Run the benchmarks](https://github.com/Bloodstride-Labs/maskstride/blob/main/BENCHMARKS.md)
+[Try it live](https://maskstride.vercel.app/#vision) · [Download v0.2.0](https://github.com/Bloodstride-Labs/maskstride/releases/tag/v0.2.0) · [Read the code](https://github.com/Bloodstride-Labs/maskstride/tree/main/native) · [Run the benchmarks](https://github.com/Bloodstride-Labs/maskstride/blob/main/BENCHMARKS.md)
 
 ## Projects open for exploration
 
