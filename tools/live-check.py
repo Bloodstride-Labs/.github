@@ -9,6 +9,10 @@ import urllib.request
 
 LABS = 'https://bloodstride-labs.vercel.app'
 PAGES = {
+    'sheetstride': (LABS+'/sheetstride', ['Sheetstride','Excel tables','Setup'], 'sheetstride.wasm'),
+    'docstride': (LABS+'/docstride', ['Docstride','Word reports','Setup'], 'docstride.wasm'),
+    'pagestride': (LABS+'/pagestride', ['Pagestride','PDF generation','Setup'], 'pagestride.wasm'),
+    'mathstride': (LABS+'/mathstride', ['Mathstride','Numerical computing','Setup'], 'mathstride.wasm'),
     'framegate': ('https://framegate.vercel.app', ['OpenCV','NumPy','Rust wide','Rust imageproc'], 'cases.json'),
     'maskstride': ('https://maskstride.vercel.app', ['OpenCV','NumPy','Pillow'], 'image-comparison.json'),
     'windowjoin': ('https://windowjoin.vercel.app', ['useCompact','codes'], 'results.json'),
