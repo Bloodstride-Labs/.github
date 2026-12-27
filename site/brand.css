@@ -66,3 +66,13 @@ a.github-star .star-count[hidden] { display:none; }
 @media(max-width:400px) { .bar nav a:first-child:not(:last-child) { display:none; } }
 a.github-star .star-extra{font:inherit;color:inherit;letter-spacing:normal;margin-left:-4px}
 @media(max-width:520px){header .bar nav a:not(:last-child){display:none}}
+
+/* Entry points to the contributor guide */
+.paths {border-block:1px solid #50302d}
+.paths a {display:flex;align-items:center;gap:16px;padding:17px 8px;font-size:19px;font-weight:650}
+.paths a + a {border-top:1px solid var(--line)}
+.paths a:hover {background:linear-gradient(90deg,#ff382013,transparent)}
+.paths img {border-radius:7px}
+.paths small {display:block;font-size:14px;font-weight:400;color:#d7bdb7}
+.paths b {margin-left:auto;color:#ff826e}
+@media(max-width:380px){.paths a{gap:10px;padding-inline:0}}
