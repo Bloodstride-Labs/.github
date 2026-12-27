@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Start contributing · Bloodstride Labs</title>
+<meta name="description" content="Browse first contributions in Python, browser code, tests and documentation across four Bloodstride Labs projects.">
+<meta name="theme-color" content="#0d090b">
+<link rel="canonical" href="https://bloodstride-labs.vercel.app/contribute/">
+<link rel="icon" href="/icon.png">
+<link rel="stylesheet" href="/brand.css">
+<link rel="stylesheet" href="/contribute/tasks.css">
+<script defer src="/contribute/tasks.js"></script>
+</head>
+<body>
+<header class="wrap bar">
+  <a class="brand" href="/"><img src="/logo.png" width="40" height="40" alt="">Bloodstride Labs</a>
+  <a href="/#projects">Projects ↗</a>
+</header>
+<main class="wrap">
+  <div class="intro">
+    <div class="tag"><i></i> Open source · Contributor guide</div>
+    <h1>Start <em>contributing</em></h1>
+    <p class="detail">Pick one change you’d like to try. Check the issue comments and share your plan before you start.</p>
+    <a href="#setup">How to set up and send a PR ↓</a>
+  </div>
+  <div id="filters" hidden>
+    <label>Project<select id="project"><option value="">All projects</option><option value="maskstride">Maskstride</option><option value="framegate">Framegate</option><option value="windowjoin">Windowjoin</option><option value="pulse-asgi">Pulse ASGI</option></select></label>
+    <label>Skill<select id="kind"><option value="">All skills</option><option value="Browser">Browser · HTML &amp; JS</option><option value="Python">Python</option><option value="Tests">Testing</option><option value="Docs">Documentation</option></select></label>
+    <label>Difficulty<select id="level"><option value="">All levels</option><option>Starter</option><option>Intermediate</option></select></label>
+    <button type="button" id="clear">Reset filters</button>
+  </div>
+  <div class="results"><p id="result" role="status">Check each issue on GitHub for current availability.</p>
+    <a href="https://github.com/issues?q=org%3ABloodstride-Labs%20is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22%20no%3Aassignee">All open beginner issues ↗</a>
+  </div>
+  <div id="groups">
+  <section class="group" data-project="maskstride" aria-labelledby="maskstride">
+    <div class="group-top">
+      <h2 id="maskstride"><img alt="" width="36" height="36" src="/maskstride.png">Maskstride</h2>
+      <div><a href="https://github.com/Bloodstride-Labs/maskstride/blob/main/CONTRIBUTING.md">Setup guide ↗</a><a href="https://github.com/Bloodstride-Labs/maskstride/discussions/9">Ask a question ↗</a></div>
+    </div>
+    <ul>
+      <li data-kind="Docs" data-level="Starter" data-issue="8">
+        <a href="https://github.com/Bloodstride-Labs/maskstride/issues/8">
+          <small><span>#8 · Docs</span>Starter</small>
+          <strong>Draw contours in full-image coordinates <span aria-hidden="true">↗</span></strong>
+          <p>Use the Python wheel and a small array.</p>
+          <b>NumPy</b>
+        </a>
+      </li>
+      <li data-kind="Browser" data-level="Starter" data-issue="10">
+        <a href="https://github.com/Bloodstride-Labs/maskstride/issues/10">
+          <small><span>#10 · Browser</span>Starter</small>
+          <strong>Explain a failed PNG download <span aria-hidden="true">↗</span></strong>
+          <p>Test the sample image and retry the export.</p>
+          <b>JavaScript</b>
+        </a>
+      </li>
+      <li data-kind="Python" data-level="Intermediate" data-issue="7">
+        <a href="https://github.com/Bloodstride-Labs/maskstride/issues/7">
+          <small><span>#7 · Python</span>Intermediate</small>
+          <strong>Reject invalid outline area limits <span aria-hidden="true">↗</span></strong>
+          <p>Run the generated clip and the media tests.</p>
+          <b>Python · PyAV</b>
+        </a>
+      </li>
+    </ul>
+  </section>
+  <section class="group" data-project="framegate" aria-labelledby="framegate">
+    <div class="group-top">
+      <h2 id="framegate"><img alt="" width="36" height="36" src="/framegate.svg">Framegate</h2>
+      <div><a href="https://github.com/Bloodstride-Labs/framegate/blob/harshitgupta31415/framegate-core/CONTRIBUTING.md">Setup guide ↗</a><a href="https://github.com/Bloodstride-Labs/framegate/discussions/16">Ask a question ↗</a></div>
+    </div>
+    <ul>
+      <li data-kind="Python" data-level="Intermediate" data-issue="14">
+        <a href="https://github.com/Bloodstride-Labs/framegate/issues/14">
+          <small><span>#14 · Python</span>Intermediate</small>
+          <strong>Add usage help to the video example <span aria-hidden="true">↗</span></strong>
+          <p>Check the help text and missing file path.</p>
+          <b>Python · OpenCV</b>
+        </a>
+      </li>
+      <li data-kind="Tests" data-level="Starter" data-issue="15">
+        <a href="https://github.com/Bloodstride-Labs/framegate/issues/15">
+          <small><span>#15 · Tests</span>Starter</small>
+          <strong>Test recovery after a short frame <span aria-hidden="true">↗</span></strong>
+          <p>Use the bundled WebAssembly module with two pixels.</p>
+          <b>Node.js 22+</b>
+        </a>
+      </li>
+      <li data-kind="Browser" data-level="Starter" data-issue="18">
+        <a href="https://github.com/Bloodstride-Labs/framegate/issues/18">
+          <small><span>#18 · Browser</span>Starter</small>
+          <strong>Select the command when copying fails <span aria-hidden="true">↗</span></strong>
+          <p>Try Python and npm with clipboard access denied.</p>
+          <b>JavaScript</b>
+        </a>
+      </li>
+    </ul>
+  </section>
+  <section class="group" data-project="windowjoin" aria-labelledby="windowjoin">
+    <div class="group-top">
+      <h2 id="windowjoin"><img alt="" width="36" height="36" src="/windowjoin.svg">Windowjoin</h2>
+      <div><a href="https://github.com/Bloodstride-Labs/windowjoin/blob/main/CONTRIBUTING.md">Setup guide ↗</a><a href="https://github.com/Bloodstride-Labs/windowjoin/discussions/14">Ask a question ↗</a></div>
+    </div>
+    <ul>
+      <li data-kind="Docs" data-level="Starter" data-issue="12">
+        <a href="https://github.com/Bloodstride-Labs/windowjoin/issues/12">
+          <small><span>#12 · Docs</span>Starter</small>
+          <strong>Keep missing values aligned with probes <span aria-hidden="true">↗</span></strong>
+          <p>Run a small example using the release wheel.</p>
+          <b>NumPy</b>
+        </a>
+      </li>
+      <li data-kind="Browser" data-level="Starter" data-issue="15">
+        <a href="https://github.com/Bloodstride-Labs/windowjoin/issues/15">
+          <small><span>#15 · Browser</span>Starter</small>
+          <strong>Keep keyboard focus on the chosen time <span aria-hidden="true">↗</span></strong>
+          <p>Try the sample timeline with Enter and Space.</p>
+          <b>JavaScript</b>
+        </a>
+      </li>
+      <li data-kind="Tests" data-level="Intermediate" data-issue="13">
+        <a href="https://github.com/Bloodstride-Labs/windowjoin/issues/13">
+          <small><span>#13 · Tests</span>Intermediate</small>
+          <strong>Test integer ticks against missing dates <span aria-hidden="true">↗</span></strong>
+          <p>Compare two views of the same timestamp array.</p>
+          <b>NumPy · pytest</b>
+        </a>
+      </li>
+    </ul>
+  </section>
+  <section class="group" data-project="pulse-asgi" aria-labelledby="pulse-asgi">
+    <div class="group-top">
+      <h2 id="pulse-asgi"><img alt="" width="36" height="36" src="/pulse-asgi.svg">Pulse ASGI</h2>
+      <div><a href="https://github.com/Bloodstride-Labs/pulse-asgi/blob/harshitgupta31415/implement-pulse/CONTRIBUTING.md">Setup guide ↗</a><a href="https://github.com/Bloodstride-Labs/pulse-asgi/discussions/15">Ask a question ↗</a></div>
+    </div>
+    <ul>
+      <li data-kind="Browser" data-level="Starter" data-issue="18">
+        <a href="https://github.com/Bloodstride-Labs/pulse-asgi/issues/18">
+          <small><span>#18 · Browser</span>Starter</small>
+          <strong>Give the two Copy buttons distinct names <span aria-hidden="true">↗</span></strong>
+          <p>Check each name and the feedback after copying.</p>
+          <b>HTML · Accessibility</b>
+        </a>
+      </li>
+      <li data-kind="Docs" data-level="Starter" data-issue="14">
+        <a href="https://github.com/Bloodstride-Labs/pulse-asgi/issues/14">
+          <small><span>#14 · Docs</span>Starter</small>
+          <strong>Put the FastAPI quickstart in runnable order <span aria-hidden="true">↗</span></strong>
+          <p>Try the release wheel in a fresh environment.</p>
+          <b>FastAPI · Linux</b>
+        </a>
+      </li>
+      <li data-kind="Python" data-level="Intermediate" data-issue="13">
+        <a href="https://github.com/Bloodstride-Labs/pulse-asgi/issues/13">
+          <small><span>#13 · Python</span>Intermediate</small>
+          <strong>Distinguish port errors from app path errors <span aria-hidden="true">↗</span></strong>
+          <p>Test both errors without launching a server.</p>
+          <b>Python · pytest</b>
+        </a>
+      </li>
+    </ul>
+  </section>
+  </div>
+  <section class="slice" id="setup">
+    <div class="tag">From a fork to a pull request</div>
+    <h2>Your first change</h2>
+    <ol>
+      <li><h3>Choose your setup</h3><p>Starter tasks use a browser, a release wheel or the bundled WebAssembly module. Intermediate tasks may need a local build or extra test dependencies. Check the project’s setup guide.</p></li>
+      <li><h3>Run the example</h3><p>Fork the repo, clone your fork and branch from the default branch. For a browser task, run this from the repo root and open <a href="http://127.0.0.1:8000/">localhost on port 8000</a>.</p>
+        <pre><code>python -m http.server 8000 --bind 127.0.0.1 --directory site</code></pre></li>
+      <li><h3>Share the result</h3><p>Run the checks listed in the issue. Open a focused pull request, link the issue and describe what you tested. If you get stuck, ask in the project’s welcome discussion with a small example.</p></li>
+    </ol>
+  </section>
+</main>
+<footer><div class="wrap bar"><a class="brand" href="/">Bloodstride Labs</a><a href="https://github.com/Bloodstride-Labs">GitHub ↗</a></div></footer>
+</body>
+</html>
