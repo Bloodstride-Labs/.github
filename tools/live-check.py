@@ -13,6 +13,7 @@ PAGES = {
     'maskstride': ('https://maskstride.vercel.app', ['OpenCV','NumPy','Pillow'], 'image-comparison.json'),
     'windowjoin': ('https://windowjoin.vercel.app', ['useCompact','codes'], 'results.json'),
     'pulse-asgi': ('https://pulse-asgi.vercel.app', ['Uvicorn','Granian','Hypercorn'], 'results.json'),
+    'bloodframe': (LABS+'/bloodframe', ['Bloodframe','Rolling window','group'], 'bloodframe.wasm'),
     'runmask': (LABS+'/runmask', ['Runmask','pycocotools','NumPy'], 'runmask.wasm'),
     'peakstride': (LABS+'/peakstride', ['Peakstride','NumPy reshape','NumPy reduceat'], 'peakstride.wasm'),
     '.github': (LABS, ['Framegate','Maskstride','Runmask','Peakstride','Windowjoin','Pulse ASGI'], 'github-stars.js')

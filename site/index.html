@@ -4,20 +4,25 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Bloodstride Labs — Open-source tools written in Blood</title>
 <meta name="theme-color" content="#0d090b">
-<meta name="description" content="Explore six Blood libraries for image and video processing, audio waveforms, time series and Python web services.">
+<meta name="description" content="Explore seven Blood libraries for image and video processing, audio waveforms, time series and Python web services.">
 <meta property="og:image" content="https://bloodstride-labs.vercel.app/logo.png"><link rel="canonical" href="https://bloodstride-labs.vercel.app/">
 <meta property="og:title" content="Bloodstride Labs"><meta property="og:description" content="Open-source software for images, video, audio, time series and Python web services.">
 <link rel="icon" href="./icon.png"><link rel="preload" href="./space.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="./brand.css">
 <script defer src="./github-stars.js"></script>
+<link rel="stylesheet" href="./family.css"><script defer src="./family.js"></script>
 </head>
 <body data-view="lab">
+<div class="family" role="navigation" aria-label="Bloodstride projects">
+<a href="https://bloodstride-labs.vercel.app/"><svg aria-hidden="true" viewBox="0 0 20 26"><path fill="#ff4d37" d="M10 0C8 6 1 11 1 17a9 9 0 0018 0C19 11 12 6 10 0Z"/><path fill="#8a0c1c" d="M10 9v15c9-2 8-8 0-15Z"/></svg>Bloodstride Labs</a>
+<a href="https://bloodstride-labs.vercel.app/#measurements">Compare</a><a href="https://bloodstride-labs.vercel.app/contribute">Contribute</a>
+<select aria-label="Switch project"><option value="https://bloodstride-labs.vercel.app/#projects">All projects</option><option value="https://maskstride.vercel.app/" >Maskstride</option><option value="https://framegate.vercel.app/" >Framegate</option><option value="https://windowjoin.vercel.app/" >Windowjoin</option><option value="https://pulse-asgi.vercel.app/" >Pulse ASGI</option><option value="https://bloodstride-labs.vercel.app/runmask" >Runmask</option><option value="https://bloodstride-labs.vercel.app/peakstride" >Peakstride</option><option value="https://bloodstride-labs.vercel.app/bloodframe" >Bloodframe</option></select></div>
 <header><div class="wrap bar"><a class="brand" href="#"><img src="./logo.png" width="40" height="40" alt="">Bloodstride Labs</a>
 <nav><a href="#projects">Projects</a><a href="#measurements">Benchmarks</a><a href="#research">Roadmap</a><a href="#contribute">Contribute</a><a class="gh" href="https://github.com/Bloodstride-Labs">Follow on GitHub ↗</a></nav></div></header>
 <main>
 <div class="top"><div class="wrap"><div class="pitch">
 <div class="tag"><i></i>Independent · Open source</div>
 <h1>Open-source<br>tools in <em>Blood.</em></h1>
-<p class="lead">Compare video frames, encode masks, explore audio waveforms, match events or serve a Python app. Try six open-source libraries with working examples.</p>
+<p class="lead">Compare video frames, encode masks, explore audio waveforms, match events or serve a Python app. Try seven open-source libraries with working examples.</p>
 <div class="calls"><a href="#projects">Explore projects ↓</a><a href="#contribute">Start contributing ↓</a></div></div>
 <canvas id="flare" aria-hidden="true"></canvas><button type="button" id="motion" aria-label="Pause motion">Ⅱ Pause motion</button>
 </div></div>
@@ -51,6 +56,11 @@
 <div class="tag">Mask encoding</div><h3><a href="/runmask">Runmask</a></h3>
 <p>Encode and decode binary masks in column order. Count pixels and measure intersection and union directly from uncompressed runs.</p><div class="projectLinks"><a href="/runmask">Compare masks ↗</a><a class="github-star" data-star-repo="Bloodstride-Labs/runmask" href="https://github.com/Bloodstride-Labs/runmask" aria-label="Star runmask on GitHub" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.9L12 18l-6.2 3.1L7 14.2 2 9.3l6.9-1Z"/></svg>Star<small class="star-extra">on GitHub</small><span class="star-count" hidden></span></a></div>
 </article>
+<article class="project" id="bloodframe">
+<div class="projectMeta"><img src="/bloodframe/mark.svg" alt="" width="50" height="50"><a href="https://github.com/Bloodstride-Labs/bloodframe/tree/main/native">Source ↗</a></div>
+<div class="tag">Columnar analytics</div><h3><a href="/bloodframe">Bloodframe</a></h3>
+<p>Filter nullable columns, group integer values and compute rolling statistics. The query engine is experimental.</p><div class="projectLinks"><a href="/bloodframe">Query a table ↗</a><a class="github-star" data-star-repo="Bloodstride-Labs/bloodframe" href="https://github.com/Bloodstride-Labs/bloodframe" aria-label="Star bloodframe on GitHub" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.9L12 18l-6.2 3.1L7 14.2 2 9.3l6.9-1Z"/></svg>Star<small class="star-extra">on GitHub</small><span class="star-count" hidden></span></a></div>
+</article>
 <article class="project" id="peakstride">
 <div class="projectMeta"><img src="/peakstride/mark.svg" alt="" width="50" height="50"><a href="https://github.com/Bloodstride-Labs/peakstride/tree/main/native">Source ↗</a></div>
 <div class="tag">Audio waveforms</div><h3><a href="/peakstride">Peakstride</a></h3>
@@ -71,12 +81,14 @@
 <a href="/contribute/?project=pulse-asgi"><img width="32" height="32" alt="" src="./pulse-asgi.svg"><span>Pulse ASGI<small>FastAPI, Python and accessible HTML</small></span><b aria-hidden="true">→</b></a>
 <a href="/contribute/?project=runmask"><img width="32" height="32" alt="" src="/runmask/mark.svg"><span>Runmask<small>Image data, JavaScript and Blood</small></span><b aria-hidden="true">→</b></a>
 <a href="/contribute/?project=peakstride"><img width="32" height="32" alt="" src="/peakstride/mark.svg"><span>Peakstride<small>Audio, JavaScript and Blood</small></span><b aria-hidden="true">→</b></a>
+<a href="/contribute/?project=bloodframe"><img width="32" height="32" alt="" src="/bloodframe/mark.svg"><span>Bloodframe<small>Tables, queries and Blood</small></span><b aria-hidden="true">→</b></a>
   </div>
 </section>
 <section class="slice" id="measurements">
   <div class="tag">03 &nbsp; / &nbsp; Benchmarks</div>
   <h2>Compare the workflows.</h2>
   <p class="detail">Pick a workload to see the measured alternatives, timing conditions and raw results. Each project has its own test setup.</p>
+  <p class="fine">Bloodframe is experimental. <a href="https://github.com/Bloodstride-Labs/bloodframe/milestones">Follow its development roadmap ↗</a></p>
   <div class="studyList">
   <a href="https://framegate.vercel.app/#benchmarks"><span><strong>Framegate</strong><small>Changed pixels and bounds</small></span><span>OpenCV, NumPy, Rust wide and Rust imageproc</span><b aria-hidden="true">↗</b></a>
   <a href="https://maskstride.vercel.app/#bench"><span><strong>Maskstride</strong><small>Mask overlap and image processing</small></span><span>OpenCV, NumPy, packed NumPy, pycocotools, Rust ultrafast-pycocotools and Pillow</span><b aria-hidden="true">↗</b></a>
