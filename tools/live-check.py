@@ -32,6 +32,8 @@ def read(url):
     for attempt in range(3):
         try:
             req = urllib.request.Request(url, headers={'User-Agent':'Bloodstride-site-monitor'})
+            if url.startswith('https://api.github.com/repos/Bloodstride-Labs/') and os.getenv('GH_TOKEN'):
+                req.add_unredirected_header('Authorization', 'Bearer ' + os.environ['GH_TOKEN'])
             with urllib.request.urlopen(req, timeout=18) as response:
                 data = response.read(10_000_001)
             if not data or len(data)>10_000_000:

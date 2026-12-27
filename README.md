@@ -21,4 +21,4 @@ Open [the local homepage](http://127.0.0.1:8000/) and [contributor directory](ht
 
 ## Deployment
 
-Site checks validate the static files and attach a seven-day preview artifact. Production publication uses the Vercel browser uploader. Run [the deployment monitor](https://github.com/Bloodstride-Labs/.github/actions/workflows/live-check.yml) after publishing. It also checks public pages and contributor queues daily at 06:23 UTC.
+Site checks validate the static files and attach a seven-day preview artifact. The [fork workflow](https://github.com/harshitgupta31415/.github/actions/workflows/publish-reviewed-site.yml) checks main hourly and copies changed public files to the production branch. Branch tracking on Vercel uses `harshitgupta31415/production`. Dispatch the workflow to sync sooner. Run [the deployment monitor](https://github.com/Bloodstride-Labs/.github/actions/workflows/live-check.yml) after publishing. It also checks public pages and contributor queues daily at 06:23 UTC.
