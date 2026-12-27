@@ -29,14 +29,19 @@ async function test(mode) {
   }
   const fetch = async (url,opts)=>{
     assert.equal(opts.credentials,'omit')
-    const group = groups.find(g=>url.includes('/'+g.dataset.project+'/'))
+    const request = new URL(url)
+    assert.equal(request.pathname,'/search/issues')
+    assert.match(request.searchParams.get('q'),/-linked:pr/)
     if(mode==='offline')throw Error('offline')
-    const list = group.tasks.map(t=>({number:Number(t.dataset.issue),assignees:[]}))
-    if(mode==='prune') {
-      list.splice(0,1)
-      if(list.length)list[0].assignees.push({login:'busy'})
-    }
-    return {ok:mode!=='rate',json:async()=>mode==='invalid' ? [{}] : list}
+    const items=groups.flatMap(g=>g.tasks.slice(mode==='prune'?2:0).map(t=>({
+      html_url:'https://github.com/Bloodstride-Labs/'+g.dataset.project+'/issues/'+t.dataset.issue
+    })))
+    const split=mode==='pages' ? 100 : 0
+    if(split)for(let i=0;i<100;i++)items.unshift({html_url:'https://github.com/Bloodstride-Labs/extra/issues/'+i})
+    const start=(Number(request.searchParams.get('page'))-1)*100
+    return {ok:mode!=='rate',json:async()=>mode==='invalid'?{}:{
+      items:items.slice(start,start+100), total_count:items.length, incomplete_results:mode==='partial'
+    }}
   }
   const location={href:origin+'?project=runmask',search:'?project=runmask'}
   const document={getElementById:id=>fields[id],querySelectorAll:()=>groups}
@@ -53,7 +58,7 @@ async function test(mode) {
   } else {
     assert.equal(visible().length,all.length)
   }
-  if(mode!=='ok') {
+  if(!['ok','pages'].includes(mode)) {
     if(mode!=='prune')assert.match(fields.result.textContent,/Check availability/)
     return
   }
@@ -78,4 +83,4 @@ async function test(mode) {
   assert.equal(visible().length,all.length)
   console.log(cases,'combinations checked for',all.length,'tasks')
 }
-Promise.all(['ok','offline','prune','rate','invalid'].map(test)).then(()=>console.log('All contribution checks passed'))
+Promise.all(['ok','offline','prune','rate','invalid','partial','pages'].map(test)).then(()=>console.log('All contribution checks passed'))
