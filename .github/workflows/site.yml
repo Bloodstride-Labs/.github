@@ -10,6 +10,9 @@ jobs:
       - run: |
           test -s profile/README.md
           test -s PROJECTS.md
+          grep -Fq "github.com/Bloodstride-Labs/pulse-asgi" profile/README.md
+          grep -Fq "profile/README.md" README.md
+          grep -Fq "github.com/Bloodstride-Labs/bloodframe" profile/README.md
           node --check site/flare.js
           node tests/contribute.cjs
           for project in csvstride jsonstride textstride forgestride runmask peakstride sheetstride pagestride docstride mathstride; do
@@ -21,7 +24,6 @@ jobs:
           for f in index.html logo.png icon.png space.woff2 brand.css FONT-LICENSE.txt; do test -s "site/$f"; done
           for project in maskstride framegate windowjoin pulse-asgi; do
             grep -Fq "github.com/Bloodstride-Labs/$project" profile/README.md
-            grep -Fq "github.com/Bloodstride-Labs/$project" README.md
             grep -Fq "https://$project.vercel.app/" site/index.html
           done
           for icon in maskstride.png framegate.svg windowjoin.svg pulse-asgi.svg; do test -s "site/$icon"; done
