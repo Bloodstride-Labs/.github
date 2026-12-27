@@ -4,15 +4,20 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Start contributing · Bloodstride Labs</title>
-<meta name="description" content="Browse first contributions in Python, browser code, tests and documentation across six Bloodstride Labs projects.">
+<meta name="description" content="Browse first contributions in Python, browser code, tests and documentation across seven Bloodstride Labs projects.">
 <meta name="theme-color" content="#0d090b">
 <link rel="canonical" href="https://bloodstride-labs.vercel.app/contribute/">
 <link rel="icon" href="/icon.png">
 <link rel="stylesheet" href="/brand.css">
 <link rel="stylesheet" href="/contribute/tasks.css">
 <script defer src="/contribute/tasks.js"></script>
+<link rel="stylesheet" href="/family.css"><script defer src="/family.js"></script>
 </head>
 <body>
+<div class="family" role="navigation" aria-label="Bloodstride projects">
+<a href="https://bloodstride-labs.vercel.app/"><svg aria-hidden="true" viewBox="0 0 20 26"><path fill="#ff4d37" d="M10 0C8 6 1 11 1 17a9 9 0 0018 0C19 11 12 6 10 0Z"/><path fill="#8a0c1c" d="M10 9v15c9-2 8-8 0-15Z"/></svg>Bloodstride Labs</a>
+<a href="https://bloodstride-labs.vercel.app/#measurements">Compare</a><a href="https://bloodstride-labs.vercel.app/contribute">Contribute</a>
+<select aria-label="Switch project"><option value="https://bloodstride-labs.vercel.app/#projects">All projects</option><option value="bloodframe">Bloodframe</option><option value="https://maskstride.vercel.app/" >Maskstride</option><option value="https://framegate.vercel.app/" >Framegate</option><option value="https://windowjoin.vercel.app/" >Windowjoin</option><option value="https://pulse-asgi.vercel.app/" >Pulse ASGI</option><option value="https://bloodstride-labs.vercel.app/runmask" >Runmask</option><option value="https://bloodstride-labs.vercel.app/peakstride" >Peakstride</option><option value="https://bloodstride-labs.vercel.app/bloodframe" >Bloodframe</option></select></div>
 <header class="wrap bar">
   <a class="brand" href="/"><img src="/logo.png" width="40" height="40" alt="">Bloodstride Labs</a>
   <a href="/#projects">Projects ↗</a>
@@ -25,7 +30,7 @@
     <a href="#setup">How to set up and send a PR ↓</a>
   </div>
   <div id="filters" hidden>
-    <label>Project<select id="project"><option value="">All projects</option><option value="maskstride">Maskstride</option><option value="framegate">Framegate</option><option value="windowjoin">Windowjoin</option><option value="pulse-asgi">Pulse ASGI</option><option value="runmask">Runmask</option><option value="peakstride">Peakstride</option></select></label>
+    <label>Project<select id="project"><option value="">All projects</option><option value="bloodframe">Bloodframe</option><option value="maskstride">Maskstride</option><option value="framegate">Framegate</option><option value="windowjoin">Windowjoin</option><option value="pulse-asgi">Pulse ASGI</option><option value="runmask">Runmask</option><option value="peakstride">Peakstride</option></select></label>
     <label>Skill<select id="kind"><option value="">All skills</option><option value="Browser">Browser · HTML &amp; JS</option><option value="Python">Python</option><option value="Blood">Blood</option><option value="Tests">Testing</option><option value="Docs">Documentation</option></select></label>
     <label>Difficulty<select id="level"><option value="">All levels</option><option>Starter</option><option>Intermediate</option></select></label>
     <button type="button" id="clear">Reset filters</button>
@@ -34,6 +39,29 @@
     <a href="https://github.com/issues?q=org%3ABloodstride-Labs%20is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22%20no%3Aassignee">All open beginner issues ↗</a>
   </div>
   <div id="groups">
+  <section class="group" data-project="bloodframe" aria-labelledby="bloodframe">
+    <div class="group-top"><h2 id="bloodframe"><img alt="" width="36" height="36" src="/bloodframe/mark.svg">Bloodframe</h2>
+    <div><a href="https://github.com/Bloodstride-Labs/bloodframe/blob/main/CONTRIBUTING.md">Setup guide ↗</a><a href="https://github.com/Bloodstride-Labs/bloodframe/discussions/38">Ask a question ↗</a></div></div>
+    <p class="detail">Take on a larger feature in the <a href="https://github.com/Bloodstride-Labs/bloodframe/milestones">six development milestones</a>, or try a small change below.</p>
+    <ul>
+      <li data-kind="Docs" data-level="Starter" data-issue="1">
+        <a href="https://github.com/Bloodstride-Labs/bloodframe/issues/1"><small><span>#1 · Docs</span>Starter</small><strong>Explain nullable groups ↗</strong><p>Write a six-row example with empty groups.</p><b>Docs</b></a>
+      </li>
+      <li data-kind="Tests Blood" data-level="Intermediate" data-issue="2">
+        <a href="https://github.com/Bloodstride-Labs/bloodframe/issues/2"><small><span>#2 · Tests Blood</span>Intermediate</small><strong>Check inclusive bounds ↗</strong><p>Test both signed endpoints and reversed bounds.</p><b>Tests Blood</b></a>
+      </li>
+      <li data-kind="Tests Blood" data-level="Intermediate" data-issue="13">
+        <a href="https://github.com/Bloodstride-Labs/bloodframe/issues/13"><small><span>#13 · Tests Blood</span>Intermediate</small><strong>Exercise repeated row IDs ↗</strong><p>Test reusable outputs and empty groups.</p><b>Tests Blood</b></a>
+      </li>
+      <li data-kind="Browser" data-level="Starter" data-issue="24">
+        <a href="https://github.com/Bloodstride-Labs/bloodframe/issues/24"><small><span>#24 · Browser</span>Starter</small><strong>Reset the interactive table ↗</strong><p>Restore both slider values and recompute.</p><b>Browser</b></a>
+      </li>
+      <li data-kind="Tests" data-level="Starter" data-issue="27">
+        <a href="https://github.com/Bloodstride-Labs/bloodframe/issues/27"><small><span>#27 · Tests</span>Starter</small><strong>Verify typed array offsets ↗</strong><p>Check guard values around a subarray.</p><b>Tests</b></a>
+      </li>
+    </ul>
+  </section>
+
   <section class="group" data-project="maskstride" aria-labelledby="maskstride">
     <div class="group-top">
       <h2 id="maskstride"><img alt="" width="36" height="36" src="/maskstride.png">Maskstride</h2>
@@ -232,7 +260,7 @@
     <h2>Your first change</h2>
     <ol>
       <li><h3>Choose your setup</h3><p>Starter tasks use a browser, a release wheel or the bundled WebAssembly module. Intermediate tasks may need a local build or extra test dependencies. Check the project’s setup guide.</p></li>
-      <li><h3>Run the example</h3><p>Fork the repo, clone your fork and branch from the default branch. For a browser task, use <code>web</code> for Runmask and Peakstride, or <code>site</code> for the other projects. Run the matching command from the repo root and open <a href="http://127.0.0.1:8000/">localhost on port 8000</a>.</p>
+      <li><h3>Run the example</h3><p>Fork the repo, clone your fork and branch from the default branch. For a browser task, use <code>web</code> for Runmask, Peakstride and Bloodframe, or <code>site</code> for the other projects. Run the matching command from the repo root and open <a href="http://127.0.0.1:8000/">localhost on port 8000</a>.</p>
         <pre><code>python -m http.server 8000 --bind 127.0.0.1 --directory site
 python -m http.server 8000 --bind 127.0.0.1 --directory web</code></pre></li>
       <li><h3>Share the result</h3><p>Run the checks listed in the issue. Open a focused pull request, link the issue and describe what you tested. If you get stuck, ask in the project’s welcome discussion with a small example.</p></li>

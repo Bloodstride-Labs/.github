@@ -4,6 +4,7 @@
 
 | Repository | What it does | Links |
 | --- | --- | --- |
+| **[Bloodframe](https://github.com/Bloodstride-Labs/bloodframe)** | Filter nullable columns, group integer values and compute rolling statistics. The query engine is experimental. | [Live table](https://bloodstride-labs.vercel.app/bloodframe) · [Roadmap](https://github.com/Bloodstride-Labs/bloodframe/milestones) |
 | **[Maskstride](https://github.com/Bloodstride-Labs/maskstride)** | Segment photos and video, trace object outlines and holes, and compare masks with IoU or Dice. | [v0.3.0](https://github.com/Bloodstride-Labs/maskstride/releases/tag/v0.3.0) · [Website](https://maskstride.vercel.app/) |
 | **[Framegate](https://github.com/Bloodstride-Labs/framegate)** | Count changed pixels between frames and find the bounds of the motion in one pass. Inspect a tile grid for local changes. | [v0.1.5](https://github.com/Bloodstride-Labs/framegate/releases/tag/v0.1.5) · [Website](https://framegate.vercel.app/) |
 | **[Windowjoin](https://github.com/Bloodstride-Labs/windowjoin)** | Build a grouped index once and reuse it across batches. Match events to earlier, later or nearest readings with NumPy or Arrow. | [v0.6.0](https://github.com/Bloodstride-Labs/windowjoin/releases/tag/v0.6.0) · [Website](https://windowjoin.vercel.app/) |
