@@ -4,9 +4,9 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Bloodstride Labs — Open-source tools written in Blood</title>
 <meta name="theme-color" content="#0d090b">
-<meta name="description" content="Explore Maskstride, Framegate, Windowjoin and Pulse ASGI, built in Blood for computer vision, time series and Python web services.">
+<meta name="description" content="Explore six Blood libraries for image and video processing, audio waveforms, time series and Python web services.">
 <meta property="og:image" content="https://bloodstride-labs.vercel.app/logo.png"><link rel="canonical" href="https://bloodstride-labs.vercel.app/">
-<meta property="og:title" content="Bloodstride Labs"><meta property="og:description" content="Open-source software for images, video, time series and Python web services.">
+<meta property="og:title" content="Bloodstride Labs"><meta property="og:description" content="Open-source software for images, video, audio, time series and Python web services.">
 <link rel="icon" href="./icon.png"><link rel="preload" href="./space.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="./brand.css">
 <script defer src="./github-stars.js"></script>
 </head>
@@ -17,7 +17,7 @@
 <div class="top"><div class="wrap"><div class="pitch">
 <div class="tag"><i></i>Independent · Open source</div>
 <h1>Open-source<br>tools in <em>Blood.</em></h1>
-<p class="lead">Process images and video, look up time-series events or serve a Python app. Explore four projects with source code, releases and working examples.</p>
+<p class="lead">Compare video frames, encode masks, explore audio waveforms, match events or serve a Python app. Try six open-source libraries with working examples.</p>
 <div class="calls"><a href="#projects">Explore projects ↓</a><a href="#contribute">Start contributing ↓</a></div></div>
 <canvas id="flare" aria-hidden="true"></canvas><button type="button" id="motion" aria-label="Pause motion">Ⅱ Pause motion</button>
 </div></div>
@@ -46,6 +46,16 @@
 <div class="tag">Python server</div><h3><a href="https://pulse-asgi.vercel.app/">Pulse ASGI</a></h3>
 <p>Serve FastAPI and Starlette applications over HTTP/1.1 and WebSockets. This experimental alpha targets Linux x86-64.</p><div class="projectLinks"><a href="https://pulse-asgi.vercel.app/">Explore Pulse ↗</a><a class="github-star" data-star-repo="Bloodstride-Labs/pulse-asgi" href="https://github.com/Bloodstride-Labs/pulse-asgi" aria-label="Star pulse-asgi on GitHub" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.9L12 18l-6.2 3.1L7 14.2 2 9.3l6.9-1Z"/></svg>Star<small class="star-extra">on GitHub</small><span class="star-count" hidden></span></a></div>
 </article>
+<article class="project" id="runmask">
+<div class="projectMeta"><img src="/runmask/mark.svg" alt="" width="50" height="50"><a href="https://github.com/Bloodstride-Labs/runmask/tree/main/native">Source ↗</a></div>
+<div class="tag">Mask encoding</div><h3><a href="/runmask">Runmask</a></h3>
+<p>Encode and decode binary masks in column order. Count pixels and measure intersection and union directly from uncompressed runs.</p><div class="projectLinks"><a href="/runmask">Compare masks ↗</a><a class="github-star" data-star-repo="Bloodstride-Labs/runmask" href="https://github.com/Bloodstride-Labs/runmask" aria-label="Star runmask on GitHub" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.9L12 18l-6.2 3.1L7 14.2 2 9.3l6.9-1Z"/></svg>Star<small class="star-extra">on GitHub</small><span class="star-count" hidden></span></a></div>
+</article>
+<article class="project" id="peakstride">
+<div class="projectMeta"><img src="/peakstride/mark.svg" alt="" width="50" height="50"><a href="https://github.com/Bloodstride-Labs/peakstride/tree/main/native">Source ↗</a></div>
+<div class="tag">Audio waveforms</div><h3><a href="/peakstride">Peakstride</a></h3>
+<p>Summarize multichannel PCM16 samples. Merge waveform windows while preserving peaks, energy and exact sample counts.</p><div class="projectLinks"><a href="/peakstride">Explore waveforms ↗</a><a class="github-star" data-star-repo="Bloodstride-Labs/peakstride" href="https://github.com/Bloodstride-Labs/peakstride" aria-label="Star peakstride on GitHub" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.9L12 18l-6.2 3.1L7 14.2 2 9.3l6.9-1Z"/></svg>Star<small class="star-extra">on GitHub</small><span class="star-count" hidden></span></a></div>
+</article>
 </div></section>
 <section class="slice feature" id="contribute" aria-labelledby="start-heading">
   <div>
@@ -59,6 +69,8 @@
 <a href="/contribute/?project=framegate"><img width="32" height="32" alt="" src="./framegate.svg"><span>Framegate<small>Python, JavaScript and WebAssembly</small></span><b aria-hidden="true">→</b></a>
 <a href="/contribute/?project=windowjoin"><img width="32" height="32" alt="" src="./windowjoin.svg"><span>Windowjoin<small>NumPy, Python and keyboard navigation</small></span><b aria-hidden="true">→</b></a>
 <a href="/contribute/?project=pulse-asgi"><img width="32" height="32" alt="" src="./pulse-asgi.svg"><span>Pulse ASGI<small>FastAPI, Python and accessible HTML</small></span><b aria-hidden="true">→</b></a>
+<a href="/contribute/?project=runmask"><img width="32" height="32" alt="" src="/runmask/mark.svg"><span>Runmask<small>Image data, JavaScript and Blood</small></span><b aria-hidden="true">→</b></a>
+<a href="/contribute/?project=peakstride"><img width="32" height="32" alt="" src="/peakstride/mark.svg"><span>Peakstride<small>Audio, JavaScript and Blood</small></span><b aria-hidden="true">→</b></a>
   </div>
 </section>
 <section class="slice feature" id="measurements">
