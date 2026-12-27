@@ -15,45 +15,43 @@ function profile(points,c){
  const g=new T.LatheGeometry(points.map(([x,y])=>new T.Vector2(x,y)),64)
  return mesh(g,c)
 }
-function mask(){
- const shape=new T.Shape()
- shape.moveTo(0,.63)
- shape.bezierCurveTo(.68,1.23,1.61,.54,2.65,1.22)
- shape.bezierCurveTo(2.46,-.42,1.73,-1.47,.58,-.58)
- shape.quadraticCurveTo(.29,-.43,0,-1.14)
- shape.quadraticCurveTo(-.29,-.43,-.58,-.58)
- shape.bezierCurveTo(-1.73,-1.47,-2.46,-.42,-2.65,1.22)
- shape.bezierCurveTo(-1.61,.54,-.68,1.23,0,.63)
- for(const s of [-1,1]){
- let p=new T.Path();p.moveTo(s*.49,.04);p.bezierCurveTo(s*.8,.5,s*1.68,.32,s*2,.41);p.bezierCurveTo(s*1.62,-.32,s*.9,-.48,s*.49,.04)
- shape.holes.push(p)
+function butterfly(){
+ const gold=0xffbe7a, ember=0xff6729, coral=0xff3333, ruby=0xc70e30, shadow=0x370821
+ function bead(x,y,z,r,c,sx=1,sy=1,sz=1){
+   mesh(new T.SphereGeometry(r,12,8).scale(sx,sy,sz),c,x,y,z)
  }
- for(const [offset,color,scale] of [[-.22,D,1.045],[0,R,1]]){
- const g=new T.ExtrudeGeometry(shape,{curveSegments:22,depth:.17,bevelThickness:.065,bevelSize:.065,bevelSegments:4})
- const old=g.attributes.position,arr=[]
-  function split(a,b,c,n){
-   const pairs=[[a,b,c],[b,c,a],[c,a,b]].sort((u,v)=>v[0].distanceToSquared(v[1])-u[0].distanceToSquared(u[1]))
-   const [x,y,z]=pairs[0]
-   if(n<8 && x.distanceToSquared(y)>.095){
-    const mid=x.clone().lerp(y,.5)
-    split(x,mid,z,n+1);split(mid,y,z,n+1)
-   }else arr.push(...x.toArray(),...y.toArray(),...z.toArray())
-  }
-  for(let idx=0;idx<old.count;idx+=3)split(...[0,1,2].map(i=>new T.Vector3().fromBufferAttribute(old,idx+i)),0)
-  g.setAttribute('position',new T.Float32BufferAttribute(arr,3))
-  const p=g.attributes.position
- for(let i=0;i<p.count;i++){
- const x=p.getX(i),y=p.getY(i)
- p.setXYZ(i,x*scale,y*scale*1.22,offset+p.getZ(i)-.175*x*x+.38*Math.exp(-6*x*x)*(1-y))
- }
- g.computeVertexNormals();mesh(g,color)
+ function panel(s,points,color,z,thickness=.055,edge=.024){
+   const path=new T.Shape()
+   path.moveTo(s*points[0],points[1])
+   for(let i=2;i<points.length;i+=6)
+     path.bezierCurveTo(s*points[i],points[i+1],s*points[i+2],points[i+3],s*points[i+4],points[i+5])
+   path.closePath()
+   const g=new T.ExtrudeGeometry(path,{curveSegments:7,depth:thickness,bevelThickness:edge,bevelSize:edge,bevelSegments:2})
+   mesh(g,color,0,0,z)
  }
  for(const s of [-1,1]){
- for(let j=0;j<4;j++){const x=1.85+j*.15;ball(s*x,.57+j*.085,.25-.175*x*x,.048,G)}
- wire([[s*.32,.58,.39],[s*1,.79,.08],[s*1.8,.75,-.29],[s*2.48,1.16,-.83]],.033,G)
+   panel(s,[.09,.16, .4,1.12,1.9,2.17,2.56,2.01, 2.79,1.94,2.24,.29,1.83,.05, 1.54,-.14,.55,-.17,.09,.16],shadow,0,.09,.045)
+   panel(s,[.07,.01, 1.2,.26,2.34,.06,1.95,-.6, 1.81,-.98,1.94,-1.22,1.42,-1.54, .75,-2,.3,-1.51,.07,.01],shadow,-.1,.1,.05)
+   panel(s,[.21,.27, .5,1,1.59,1.74,2.19,1.81, 1.89,1.5,1.11,.66,.21,.27],ruby,.13)
+   panel(s,[.37,.26, 1,.54,1.62,1.08,1.96,1.42, 2.06,.95,1.56,.42,.37,.26],ember,.13)
+   panel(s,[.55,.18, 1.49,.32,1.76,.54,2,.89, 1.93,.05,1.19,-.03,.55,.18],coral,.13)
+   panel(s,[.13,-.04, .54,-.28,.85,-1.2,.78,-1.42, .45,-1.31,.25,-.77,.13,-.04],coral,.035)
+   panel(s,[.23,-.08, .73,-.38,1.18,-.93,1.28,-1.36, .98,-1.53,.86,-.9,.23,-.08],ember,.03)
+   panel(s,[.35,-.04, 1.13,-.19,1.67,-.69,1.61,-1.12, 1.37,-1.27,1.03,-.53,.35,-.04],ruby,.025)
+   panel(s,[.51,.005, 1.23,-.115,1.63,.14,1.7,-.55, 1.44,-.38,.92,-.15,.51,.005],coral,.02)
+   for(let j=0;j<7;j++){
+     bead(s*(2.42-.074*j),1.84-.224*j,.145,.061-j*.004,gold,1,1.42,.6)
+     bead(s*(1.81-.078*j-.014*j*j),-.43-.24*j+.009*j*j,.066,.044,gold)
+   }
+   wire([[s*.04,.57,.22],[s*.12,1.03,.25],[s*.43,1.38,.21],[s*.52,1.48,.2]],.022,gold)
+   bead(s*.52,1.48,.2,.054,gold)
  }
- mesh(new T.OctahedronGeometry(.25),G,0,.47,.55).scale.set(.8,1.4,.6)
+ bead(0,-.23,.21,.12,0x611029,1,7,.88)
+ bead(0,.22,.24,.144,0xff8149,1,2.15,1)
+ bead(0,.62,.235,.124,gold)
+ for(let i=0;i<6;i++)bead(0,-.21-.13*i,.275,.102-i*.009,ember,1,.45,.6)
 }
+
 function phones(){
  for(const z of [-.21,.21])mesh(new T.TorusGeometry(2.1,.105,12,64,pi),S,0,.04,z)
  mesh(new T.TorusGeometry(2.12,.255,16,54,pi*.81).scale(1,1,1.74),K,0,0,0,0,0,.095*pi)
@@ -85,7 +83,7 @@ function database(){
  box(.98,-.41,1.88,2.47,2.16,.22,K,.14)
  for(let i=0;i<4;i++)for(let j=0;j<4;j++)box(.16+i*.55,.34-j*.5,2.025,.49,.41,.12,j===0?L:i===1?G:0x875255,.045)
 }
-for(const [name,build] of Object.entries({runmask:mask,peakstride:phones,bloodframe:database})){
+for(const [name,build] of Object.entries({runmask:butterfly,peakstride:phones,bloodframe:database})){
  root=new T.Group();build();root.updateMatrixWorld(true)
  const bounds=new T.Box3().setFromObject(root),center=bounds.getCenter(new T.Vector3())
  const vertices=[],faces=[],map=new Map()
