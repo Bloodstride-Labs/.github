@@ -4,6 +4,10 @@
 
 | Repository | What it does | Links |
 | --- | --- | --- |
+| **[Sheetstride](https://github.com/Bloodstride-Labs/sheetstride)** | Turn tab-separated rows into an Excel workbook with filters, frozen headers and typed numbers. | [Demo](https://bloodstride-labs.vercel.app/sheetstride) · [API](https://github.com/Bloodstride-Labs/sheetstride#input-contract) |
+| **[Docstride](https://github.com/Bloodstride-Labs/docstride)** | Write editable Word documents with headings, tables and page breaks from plain text. | [Demo](https://bloodstride-labs.vercel.app/docstride) · [API](https://github.com/Bloodstride-Labs/docstride#input-contract) |
+| **[Pagestride](https://github.com/Bloodstride-Labs/pagestride)** | Create paginated A4 PDFs with wrapped text, section headings and page numbers. | [Demo](https://bloodstride-labs.vercel.app/pagestride) · [API](https://github.com/Bloodstride-Labs/pagestride#input-contract) |
+| **[Mathstride](https://github.com/Bloodstride-Labs/mathstride)** | Summarize numeric data, fit a line and multiply rectangular matrices in double precision. | [Demo](https://bloodstride-labs.vercel.app/mathstride) · [API](https://github.com/Bloodstride-Labs/mathstride#input-contract) |
 | **[Bloodframe](https://github.com/Bloodstride-Labs/bloodframe)** | Filter nullable columns, group integer values and compute rolling statistics. The query engine is experimental. | [Live table](https://bloodframe.vercel.app) · [Roadmap](https://github.com/Bloodstride-Labs/bloodframe/milestones) |
 | **[Maskstride](https://github.com/Bloodstride-Labs/maskstride)** | Segment photos and video, trace object outlines and holes, and compare masks with IoU or Dice. | [v0.3.0](https://github.com/Bloodstride-Labs/maskstride/releases/tag/v0.3.0) · [Website](https://maskstride.vercel.app/) |
 | **[Framegate](https://github.com/Bloodstride-Labs/framegate)** | Count changed pixels between frames and find the bounds of the motion in one pass. Inspect a tile grid for local changes. | [v0.1.5](https://github.com/Bloodstride-Labs/framegate/releases/tag/v0.1.5) · [Website](https://framegate.vercel.app/) |
