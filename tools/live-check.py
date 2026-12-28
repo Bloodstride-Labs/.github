@@ -64,6 +64,9 @@ def inspect(name):
             if len(data)!=30 or sum('allFocused' in row for row in data)!=6:
                 raise ValueError('Incomplete comparison coverage')
         if name=='.github':
+            lab=read(LABS+'/workflows/').decode()
+            if 'Build report' not in lab or 'createLab' not in read(LABS+'/workflows/core.mjs').decode():
+                raise ValueError('Report Lab missing')
             guide=read(LABS+'/contribute').decode()
             if not all('data-project="'+n+'"' in guide for n in PAGES if n!='.github'):
                 raise ValueError('Incomplete contribution directory')

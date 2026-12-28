@@ -19,6 +19,17 @@ Open [the local homepage](http://127.0.0.1:8000/) and [contributor directory](ht
 - Add demos to [the homepage](site/index.html). When embedding a demo, retain its license and use the correct subdirectory for assets.
 - Use [the contributor directory](site/contribute/index.html) for scoped tasks. Check each link against the project’s open issues, assignees and linked pull requests.
 
+## Report Lab
+
+The [Report Lab](https://bloodstride-labs.vercel.app/workflows/) combines seven libraries. To refresh the browser builds from clean sibling repositories, run the following from the checkout.
+
+~~~sh
+python tools/sync-workflows.py
+node tests/workflows.mjs
+~~~
+
+Check the generated adapters against their sources and review the binary changes before submitting a PR. The browser loads the modules locally and never sends file contents to a server.
+
 ## Deployment
 
 Site checks validate the static files and attach a seven-day preview artifact. The [fork workflow](https://github.com/harshitgupta31415/.github/actions/workflows/publish-reviewed-site.yml) checks main hourly and copies changed public files to the production branch. Branch tracking on Vercel uses `harshitgupta31415/production`. Dispatch the workflow to sync sooner. Run [the deployment monitor](https://github.com/Bloodstride-Labs/.github/actions/workflows/live-check.yml) after publishing. It also checks public pages and contributor queues daily at 06:23 UTC.
