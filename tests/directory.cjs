@@ -18,6 +18,8 @@ const groups=[...html.matchAll(/data-group="([^"]+)"[\s\S]*?<h3[^>]*>([^<]+)<\/h
         assert(markup.includes('href="https://github.com/'+repo+'"'))
         assert(markup.includes('href="/contribute?project='+id+'"'))
         assert(markup.includes('href="/docs/'+id+'/"'))
+        const domain=({'sheetstride':'sheetstride-eta','peakstride':'peakstride-two'})[id] || id
+        assert(markup.includes('href="https://'+domain+'.vercel.app/'),id)
         const guide=fs.readFileSync('site/docs/'+id+'/index.html','utf8')
         for(const required of ['<h1>', 'Expected result', '<pre><code>', 'github.com/'+repo, '/contribute?project='+id]) assert(guide.includes(required),id)
         const measured=['pulse-asgi','framegate','windowjoin','maskstride','peakstride'].includes(id)
