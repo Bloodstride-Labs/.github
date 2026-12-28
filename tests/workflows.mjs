@@ -22,3 +22,25 @@ assert.throws(()=>lab.build('region,amount\nA,3.14',opts))
 assert.throws(()=>lab.build('region,amount\nA',opts))
 assert.throws(()=>lab.build('region,amount',opts))
 console.log('Both reports, four export types, nulls, overlap and invalid inputs passed')
+
+const hierarchy=lab.build('region,code,amount\n123,001,0\n123,001,\n123,002,4',
+  {...opts,subgroup:'code'})
+assert.equal(hierarchy.total.sum,'4')
+assert.equal(hierarchy.quality[0].missing,1)
+assert.equal(hierarchy.details[0].zeros,1)
+assert.equal(hierarchy.details[0].missingPercent,50)
+assert.throws(()=>lab.build('region,amount\nEast,7',{...opts,subgroup:'absent'}))
+for(const format of ['pdf','docx','xlsx','json'])assert.ok(lab.encode(hierarchy,format).length>100)
+const doc=new TextDecoder().decode(lab.encode(hierarchy,'docx'))
+assert.equal((doc.match(/<w:tbl>/g)||[]).length,2)
+const book=new TextDecoder().decode(lab.encode(hierarchy,'xlsx'))
+assert.ok(book.includes('>123</t>')&&book.includes('>001</t>'))
+console.log('Two-level reports, zero counts, missing data and text identifiers passed')
+
+const checks=await readFile('site/validation/index.html','utf8')
+const links=[...checks.matchAll(/<article id="([a-z-]+)">/g)].map(m=>m[1])
+assert.equal(new Set(links).size,17)
+for(const name of links){
+  assert.ok(checks.includes('github.com/Bloodstride-Labs/'+name+'/pull/'))
+  await readFile('site/docs/'+name+'/index.html')
+}

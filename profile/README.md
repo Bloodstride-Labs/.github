@@ -2,7 +2,7 @@
 
 <p align="center">Open-source libraries built in <a href="https://github.com/anomalyco/blood">Blood</a> for working with data, documents, media and web APIs.</p>
 
-<p align="center"><a href="https://bloodstride-labs.vercel.app/#projects">Try 17 workbenches</a> · <a href="https://bloodstride-labs.vercel.app/workflows/">Report Lab</a> · <a href="https://bloodstride-labs.vercel.app/contribute">Find a task</a> · <a href="https://bloodstride-labs.vercel.app/#measurements">Benchmarks</a> · <a href="https://github.com/Bloodstride-Labs/.github/blob/main/PROJECTS.md">Roadmap</a></p>
+<p align="center"><a href="https://bloodstride-labs.vercel.app/#projects">Try 17 workbenches</a> · <a href="https://bloodstride-labs.vercel.app/workflows/">Report Lab</a> · <a href="https://bloodstride-labs.vercel.app/contribute">Find a task</a> · <a href="https://bloodstride-labs.vercel.app/#measurements">Benchmarks</a> · <a href="https://bloodstride-labs.vercel.app/validation/">Release checks</a> · <a href="https://github.com/Bloodstride-Labs/.github/blob/main/PROJECTS.md">Roadmap</a></p>
 
 ## Projects
 

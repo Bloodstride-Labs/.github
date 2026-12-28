@@ -8,11 +8,18 @@ projects = Path(sys.argv[1]) if len(sys.argv) > 1 else root.parent
 functions = {'csvstride':'convert','bloodframe':'analyze','timestride':'analyze',
              'spanstride':'analyze','sheetstride':'report','pagestride':'report','docstride':'report'}
 site = root / 'site'
+# Keep every embedded adapter and its matching binary together.
+for folder in site.iterdir():
+    name = folder.name
+    if not folder.is_dir() or not (folder / (name + '.wasm')).exists():
+        continue
+    library = projects / name / 'web'
+    for rel in [name + '.mjs', name + '.wasm', name + '.d.mts', 'workbench/bridge.mjs']:
+        if (folder / rel).is_file():
+            (folder / rel).write_bytes((library / rel).read_bytes())
+
 for project, command in functions.items():
     library = projects / project
-    for extension in ['wasm','mjs']:
-        asset = project + '.' + extension
-        (site / project / asset).write_bytes((library / 'web' / asset).read_bytes())
     bridge = library / 'web/workbench/bridge.mjs'
     if project in ('sheetstride', 'pagestride'):
         function = bridge.read_text(encoding='utf8').strip().replace(
