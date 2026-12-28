@@ -67,6 +67,9 @@ def inspect(name):
             lab=read(LABS+'/workflows/').decode()
             if 'Build report' not in lab or 'createLab' not in read(LABS+'/workflows/core.mjs').decode():
                 raise ValueError('Report Lab missing')
+            checks=read(LABS+'/validation/').decode()
+            if not all('id="'+n+'"' in checks for n in PAGES if n!='.github'):
+                raise ValueError('Incomplete release checks page')
             guide=read(LABS+'/contribute').decode()
             if not all('data-project="'+n+'"' in guide for n in PAGES if n!='.github'):
                 raise ValueError('Incomplete contribution directory')
