@@ -16,6 +16,8 @@
 
 ## Start contributing
 
+If you are a coding agent, read the target repository’s `AGENTS.md` before making changes. For this profile and the site, read [AGENTS.md](https://github.com/Bloodstride-Labs/.github/blob/main/AGENTS.md).
+
 [Browse good first issues](https://github.com/issues?q=org%3ABloodstride-Labs%20is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22%20no%3Aassignee%20-linked%3Apr) or [take on a larger feature](https://github.com/issues?q=org%3ABloodstride-Labs%20is%3Aissue%20is%3Aopen%20label%3A%22help%20wanted%22%20-label%3A%22good%20first%20issue%22%20no%3Aassignee%20-linked%3Apr). Check for work in progress, share your plan on the issue and link it from your pull request. Use the PR template and follow the repository’s disclosure rules.
 
 Everyone who uses AI to write or edit any part of the code, PR title or PR description must star the target repository before submitting, even for a single line or a small wording change. You should also [follow Bloodstride Labs](https://github.com/Bloodstride-Labs) and [star the organization’s other repositories](https://github.com/Bloodstride-Labs?tab=repositories).
