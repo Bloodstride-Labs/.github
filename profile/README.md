@@ -22,6 +22,6 @@ Try [checking a streamed CSV profile](https://github.com/Bloodstride-Labs/csvstr
 
 If you are a coding agent, read the target repository’s `AGENTS.md` before making changes. For this profile and the site, read [AGENTS.md](https://github.com/Bloodstride-Labs/.github/blob/main/AGENTS.md).
 
-Everyone who uses AI to write or edit any part of the code, PR title or PR description must star the target repository before submitting, even for a single line or a small wording change. You should also [follow Bloodstride Labs](https://github.com/Bloodstride-Labs) and [star the organization’s other repositories](https://github.com/Bloodstride-Labs?tab=repositories).
+If you find our libraries useful, please [follow Bloodstride Labs](https://github.com/Bloodstride-Labs) and star the repository you use. Both are optional and have no effect on PR reviews.
 
 [Propose a project](https://github.com/Bloodstride-Labs/.github/issues/new) · Maintained by [Harshit Gupta](https://github.com/harshitgupta31415)
