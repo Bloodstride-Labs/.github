@@ -13,10 +13,15 @@ for project, command in functions.items():
     for extension in ['wasm','mjs']:
         asset = project + '.' + extension
         (site / project / asset).write_bytes((library / 'web' / asset).read_bytes())
-    text = (library / 'tools' / (command + '.mjs')).read_text(encoding='utf8')
-    start = text.index('export function run(')
-    end = text.index('if(process.argv[1]',start)
-    function = text[start:end].strip().replace('export function run(', 'export function run(api,')
+    bridge = library / 'web/workbench/bridge.mjs'
+    if project in ('sheetstride', 'pagestride'):
+        function = bridge.read_text(encoding='utf8').strip().replace(
+            'export function processData(', 'export function run(')
+    else:
+        text = (library / 'tools' / (command + '.mjs')).read_text(encoding='utf8')
+        start = text.index('export function run(')
+        end = text.index('if(process.argv[1]',start)
+        function = text[start:end].strip().replace('export function run(', 'export function run(api,')
     if 'process.' in function or 'Buffer.' in function:
         raise ValueError('Expected a portable function for '+project)
     out = site / 'workflows' / (project + '.mjs')

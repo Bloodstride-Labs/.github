@@ -17,6 +17,7 @@ jobs:
           node tests/contribute.cjs
           node tests/directory.cjs
           node tests/workflows.mjs
+          node tests/workbenches.mjs
           node tests/flagships.mjs
           for project in csvstride jsonstride textstride forgestride runmask peakstride sheetstride pagestride docstride mathstride timestride spanstride; do
             node --check "site/$project/demo.mjs"

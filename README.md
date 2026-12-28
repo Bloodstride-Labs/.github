@@ -19,6 +19,10 @@ Open [the local homepage](http://127.0.0.1:8000/) and [contributor directory](ht
 - Add demos to [the homepage](site/index.html). When embedding a demo, retain its license and use the correct subdirectory for assets.
 - Use [the contributor directory](site/contribute/index.html) for scoped tasks. Check each link against the project’s open issues, assignees and linked pull requests.
 
+## Interactive workbenches
+
+Each project ships a workbench with its own site. The directory links to all 17, and this checkout also hosts copies of the 13 libraries under site that use the web folder layout. When updating a copy, sync the workbench folder with its matching adapter and Wasm build. Run node tests/workbenches.mjs from the checkout root.
+
 ## Report Lab
 
 The [Report Lab](https://bloodstride-labs.vercel.app/workflows/) combines seven libraries. To refresh the browser builds from clean sibling repositories, run the following from the checkout.
