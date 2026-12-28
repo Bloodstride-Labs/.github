@@ -9,13 +9,13 @@
 | Area | Libraries |
 | --- | --- |
 | **GitHub & web services** | [Forgestride](https://github.com/Bloodstride-Labs/forgestride) (GitHub REST SDK) · [Pulse ASGI](https://github.com/Bloodstride-Labs/pulse-asgi) (Python app server) |
-| **Data & analytics** | [Bloodframe](https://github.com/Bloodstride-Labs/bloodframe) (columnar queries) · [Windowjoin](https://github.com/Bloodstride-Labs/windowjoin) (time-series joins) · [Mathstride](https://github.com/Bloodstride-Labs/mathstride) (statistics and matrices) |
+| **Data & analytics** | [Bloodframe](https://github.com/Bloodstride-Labs/bloodframe) (columnar queries) · [Windowjoin](https://github.com/Bloodstride-Labs/windowjoin) (time-series joins) · [Mathstride](https://github.com/Bloodstride-Labs/mathstride) (statistics and matrices) · [Timestride](https://github.com/Bloodstride-Labs/timestride) (UTC timestamps) · [Spanstride](https://github.com/Bloodstride-Labs/spanstride) (interval coverage) |
 | **Parsing & search** | [Csvstride](https://github.com/Bloodstride-Labs/csvstride) (CSV and TSV) · [Jsonstride](https://github.com/Bloodstride-Labs/jsonstride) (JSON Pointer) · [Textstride](https://github.com/Bloodstride-Labs/textstride) (fuzzy search) |
 | **Documents** | [Sheetstride](https://github.com/Bloodstride-Labs/sheetstride) (Excel tables) · [Docstride](https://github.com/Bloodstride-Labs/docstride) (Word reports) · [Pagestride](https://github.com/Bloodstride-Labs/pagestride) (PDF export) |
 | **Vision & audio** | [Maskstride](https://github.com/Bloodstride-Labs/maskstride) (segmentation) · [Runmask](https://github.com/Bloodstride-Labs/runmask) (mask encoding) · [Framegate](https://github.com/Bloodstride-Labs/framegate) (frame differences) · [Peakstride](https://github.com/Bloodstride-Labs/peakstride) (waveforms) |
 
 ## Start contributing
 
-[Browse good first issues](https://github.com/issues?q=org%3ABloodstride-Labs%20is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22%20no%3Aassignee%20-linked%3Apr) or [take on a larger feature](https://github.com/issues?q=org%3ABloodstride-Labs%20is%3Aissue%20is%3Aopen%20label%3A%22help%20wanted%22%20-label%3A%22good%20first%20issue%22%20no%3Aassignee%20-linked%3Apr). Check for work in progress, share your plan on the issue and link it from your pull request. Each repository has a setup guide and a welcome discussion.
+[Browse good first issues](https://github.com/issues?q=org%3ABloodstride-Labs%20is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22%20no%3Aassignee%20-linked%3Apr) or [take on a larger feature](https://github.com/issues?q=org%3ABloodstride-Labs%20is%3Aissue%20is%3Aopen%20label%3A%22help%20wanted%22%20-label%3A%22good%20first%20issue%22%20no%3Aassignee%20-linked%3Apr). Check for work in progress, share your plan on the issue and link it from your pull request. Use the PR template and declare whether AI helped with your contribution.
 
 [Propose a project](https://github.com/Bloodstride-Labs/.github/issues/new) · Maintained by [Harshit Gupta](https://github.com/harshitgupta31415)

@@ -4,6 +4,8 @@
 
 | Repository | What it does | Links |
 | --- | --- | --- |
+| **[Timestride](https://github.com/Bloodstride-Labs/timestride)** | Convert timestamps and group events into UTC buckets. | [Demo](https://bloodstride-labs.vercel.app/timestride/) · [Guide](https://bloodstride-labs.vercel.app/docs/timestride/) |
+| **[Spanstride](https://github.com/Bloodstride-Labs/spanstride)** | Merge time ranges, find gaps and measure coverage. | [Demo](https://bloodstride-labs.vercel.app/spanstride/) · [Guide](https://bloodstride-labs.vercel.app/docs/spanstride/) |
 | **[Sheetstride](https://github.com/Bloodstride-Labs/sheetstride)** | Turn tab-separated rows into an Excel workbook with filters, frozen headers and typed numbers. | [Demo](https://bloodstride-labs.vercel.app/sheetstride) · [API](https://github.com/Bloodstride-Labs/sheetstride#input-contract) |
 | **[Docstride](https://github.com/Bloodstride-Labs/docstride)** | Write editable Word documents with headings, tables and page breaks from plain text. | [Demo](https://bloodstride-labs.vercel.app/docstride) · [API](https://github.com/Bloodstride-Labs/docstride#input-contract) |
 | **[Pagestride](https://github.com/Bloodstride-Labs/pagestride)** | Create paginated A4 PDFs with wrapped text, section headings and page numbers. | [Demo](https://bloodstride-labs.vercel.app/pagestride) · [API](https://github.com/Bloodstride-Labs/pagestride#input-contract) |
