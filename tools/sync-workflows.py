@@ -18,6 +18,17 @@ for folder in site.iterdir():
         if (folder / rel).is_file():
             (folder / rel).write_bytes((library / rel).read_bytes())
 
+# Publish the keyboard-accessible file reader next to its matching adapter.
+peak = projects / 'peakstride' / 'web'
+target = site / 'peakstride'
+(target / 'viewport.mjs').write_bytes((peak / 'viewport.mjs').read_bytes())
+marker = '<section class="quick" id="range-reader"'
+source = (peak / 'index.html').read_text(encoding='utf8')
+fragment = source[source.index(marker):source.index('<!-- comparisons -->')]
+page = (target / 'index.html').read_text(encoding='utf8')
+before = page.split(marker)[0] if marker in page else page.split('<!-- comparisons -->')[0]
+(target / 'index.html').write_text(before + fragment + page[page.index('<!-- comparisons -->'):], encoding='utf8')
+
 for project, command in functions.items():
     library = projects / project
     bridge = library / 'web/workbench/bridge.mjs'
