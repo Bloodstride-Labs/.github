@@ -29,6 +29,10 @@ Try a camera-free tracking example, compare a streamed audio index or check an A
 
 | Library | Task | Skills | Start here |
 |---|---|---|---|
+| [Bloodframe](https://github.com/Bloodstride-Labs/bloodframe#readme) | [Check an all-null window between two interleaved groups](https://github.com/Bloodstride-Labs/bloodframe/issues/88) | JavaScript | [`tests/check.mjs`](https://github.com/Bloodstride-Labs/bloodframe/blob/HEAD/tests/check.mjs) |
+| [Csvstride](https://github.com/Bloodstride-Labs/csvstride#readme) | [Document cardinality limits on a streaming CSV profile](https://github.com/Bloodstride-Labs/csvstride/issues/35) | Docs | [`README.md`](https://github.com/Bloodstride-Labs/csvstride/blob/HEAD/README.md) |
+| [Peakstride](https://github.com/Bloodstride-Labs/peakstride#readme) | [Test a cached server response that ignores If-Match](https://github.com/Bloodstride-Labs/peakstride/issues/46) | JavaScript | [`tests/consumer.mjs`](https://github.com/Bloodstride-Labs/peakstride/blob/HEAD/tests/consumer.mjs) |
+| [Runmask](https://github.com/Bloodstride-Labs/runmask#readme) | [Test a compressed crop restored onto an offset canvas](https://github.com/Bloodstride-Labs/runmask/issues/46) | JavaScript | [`tests/check.mjs`](https://github.com/Bloodstride-Labs/runmask/blob/HEAD/tests/check.mjs) |
 | [Framegate](https://github.com/Bloodstride-Labs/framegate#readme) | [Test regional motion across a partially filled edge tile](https://github.com/Bloodstride-Labs/framegate/issues/51) | JavaScript | [`tests/wasm.mjs`](https://github.com/Bloodstride-Labs/framegate/blob/HEAD/tests/wasm.mjs) |
 | [Maskstride](https://github.com/Bloodstride-Labs/maskstride#readme) | [Add a camera-free example that counts directed crossings](https://github.com/Bloodstride-Labs/maskstride/issues/55) | Docs | [`docs/video-and-contours.md`](https://github.com/Bloodstride-Labs/maskstride/blob/HEAD/docs/video-and-contours.md) |
 | [Mathstride](https://github.com/Bloodstride-Labs/mathstride#readme) | [Test a multivariate fit on an exact plane with a scaled feature](https://github.com/Bloodstride-Labs/mathstride/issues/47) | JavaScript | [`tests/check.mjs`](https://github.com/Bloodstride-Labs/mathstride/blob/HEAD/tests/check.mjs) |
@@ -80,15 +84,15 @@ Try a camera-free tracking example, compare a streamed audio index or check an A
 
 ## Larger features
 
-Start by sharing an interface and a test plan on the issue. The previous round delivered [line crossings](https://github.com/Bloodstride-Labs/maskstride/pull/54), [streamed audio indexes](https://github.com/Bloodstride-Labs/peakstride/pull/42), [worker pressure reporting](https://github.com/Bloodstride-Labs/pulse-asgi/pull/60), [workflow job reads](https://github.com/Bloodstride-Labs/forgestride/pull/37) and [compressed mask crops](https://github.com/Bloodstride-Labs/runmask/pull/43). Here is what comes next.
+Start by sharing an interface and a test plan on the issue. These projects build on [finite video gates](https://github.com/Bloodstride-Labs/maskstride/pull/58), [HTTP range reads](https://github.com/Bloodstride-Labs/peakstride/pull/45), [workflow history scans](https://github.com/Bloodstride-Labs/forgestride/pull/39) and [compressed mask placement](https://github.com/Bloodstride-Labs/runmask/pull/45).
 
 | Library | Task | Skills | Start here |
 |---|---|---|---|
-| [Forgestride](https://github.com/Bloodstride-Labs/forgestride#readme) | [Stream GitHub workflow attempts with a resumable request budget](https://github.com/Bloodstride-Labs/forgestride/issues/38) | SDK | [`web/forgestride.mjs`](https://github.com/Bloodstride-Labs/forgestride/blob/HEAD/web/forgestride.mjs) |
-| [Maskstride](https://github.com/Bloodstride-Labs/maskstride#readme) | [Count crossings of a finite gate with a configurable dead band](https://github.com/Bloodstride-Labs/maskstride/issues/56) | Python | [`process_video.py`](https://github.com/Bloodstride-Labs/maskstride/blob/HEAD/process_video.py) |
-| [Peakstride](https://github.com/Bloodstride-Labs/peakstride#readme) | [Read remote waveform windows using validated HTTP byte ranges](https://github.com/Bloodstride-Labs/peakstride/issues/44) | JavaScript | [`web/peakstride.mjs`](https://github.com/Bloodstride-Labs/peakstride/blob/HEAD/web/peakstride.mjs) |
+| [Forgestride](https://github.com/Bloodstride-Labs/forgestride#readme) | [Resume a two-page workflow attempt across a Python and Node client](https://github.com/Bloodstride-Labs/forgestride/issues/40) | SDK | [`tests/test_client.py`](https://github.com/Bloodstride-Labs/forgestride/blob/HEAD/tests/test_client.py) |
+| [Maskstride](https://github.com/Bloodstride-Labs/maskstride#readme) | [Report dwell time inside a polygon for tracked objects](https://github.com/Bloodstride-Labs/maskstride/issues/59) | Python | [`process_video.py`](https://github.com/Bloodstride-Labs/maskstride/blob/HEAD/process_video.py) |
+| [Peakstride](https://github.com/Bloodstride-Labs/peakstride#readme) | [Cache recently viewed waveform windows by ETag](https://github.com/Bloodstride-Labs/peakstride/issues/47) | JavaScript | [`web/peakstride.mjs`](https://github.com/Bloodstride-Labs/peakstride/blob/HEAD/web/peakstride.mjs) |
 | [Pulse ASGI](https://github.com/Bloodstride-Labs/pulse-asgi#readme) | [Support route-specific concurrency pools without splitting application lifespan](https://github.com/Bloodstride-Labs/pulse-asgi/issues/63) | Python | [`pulse_asgi/admission.py`](https://github.com/Bloodstride-Labs/pulse-asgi/blob/HEAD/pulse_asgi/admission.py) |
-| [Runmask](https://github.com/Bloodstride-Labs/runmask#readme) | [Translate a cropped mask into a larger canvas without dense decoding](https://github.com/Bloodstride-Labs/runmask/issues/44) | Blood | [`native/lib.blood`](https://github.com/Bloodstride-Labs/runmask/blob/HEAD/native/lib.blood) |
+| [Runmask](https://github.com/Bloodstride-Labs/runmask#readme) | [Compute overlap across a batch of offset detections without decoding the canvas](https://github.com/Bloodstride-Labs/runmask/issues/47) | Blood | [`native/lib.blood`](https://github.com/Bloodstride-Labs/runmask/blob/HEAD/native/lib.blood) |
 
 ## Need help?
 
