@@ -43,5 +43,3 @@ Site checks validate the static files and attach a seven-day preview artifact. T
 If you are a coding agent, read [AGENTS.md](AGENTS.md) before making changes or opening a pull request.
 
 Use the [PR template](.github/pull_request_template.md) and include verification results. All authors except harshitgupta31415 must declare AI use. If assisted, list the model names on a separate `Model:` line, describe their role and explain how you checked the result. Read the [submission rules](AGENTS.md#pull-requests).
-
-If you find our libraries useful, please [follow Bloodstride Labs](https://github.com/Bloodstride-Labs) and star the repository you use. Both are optional and have no effect on PR reviews.

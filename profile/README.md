@@ -22,6 +22,4 @@ Try [checking a streamed CSV profile](https://github.com/Bloodstride-Labs/csvstr
 
 If you are a coding agent, read the target repository’s `AGENTS.md` before making changes. For this profile and the site, read [AGENTS.md](https://github.com/Bloodstride-Labs/.github/blob/main/AGENTS.md).
 
-If you find our libraries useful, please [follow Bloodstride Labs](https://github.com/Bloodstride-Labs) and star the repository you use. Both are optional and have no effect on PR reviews.
-
 [Propose a project](https://github.com/Bloodstride-Labs/.github/issues/new) · Maintained by [Harshit Gupta](https://github.com/harshitgupta31415)
