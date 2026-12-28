@@ -19,7 +19,8 @@ const groups=[...html.matchAll(/data-group="([^"]+)"[\s\S]*?<h3[^>]*>([^<]+)<\/h
         assert(markup.includes('href="/contribute?project='+id+'"'))
         assert(markup.includes('href="/docs/'+id+'/"'))
         const domain=({'sheetstride':'sheetstride-eta','peakstride':'peakstride-two'})[id] || id
-        assert(markup.includes('href="https://'+domain+'.vercel.app/'),id)
+        const url=['timestride','spanstride'].includes(id)?'https://bloodstride-labs.vercel.app/'+id+'/':'https://'+domain+'.vercel.app/'
+        assert(markup.includes('href="'+url),id)
         const guide=fs.readFileSync('site/docs/'+id+'/index.html','utf8')
         for(const required of ['<h1>', 'Expected result', '<pre><code>', 'github.com/'+repo, '/contribute?project='+id]) assert(guide.includes(required),id)
         const measured=['pulse-asgi','framegate','windowjoin','maskstride','peakstride'].includes(id)
@@ -37,8 +38,8 @@ const location={href:'https://bloodstride-labs.vercel.app/#projects',hash:'#proj
 const history={replaceState(a,b,url){location.href=url.href}}
 vm.runInNewContext(fs.readFileSync('site/directory.js','utf8'),{document,location,history,URL,window:{addEventListener(){}}})
 const items=groups.flatMap(g=>g.articles)
-assert.equal(new Set(items.map(a=>a.id)).size,15)
-assert.equal(items.length,15)
+assert.equal(new Set(items.map(a=>a.id)).size,17)
+assert.equal(items.length,17)
 assert.equal(groups.length,5)
 for(const button of buttons){
   button.click()
@@ -46,14 +47,14 @@ for(const button of buttons){
   assert.deepEqual(items.filter(a=>!a.hidden),selected.flatMap(g=>g.articles))
 }
 field('reset').click()
-for(const [query,target] of [[' GitHub SDK ','forgestride'],['XLSX','sheetstride'],['PDF','pagestride'],['no-such-library',null]]){
+for(const [query,target] of [[' GitHub SDK ','forgestride'],['XLSX','sheetstride'],['PDF','pagestride'],['UTC buckets','timestride'],['downtime','spanstride'],['no-such-library',null]]){
   field('search').value=query
   field('search').input()
   assert.deepEqual(items.filter(a=>!a.hidden).map(a=>a.id),target?[target]:[])
 }
 field('reset').click()
-assert.equal(items.filter(a=>!a.hidden).length,15)
-console.log('15 unique project links and task routes, five categories, searches and reset passed')
+assert.equal(items.filter(a=>!a.hidden).length,17)
+console.log('17 unique project links and task routes, five categories, searches and reset passed')
 
 async function testStars() {
   const counter = {hidden:true}
