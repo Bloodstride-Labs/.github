@@ -23,6 +23,19 @@ node tests/check.mjs
 
 For [the pivot accuracy task](https://github.com/Bloodstride-Labs/bloodframe/issues/83), extend the checks with values near the limits of signed 32-bit integers. Keep the expected sums independent of the implementation.
 
+## Recently added starter tasks
+
+Try a camera-free tracking example, compare a streamed audio index or check an Arrow join. Each issue includes a file and a test command.
+
+| Library | Task | Skills | Start here |
+|---|---|---|---|
+| [Framegate](https://github.com/Bloodstride-Labs/framegate#readme) | [Test regional motion across a partially filled edge tile](https://github.com/Bloodstride-Labs/framegate/issues/51) | JavaScript | [`tests/wasm.mjs`](https://github.com/Bloodstride-Labs/framegate/blob/HEAD/tests/wasm.mjs) |
+| [Maskstride](https://github.com/Bloodstride-Labs/maskstride#readme) | [Add a camera-free example that counts directed crossings](https://github.com/Bloodstride-Labs/maskstride/issues/55) | Docs | [`docs/video-and-contours.md`](https://github.com/Bloodstride-Labs/maskstride/blob/HEAD/docs/video-and-contours.md) |
+| [Mathstride](https://github.com/Bloodstride-Labs/mathstride#readme) | [Test a multivariate fit on an exact plane with a scaled feature](https://github.com/Bloodstride-Labs/mathstride/issues/47) | JavaScript | [`tests/check.mjs`](https://github.com/Bloodstride-Labs/mathstride/blob/HEAD/tests/check.mjs) |
+| [Peakstride](https://github.com/Bloodstride-Labs/peakstride#readme) | [Verify streaming waveform equality at a non-power-of-two step](https://github.com/Bloodstride-Labs/peakstride/issues/43) | JavaScript | [`tests/consumer.mjs`](https://github.com/Bloodstride-Labs/peakstride/blob/HEAD/tests/consumer.mjs) |
+| [Pulse ASGI](https://github.com/Bloodstride-Labs/pulse-asgi#readme) | [Test the custom pressure endpoint when a request has a query string](https://github.com/Bloodstride-Labs/pulse-asgi/issues/62) | Python | [`tests/test_admission.py`](https://github.com/Bloodstride-Labs/pulse-asgi/blob/HEAD/tests/test_admission.py) |
+| [Windowjoin](https://github.com/Bloodstride-Labs/windowjoin#readme) | [Verify independent bracket tolerances on UTC Arrow timestamps](https://github.com/Bloodstride-Labs/windowjoin/issues/52) | Python | [`tests/test_index.py`](https://github.com/Bloodstride-Labs/windowjoin/blob/HEAD/tests/test_index.py) |
+
 ## Data and analytics
 
 | Library | Task | Skills | Start here |
@@ -67,15 +80,15 @@ For [the pivot accuracy task](https://github.com/Bloodstride-Labs/bloodframe/iss
 
 ## Larger features
 
-Share a proposed interface and a small test plan before you start. These tasks may benefit from more than one PR.
+Start by sharing an interface and a test plan on the issue. The previous round delivered [line crossings](https://github.com/Bloodstride-Labs/maskstride/pull/54), [streamed audio indexes](https://github.com/Bloodstride-Labs/peakstride/pull/42), [worker pressure reporting](https://github.com/Bloodstride-Labs/pulse-asgi/pull/60), [workflow job reads](https://github.com/Bloodstride-Labs/forgestride/pull/37) and [compressed mask crops](https://github.com/Bloodstride-Labs/runmask/pull/43). Here is what comes next.
 
 | Library | Task | Skills | Start here |
 |---|---|---|---|
-| [Forgestride](https://github.com/Bloodstride-Labs/forgestride#readme) | [Support bounded reads of workflow run jobs in both clients](https://github.com/Bloodstride-Labs/forgestride/issues/35) | SDK | [`web/forgestride.mjs`](https://github.com/Bloodstride-Labs/forgestride/blob/HEAD/web/forgestride.mjs) |
-| [Maskstride](https://github.com/Bloodstride-Labs/maskstride#readme) | [Report track crossings of a directed line in a video](https://github.com/Bloodstride-Labs/maskstride/issues/52) | Python | [`process_video.py`](https://github.com/Bloodstride-Labs/maskstride/blob/HEAD/process_video.py) |
-| [Peakstride](https://github.com/Bloodstride-Labs/peakstride#readme) | [Build a file-backed waveform index from chunked PCM](https://github.com/Bloodstride-Labs/peakstride/issues/40) | JavaScript | [`node.mjs`](https://github.com/Bloodstride-Labs/peakstride/blob/HEAD/node.mjs) |
-| [Pulse ASGI](https://github.com/Bloodstride-Labs/pulse-asgi#readme) | [Expose worker-local request pressure as a redacted ASGI endpoint](https://github.com/Bloodstride-Labs/pulse-asgi/issues/59) | Python | [`pulse_asgi/runtime.py`](https://github.com/Bloodstride-Labs/pulse-asgi/blob/HEAD/pulse_asgi/runtime.py) |
-| [Runmask](https://github.com/Bloodstride-Labs/runmask#readme) | [Add a native run-length crop operator for COCO masks](https://github.com/Bloodstride-Labs/runmask/issues/41) | Blood | [`native/lib.blood`](https://github.com/Bloodstride-Labs/runmask/blob/HEAD/native/lib.blood) |
+| [Forgestride](https://github.com/Bloodstride-Labs/forgestride#readme) | [Stream GitHub workflow attempts with a resumable request budget](https://github.com/Bloodstride-Labs/forgestride/issues/38) | SDK | [`web/forgestride.mjs`](https://github.com/Bloodstride-Labs/forgestride/blob/HEAD/web/forgestride.mjs) |
+| [Maskstride](https://github.com/Bloodstride-Labs/maskstride#readme) | [Count crossings of a finite gate with a configurable dead band](https://github.com/Bloodstride-Labs/maskstride/issues/56) | Python | [`process_video.py`](https://github.com/Bloodstride-Labs/maskstride/blob/HEAD/process_video.py) |
+| [Peakstride](https://github.com/Bloodstride-Labs/peakstride#readme) | [Read remote waveform windows using validated HTTP byte ranges](https://github.com/Bloodstride-Labs/peakstride/issues/44) | JavaScript | [`web/peakstride.mjs`](https://github.com/Bloodstride-Labs/peakstride/blob/HEAD/web/peakstride.mjs) |
+| [Pulse ASGI](https://github.com/Bloodstride-Labs/pulse-asgi#readme) | [Support route-specific concurrency pools without splitting application lifespan](https://github.com/Bloodstride-Labs/pulse-asgi/issues/63) | Python | [`pulse_asgi/admission.py`](https://github.com/Bloodstride-Labs/pulse-asgi/blob/HEAD/pulse_asgi/admission.py) |
+| [Runmask](https://github.com/Bloodstride-Labs/runmask#readme) | [Translate a cropped mask into a larger canvas without dense decoding](https://github.com/Bloodstride-Labs/runmask/issues/44) | Blood | [`native/lib.blood`](https://github.com/Bloodstride-Labs/runmask/blob/HEAD/native/lib.blood) |
 
 ## Need help?
 

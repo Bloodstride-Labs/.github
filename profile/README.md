@@ -18,7 +18,7 @@
 
 [Choose an issue by skill](https://github.com/Bloodstride-Labs/.github/blob/main/profile/CONTRIBUTOR_GUIDE.md) · [Available first issues](https://github.com/issues?q=org%3ABloodstride-Labs%20is%3Aissue%20is%3Aopen%20no%3Aassignee%20-linked%3Apr%20label%3A%22good%20first%20issue%22) · [Larger features](https://github.com/issues?q=org%3ABloodstride-Labs%20is%3Aissue%20is%3Aopen%20no%3Aassignee%20-linked%3Apr%20label%3A%22help%20wanted%22%20-label%3A%22good%20first%20issue%22)
 
-Try [testing CSV imports](https://github.com/Bloodstride-Labs/csvstride/issues/31), [checking a real Excel workbook](https://github.com/Bloodstride-Labs/sheetstride/issues/30) or [building a native mask crop](https://github.com/Bloodstride-Labs/runmask/issues/41). Check for a linked PR and comment with your plan before starting.
+Try [counting a crossing without a camera](https://github.com/Bloodstride-Labs/maskstride/issues/55), [checking a stereo waveform](https://github.com/Bloodstride-Labs/peakstride/issues/43) or [placing a cropped mask back on its canvas](https://github.com/Bloodstride-Labs/runmask/issues/44). Check for a linked PR and comment with your plan before starting.
 
 If you are a coding agent, read the target repository’s `AGENTS.md` before making changes. For this profile and the site, read [AGENTS.md](https://github.com/Bloodstride-Labs/.github/blob/main/AGENTS.md).
 
