@@ -44,3 +44,8 @@ for(const name of links){
   assert.ok(checks.includes('github.com/Bloodstride-Labs/'+name+'/pull/'))
   await readFile('site/docs/'+name+'/index.html')
 }
+
+assert.ok(book.includes('xl/worksheets/sheet2.xml'))
+assert.ok(doc.includes("w:orient='landscape'"))
+const outlined=new TextDecoder().decode(lab.encode(hierarchy,'pdf'))
+assert.ok(outlined.includes('/Outlines')&&outlined.includes('/Title (Breakdown)'))
