@@ -20,9 +20,9 @@ const groups=[...html.matchAll(/data-group="([^"]+)"[\s\S]*?<h3[^>]*>([^<]+)<\/h
         assert(markup.includes('href="/docs/'+id+'/"'))
         const domain=({'sheetstride':'sheetstride-eta','peakstride':'peakstride-two'})[id] || id
         const url=['timestride','spanstride'].includes(id)?'https://bloodstride-labs.vercel.app/'+id+'/':'https://'+domain+'.vercel.app/'
-        assert(markup.includes('href="'+url),id)
+        assert(markup.includes('href="'+url+'workbench/'),id)
         const guide=fs.readFileSync('site/docs/'+id+'/index.html','utf8')
-        for(const required of ['<h1>', 'Expected result', '<pre><code>', 'github.com/'+repo, '/contribute?project='+id]) assert(guide.includes(required),id)
+        for(const required of [url+'workbench/', '<h1>', 'Expected result', '<pre><code>', 'github.com/'+repo, '/contribute?project='+id]) assert(guide.includes(required),id)
         const measured=['pulse-asgi','framegate','windowjoin','maskstride','peakstride'].includes(id)
         assert.equal(guide.includes('class="figures"'),measured)
         const textContent=markup.replace(/<[^>]*>/g,' ')
