@@ -1,5 +1,3 @@
-<!-- Optional: Please follow Bloodstride Labs and star the repository you use. Neither affects review. -->
-
 ## Summary
 
 <!-- What changed and why? Link the issue if applicable. -->
