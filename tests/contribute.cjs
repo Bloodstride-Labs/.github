@@ -19,8 +19,10 @@ async function test(mode) {
         assert.equal(link,'https://github.com/Bloodstride-Labs/'+project+'/issues/'+issue)
         return {dataset:{kind,level,issue}}
       })
-    assert.ok(tasks.length>0)
-    return {dataset:{project},tasks,querySelectorAll:()=>tasks}
+    const empty=body.includes('data-empty="true"')
+    assert.equal(empty, tasks.length===0)
+    if(empty)assert.ok(body.includes('href="https://github.com/Bloodstride-Labs/'+project+'/issues"'))
+    return {dataset:{project},tasks,querySelector:()=>empty,querySelectorAll:()=>tasks}
   })
   assert.deepEqual(groups.map(g=>g.dataset.project),choices.project.slice(1).map(o=>o.value))
   const fields = {}
@@ -73,7 +75,7 @@ async function test(mode) {
       .flatMap(g=>g.tasks).filter(t=>(!l.value||t.dataset.level===l.value)&&
         (!k.value||t.dataset.kind.split(' ').includes(k.value)))
     assert.deepEqual(visible(),expected)
-    for(const g of groups)assert.equal(g.hidden,!g.tasks.some(t=>expected.includes(t)))
+    for(const g of groups)assert.equal(g.hidden,!g.tasks.some(t=>expected.includes(t)) && !(g.dataset.project===p.value && !g.tasks.length))
     assert.equal(fields.result.textContent.startsWith('No matches'),!expected.length)
     const query=new URL(location.href).searchParams
     for(const id of Object.keys(choices))assert.equal(query.get(id)??'',fields[id].value)
