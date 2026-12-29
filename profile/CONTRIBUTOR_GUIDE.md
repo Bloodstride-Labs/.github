@@ -102,7 +102,7 @@ Share an interface and a test plan on the issue before starting. The table links
 
 | Library | Task | Skills | Start here |
 |---|---|---|---|
-| [Forgestride](https://github.com/Bloodstride-Labs/forgestride#readme) | [Resume a two-page workflow attempt across a Python and Node client](https://github.com/Bloodstride-Labs/forgestride/issues/40) | SDK | [`tests/test_client.py`](https://github.com/Bloodstride-Labs/forgestride/blob/HEAD/tests/test_client.py) |
+| [Mathstride](https://github.com/Bloodstride-Labs/mathstride#readme) | [Create a CSV calibration lab with residuals and export](https://github.com/Bloodstride-Labs/mathstride/issues/21) | Browser | [Calibration example](https://github.com/Bloodstride-Labs/mathstride/blob/HEAD/examples/calibrate.mjs) |
 | [Jsonstride](https://github.com/Bloodstride-Labs/jsonstride#readme) | [Resolve many JSON Pointers in one traversal](https://github.com/Bloodstride-Labs/jsonstride/issues/15) | Blood | [`tools/project.mjs`](https://github.com/Bloodstride-Labs/jsonstride/blob/HEAD/tools/project.mjs) |
 | [Cookbook](https://github.com/Bloodstride-Labs/cookbook#readme) | [Build a reproducible snapshot refresh command](https://github.com/Bloodstride-Labs/cookbook/issues/9) | Python | [source manifest](https://github.com/Bloodstride-Labs/cookbook/blob/main/sources.json) |
 | [Timestride](https://github.com/Bloodstride-Labs/timestride#readme) | [Benchmark realistic log ingestion and grouping](https://github.com/Bloodstride-Labs/timestride/issues/15) | Benchmarks | [`tests/check.mjs`](https://github.com/Bloodstride-Labs/timestride/blob/HEAD/tests/check.mjs) |

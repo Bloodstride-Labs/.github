@@ -6,6 +6,8 @@
 
 ## Try the libraries together
 
+[See ten workflows on recorded data](https://github.com/Bloodstride-Labs/.github/tree/main/benchmarks/field) · Compare motion detection with OpenCV, check time-series lookups and verify the same table in Excel, Word and PDF.
+
 [Run the offline cookbook](https://github.com/Bloodstride-Labs/cookbook) with one checkout. Turn a CSV into an Excel workbook, Word document and PDF with Node.js 22+, or run a [single example](https://github.com/Bloodstride-Labs/cookbook/tree/main/recipes) for any of the 17 libraries.
 
 ## Projects
