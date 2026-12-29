@@ -86,3 +86,5 @@ async function testStars() {
   assert.equal(counter.hidden,true)
 }
 testStars().catch(e=>{ console.error(e); process.exitCode=1 })
+
+import('./scene.mjs').catch(error=>{console.error(error);process.exitCode=1})

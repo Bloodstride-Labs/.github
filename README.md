@@ -22,6 +22,12 @@ python -m http.server 8000 --bind 127.0.0.1 --directory site
 
 Open [the local homepage](http://127.0.0.1:8000/) and [contributor directory](http://127.0.0.1:8000/contribute/). Check the navigation, keyboard controls and links before submitting a PR.
 
+## Homepage sculptures
+
+Each project category has a parametric mesh. Drag to rotate, use the arrow keys to turn, Home to reset and Space to pause or resume. Select a category name to open its filtered directory. The viewer respects reduced motion and pauses when out of view.
+
+The WebGL renderer and software fallback share the geometry and lighting in site/forms.mjs. Run node tests/directory.cjs for the geometry, controls, motion preferences and filter tests. After editing a shape, regenerate its static previews from the repository root with node tools/render-forms.mjs using sharp 0.34.5. The deployed site requires no package installation.
+
 ## Updating the directory
 
 - List each library once in the [profile](profile/README.md). Keep detailed setup steps and results in the project repository.
