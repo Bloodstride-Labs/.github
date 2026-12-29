@@ -1,0 +1,42 @@
+{
+  "csvstride": {
+    "commit": "f13427013a918ace7aad890c1681a053ff93cf5e",
+    "pr": "https://github.com/Bloodstride-Labs/csvstride/pull/43"
+  },
+  "docstride": {
+    "commit": "7e91aad3021c71ea28e02d20762c73073562e7f7",
+    "pr": "https://github.com/Bloodstride-Labs/docstride/pull/40"
+  },
+  "forgestride": {
+    "commit": "31a66ca48d9c3dcd2394f4384812fb1a260e1c68",
+    "pr": "https://github.com/Bloodstride-Labs/forgestride/pull/47"
+  },
+  "framegate": {
+    "commit": "4625139f6f0b90eed073d6406e6d62a3533f38be",
+    "pr": "https://github.com/Bloodstride-Labs/framegate/pull/59"
+  },
+  "jsonstride": {
+    "commit": "a8b4e2d1c9a3cceed262d55eccd799f743fe4480",
+    "pr": "https://github.com/Bloodstride-Labs/jsonstride/pull/40"
+  },
+  "mathstride": {
+    "commit": "710fd629f3d599c321861ef8413ac6f8719b5c63",
+    "pr": "https://github.com/Bloodstride-Labs/mathstride/pull/55"
+  },
+  "pagestride": {
+    "commit": "f3c48fa59c303e9778f3efb9fa1ba0e7bd8fdf8a",
+    "pr": "https://github.com/Bloodstride-Labs/pagestride/pull/41"
+  },
+  "sheetstride": {
+    "commit": "27726c2f5406433ed363978d766a06d09ffaf235",
+    "pr": "https://github.com/Bloodstride-Labs/sheetstride/pull/40"
+  },
+  "textstride": {
+    "commit": "c134982be3b9529ed7932f46f840c5e90f594e2a",
+    "pr": "https://github.com/Bloodstride-Labs/textstride/pull/40"
+  },
+  "windowjoin": {
+    "commit": "23ed97a42054deec49a8a30796dfa79b2abfc06e",
+    "pr": "https://github.com/Bloodstride-Labs/windowjoin/pull/61"
+  }
+}
