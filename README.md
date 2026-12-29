@@ -2,6 +2,15 @@
 
 This repository hosts the [organization profile](profile/README.md), the [website](https://bloodstride-labs.vercel.app/) and the [project roadmap](PROJECTS.md).
 
+## Measured workflows
+
+| Recorded workload | Updated build | Reference | Throughput ratio | Rounds ahead |
+| --- | ---: | ---: | ---: | ---: |
+| [Jsonstride](https://jsonstride.vercel.app/#benchmarks) · 234 USGS records | 2.980 ms | JSON.parse + stringify · 3.615 ms | 1.21× | 72/90 |
+| [Framegate](https://framegate.vercel.app/#clip-replay) · 795 grayscale frames | 12.326 ms | OpenCV Python · 36.101 ms | 2.93× | 90/90 |
+
+Median time per full pass on one Windows x64 laptop. The JSON workflow selects and serializes three fields. The video workflow produces 11 motion clips at 192 × 144 after decoding. [Methods, source revisions and raw samples](https://github.com/Bloodstride-Labs/.github/tree/main/benchmarks/field/optimized).
+
 ## Working on the site
 
 Run the following from the repository root with Node 22+ and Python 3.
