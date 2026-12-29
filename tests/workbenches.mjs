@@ -16,3 +16,14 @@ for(const entry of names){
 }
 assert.equal(count,13)
 console.log(count+' embedded workbench samples passed')
+
+// An adapter and its matching Blood binary must be deployed together.
+const {createBloodframe} = await import('../site/bloodframe/bloodframe.mjs')
+const table = await createBloodframe(await readFile('site/bloodframe/bloodframe.wasm'))
+const best = table.groupedTopK(Uint32Array.of(0,1,0), Int32Array.of(2,0,4), 2, 1)
+assert.deepEqual([...best.ids], [2,1])
+const {createRunmask} = await import('../site/runmask/runmask.mjs')
+const masks = await createRunmask(await readFile('site/runmask/runmask.wasm'))
+const patch = {counts:Uint32Array.of(0,4), height:2, width:2, x:0, y:0}
+assert.deepEqual([...masks.offsetBatch([[patch,{...patch,x:1,y:1}]],3,3)], [1,7])
+console.log('Grouped rankings and offset overlap passed with the embedded modules')
