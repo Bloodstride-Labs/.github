@@ -98,15 +98,15 @@ Try a camera-free tracking example, compare a streamed audio index or check an A
 
 ## Larger features
 
-Start by sharing an interface and a test plan on the issue. These projects build on [finite video gates](https://github.com/Bloodstride-Labs/maskstride/pull/58), [HTTP range reads](https://github.com/Bloodstride-Labs/peakstride/pull/45), [workflow history scans](https://github.com/Bloodstride-Labs/forgestride/pull/39) and [compressed mask placement](https://github.com/Bloodstride-Labs/runmask/pull/45).
+Share an interface and a test plan on the issue before starting. The table links to available work. For examples of recently completed changes, see [route-specific admission pools](https://github.com/Bloodstride-Labs/pulse-asgi/pull/73), [zone dwell tracking](https://github.com/Bloodstride-Labs/maskstride/pull/66), [grouped transaction ranking](https://github.com/Bloodstride-Labs/bloodframe/pull/97) and [offset mask comparisons](https://github.com/Bloodstride-Labs/runmask/pull/54).
 
 | Library | Task | Skills | Start here |
 |---|---|---|---|
 | [Forgestride](https://github.com/Bloodstride-Labs/forgestride#readme) | [Resume a two-page workflow attempt across a Python and Node client](https://github.com/Bloodstride-Labs/forgestride/issues/40) | SDK | [`tests/test_client.py`](https://github.com/Bloodstride-Labs/forgestride/blob/HEAD/tests/test_client.py) |
-| [Maskstride](https://github.com/Bloodstride-Labs/maskstride#readme) | [Report dwell time inside a polygon for tracked objects](https://github.com/Bloodstride-Labs/maskstride/issues/59) | Python | [`process_video.py`](https://github.com/Bloodstride-Labs/maskstride/blob/HEAD/process_video.py) |
+| [Jsonstride](https://github.com/Bloodstride-Labs/jsonstride#readme) | [Resolve many JSON Pointers in one traversal](https://github.com/Bloodstride-Labs/jsonstride/issues/15) | Blood | [`tools/project.mjs`](https://github.com/Bloodstride-Labs/jsonstride/blob/HEAD/tools/project.mjs) |
 | [Cookbook](https://github.com/Bloodstride-Labs/cookbook#readme) | [Build a reproducible snapshot refresh command](https://github.com/Bloodstride-Labs/cookbook/issues/9) | Python | [source manifest](https://github.com/Bloodstride-Labs/cookbook/blob/main/sources.json) |
-| [Pulse ASGI](https://github.com/Bloodstride-Labs/pulse-asgi#readme) | [Support route-specific concurrency pools without splitting application lifespan](https://github.com/Bloodstride-Labs/pulse-asgi/issues/63) | Python | [`pulse_asgi/admission.py`](https://github.com/Bloodstride-Labs/pulse-asgi/blob/HEAD/pulse_asgi/admission.py) |
-| [Runmask](https://github.com/Bloodstride-Labs/runmask#readme) | [Compute overlap across a batch of offset detections without decoding the canvas](https://github.com/Bloodstride-Labs/runmask/issues/47) | Blood | [`native/lib.blood`](https://github.com/Bloodstride-Labs/runmask/blob/HEAD/native/lib.blood) |
+| [Timestride](https://github.com/Bloodstride-Labs/timestride#readme) | [Benchmark realistic log ingestion and grouping](https://github.com/Bloodstride-Labs/timestride/issues/15) | Benchmarks | [`tests/check.mjs`](https://github.com/Bloodstride-Labs/timestride/blob/HEAD/tests/check.mjs) |
+| [Bloodframe](https://github.com/Bloodstride-Labs/bloodframe#readme) | [Add TypeScript declarations for the web adapter](https://github.com/Bloodstride-Labs/bloodframe/issues/30) | TypeScript | [`web/bloodframe.mjs`](https://github.com/Bloodstride-Labs/bloodframe/blob/HEAD/web/bloodframe.mjs) |
 
 ## Need help?
 
