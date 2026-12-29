@@ -4,6 +4,8 @@
 
 On 794 consecutive grayscale frame pairs, native Framegate and OpenCV agreed on every changed-pixel count and bounding rectangle. Framegate took **144.17 ms** for a full pass, compared with **519.09 ms** for the tested OpenCV pipeline. The separate clip-generation test favored OpenCV. The two tests have different resolutions, runtimes and outputs.
 
+[Follow-up measurements](optimized/README.md) rerun the two slower workflows after the Blood optimizations. The table below preserves the original revisions.
+
 ## Comparisons
 
 Medians are milliseconds per complete pass. The ratios compare the medians on this machine only. Disk reads, video decoding and network requests are outside the timed sections.
