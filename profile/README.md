@@ -4,9 +4,18 @@
 
 <p align="center"><a href="https://bloodstride-labs.vercel.app/#projects">Try 17 workbenches</a> · <a href="https://bloodstride-labs.vercel.app/workflows/">Report Lab</a> · <a href="https://github.com/Bloodstride-Labs/.github/blob/main/profile/CONTRIBUTOR_GUIDE.md">Find a task</a> · <a href="https://bloodstride-labs.vercel.app/#measurements">Benchmarks</a> · <a href="https://bloodstride-labs.vercel.app/validation/">Release checks</a> · <a href="https://github.com/Bloodstride-Labs/.github/blob/main/PROJECTS.md">Roadmap</a></p>
 
-## Try the libraries together
+## Measured workflows
 
-[See ten workflows on recorded data](https://github.com/Bloodstride-Labs/.github/tree/main/benchmarks/field) · [Replay the optimized JSON and motion benchmarks](https://github.com/Bloodstride-Labs/.github/tree/main/benchmarks/field/optimized)
+| Recorded workload | Updated build | Reference | Throughput ratio | Rounds ahead |
+| --- | ---: | ---: | ---: | ---: |
+| [Jsonstride](https://jsonstride.vercel.app/#benchmarks) · 234 USGS records | 2.980 ms | JSON.parse + stringify · 3.615 ms | 1.21× | 72/90 |
+| [Framegate](https://framegate.vercel.app/#clip-replay) · 795 grayscale frames | 12.326 ms | OpenCV Python · 36.101 ms | 2.93× | 90/90 |
+
+Median time per full pass on one Windows x64 laptop. The JSON workflow selects and serializes three fields. The video workflow produces 11 motion clips at 192 × 144 after decoding. [Methods, source revisions and raw samples](https://github.com/Bloodstride-Labs/.github/tree/main/benchmarks/field/optimized).
+
+[Explore all ten recorded workflows](https://github.com/Bloodstride-Labs/.github/tree/main/benchmarks/field)
+
+## Try the libraries together
 
 [Run the offline cookbook](https://github.com/Bloodstride-Labs/cookbook) with one checkout. Turn a CSV into an Excel workbook, Word document and PDF with Node.js 22+, or run a [single example](https://github.com/Bloodstride-Labs/cookbook/tree/main/recipes) for any of the 17 libraries.
 
