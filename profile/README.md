@@ -4,6 +4,10 @@
 
 <p align="center"><a href="https://bloodstride-labs.vercel.app/#projects">Try 17 workbenches</a> · <a href="https://bloodstride-labs.vercel.app/workflows/">Report Lab</a> · <a href="https://github.com/Bloodstride-Labs/.github/blob/main/profile/CONTRIBUTOR_GUIDE.md">Find a task</a> · <a href="https://bloodstride-labs.vercel.app/#measurements">Benchmarks</a> · <a href="https://bloodstride-labs.vercel.app/validation/">Release checks</a> · <a href="https://github.com/Bloodstride-Labs/.github/blob/main/PROJECTS.md">Roadmap</a></p>
 
+## Try the libraries together
+
+[Run the offline cookbook](https://github.com/Bloodstride-Labs/cookbook) with one checkout. Turn a CSV into an Excel workbook, Word document and PDF with Node.js 22+, or run a [single example](https://github.com/Bloodstride-Labs/cookbook/tree/main/recipes) for any of the 17 libraries.
+
 ## Projects
 
 | Area | Libraries |
@@ -18,7 +22,7 @@
 
 [Choose an issue by skill](https://github.com/Bloodstride-Labs/.github/blob/main/profile/CONTRIBUTOR_GUIDE.md) · [Available first issues](https://github.com/issues?q=org%3ABloodstride-Labs%20is%3Aissue%20is%3Aopen%20no%3Aassignee%20-linked%3Apr%20label%3A%22good%20first%20issue%22) · [Larger features](https://github.com/issues?q=org%3ABloodstride-Labs%20is%3Aissue%20is%3Aopen%20no%3Aassignee%20-linked%3Apr%20label%3A%22help%20wanted%22%20-label%3A%22good%20first%20issue%22)
 
-Try [checking a streamed CSV profile](https://github.com/Bloodstride-Labs/csvstride/issues/35), [testing a rolling window](https://github.com/Bloodstride-Labs/bloodframe/issues/88) or [building an audio range cache](https://github.com/Bloodstride-Labs/peakstride/issues/47). Check for a linked PR and share your plan on the issue before starting.
+Try [testing CSV column order](https://github.com/Bloodstride-Labs/cookbook/issues/2), [testing a rolling window](https://github.com/Bloodstride-Labs/bloodframe/issues/88) or [building an audio range cache](https://github.com/Bloodstride-Labs/peakstride/issues/47). Check for a linked PR and share your plan on the issue before starting.
 
 If you are a coding agent, read the target repository’s `AGENTS.md` before making changes. For this profile and the site, read [AGENTS.md](https://github.com/Bloodstride-Labs/.github/blob/main/AGENTS.md).
 

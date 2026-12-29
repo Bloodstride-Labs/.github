@@ -11,6 +11,20 @@ Choose a task in a library you want to use. Each issue includes a starting file 
 3. Read the project README and contribution guide. Run the existing test first, then make one focused change on a branch of your fork.
 4. Use the PR template, link the issue, include your verification results and fill in the disclosure section.
 
+## Start without a compiler
+
+The [offline cookbook](https://github.com/Bloodstride-Labs/cookbook) includes a working example for every library. Use Node.js 22+ and Python 3.12+.
+
+~~~sh
+git clone https://github.com/Bloodstride-Labs/cookbook.git
+cd cookbook
+python check.py maskstride
+~~~
+
+Expect two objects and eight foreground pixels from a synthetic image. To try a complete workflow, run `node reports.mjs orders.csv output` with a new output folder. Compare the East total of 40 in the spreadsheet, document and PDF.
+
+Choose a starting point by skill. [Explain how missing sales differ from zeros](https://github.com/Bloodstride-Labs/cookbook/issues/3), [test snapshot integrity in Python](https://github.com/Bloodstride-Labs/cookbook/issues/5), or [build a downtime report with two libraries](https://github.com/Bloodstride-Labs/cookbook/issues/7).
+
 ## A first test you can run locally
 
 Try the Bloodframe table tests. No native compiler is needed for this command.
@@ -30,7 +44,7 @@ Try a camera-free tracking example, compare a streamed audio index or check an A
 | Library | Task | Skills | Start here |
 |---|---|---|---|
 | [Bloodframe](https://github.com/Bloodstride-Labs/bloodframe#readme) | [Check an all-null window between two interleaved groups](https://github.com/Bloodstride-Labs/bloodframe/issues/88) | JavaScript | [`tests/check.mjs`](https://github.com/Bloodstride-Labs/bloodframe/blob/HEAD/tests/check.mjs) |
-| [Csvstride](https://github.com/Bloodstride-Labs/csvstride#readme) | [Document cardinality limits on a streaming CSV profile](https://github.com/Bloodstride-Labs/csvstride/issues/35) | Docs | [`README.md`](https://github.com/Bloodstride-Labs/csvstride/blob/HEAD/README.md) |
+| [Cookbook](https://github.com/Bloodstride-Labs/cookbook) | [Check that reordered CSV columns give identical reports](https://github.com/Bloodstride-Labs/cookbook/issues/2) | JavaScript | [`test-reports.mjs`](https://github.com/Bloodstride-Labs/cookbook/blob/main/test-reports.mjs) |
 | [Peakstride](https://github.com/Bloodstride-Labs/peakstride#readme) | [Test a cached server response that ignores If-Match](https://github.com/Bloodstride-Labs/peakstride/issues/46) | JavaScript | [`tests/consumer.mjs`](https://github.com/Bloodstride-Labs/peakstride/blob/HEAD/tests/consumer.mjs) |
 | [Runmask](https://github.com/Bloodstride-Labs/runmask#readme) | [Test a compressed crop restored onto an offset canvas](https://github.com/Bloodstride-Labs/runmask/issues/46) | JavaScript | [`tests/check.mjs`](https://github.com/Bloodstride-Labs/runmask/blob/HEAD/tests/check.mjs) |
 | [Framegate](https://github.com/Bloodstride-Labs/framegate#readme) | [Test regional motion across a partially filled edge tile](https://github.com/Bloodstride-Labs/framegate/issues/51) | JavaScript | [`tests/wasm.mjs`](https://github.com/Bloodstride-Labs/framegate/blob/HEAD/tests/wasm.mjs) |
