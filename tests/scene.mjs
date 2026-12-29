@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict'
 import {readFile} from 'node:fs/promises'
 import {matrix, material, poses, sculpture, sizes, software} from '../site/forms.mjs'
-import {mount} from '../site/scene.mjs'
+import vm from 'node:vm'
 
 const html=await readFile('site/index.html','utf8')
 const keys=Array.from(html.matchAll(/data-group="([^"]+)"/g),match=>match[1])
@@ -31,76 +31,60 @@ for(const [index,key] of keys.entries()){
 }
 assert.ok(hashes.size>=5)
 
-function field(){
-  const tokens=new Set()
-  return {
-    classList:{add:k=>tokens.add(k),remove:k=>tokens.delete(k),contains:k=>tokens.has(k),
-      toggle(k,flag){if(flag)tokens.add(k);else tokens.delete(k)}},
-    addEventListener(k,fn){this[k]=fn},
-    setAttribute(k,v){this[k]=v},
-    getBoundingClientRect(){return {width:300,height:300,left:0,top:0}},
-    setPointerCapture(){},focus(){},scrollIntoView(){},
-    click(){this.onclick()}
-  }
+// Exercise the same planet renderer as the homepage, with a mock frame clock.
+assert.match(html,/data-view="lab"/)
+assert.match(html,/<canvas id="flare"/)
+assert.match(html,/id="motion"/)
+assert.match(html,/<script src="\.\/flare\.js"><\/script>/)
+const source=await readFile('site/flare.js','utf8')
+const motion={matches:true,addEventListener(name,fn){this[name]=fn}}
+const button={setAttribute(name,value){this[name]=value}}
+const hero={addEventListener(name,fn){this[name]=fn},
+  getBoundingClientRect(){return {left:0,top:0,width:500,height:400}}}
+let frames=0, strokes=0, spheres=0, scheduled, observe
+const ctx={
+  clearRect(){frames++},stroke(){strokes++},arc(){spheres++},
+  createRadialGradient(){return {addColorStop(){}}},
+  save(){},restore(){},beginPath(){},moveTo(){},lineTo(){},fillRect(){},clip(){},
+  translate(){},scale(){},rotate(){}
 }
-const fields=new Map()
-function byId(id){
-  if(!fields.has(id))fields.set(id,field())
-  return fields.get(id)
+const canvas={getContext:()=>ctx}
+const document={
+  body:{dataset:{view:'lab'}},
+  querySelector:name=>name==='#flare'?canvas:hero,
+  getElementById:()=>button,
+  addEventListener(name,fn){this[name]=fn}
 }
-const reduced=Object.assign(field(),{matches:true})
-const filters=keys.map(filter=>Object.assign(field(),{dataset:{filter}}))
-const groups=keys.map(group=>({dataset:{group},querySelector:()=>({textContent:group})}))
-const document=Object.assign(field(),{
-  getElementById:byId,querySelector:q=>byId(q.slice(1)),
-  querySelectorAll:q=>q.includes('button')?filters:groups
-})
-let pending=0, observe, selected, rotation
-const env={document,matchMedia:()=>reduced,location:{href:'https://example.org/?area=docs'},
-  addEventListener(){},cancelAnimationFrame(){pending=0},
-  requestAnimationFrame(fn){pending=fn;return 1},
+vm.runInNewContext(source,{
+  document,window:{matchMedia:()=>motion},devicePixelRatio:1,innerWidth:1280,
+  cancelAnimationFrame(){scheduled=null},
+  requestAnimationFrame(fn){scheduled=fn;return 1},
   IntersectionObserver:class{constructor(fn){observe=fn}observe(){}}
-}
-const canvas=field()
-mount({canvas, interval:30, render(i,m){selected=i;rotation=m},restore(){}},env)
-assert.equal(selected,3)
-assert.equal(pending,0)
-assert.equal(byId('motion')['aria-label'],'Play motion')
-byId('next-form').click()
-assert.equal(byId('area-link').href,'?area=media#projects')
-byId('next-form').click()
-assert.equal(selected,0)
-byId('prev-form').click()
-assert.equal(selected,4)
-const start=rotation
-canvas.keydown({key:'ArrowLeft',preventDefault(){}})
-assert.notDeepEqual(rotation,start)
-canvas.keydown({key:'Home',preventDefault(){}})
-assert.deepEqual(rotation,start)
-const event={pointerId:1,isPrimary:true,button:0,clientX:10,clientY:10}
-canvas.pointerdown(event)
-canvas.pointermove({...event,clientX:80})
-canvas.lostpointercapture(event)
-assert.notDeepEqual(rotation,start)
-assert.equal(pending,0)
-byId('motion').click()
-pending(1)
-pending(80)
-assert.equal(typeof pending,'function')
+})
+assert.equal(frames,1)
+assert.ok(strokes>100 && spheres>0)
+assert.equal(scheduled,null)
+assert.equal(button['aria-label'],'Play motion')
+button.onclick()
+assert.equal(button['aria-label'],'Pause motion')
+hero.pointermove({clientX:250,clientY:125})
+scheduled(100)
+scheduled(140)
+assert.equal(frames,2)
+hero.pointerleave()
 observe([{isIntersecting:false}])
-assert.equal(pending,0)
+assert.equal(scheduled,null)
 observe([{isIntersecting:true}])
-assert.equal(typeof pending,'function')
+assert.equal(typeof scheduled,'function')
 document.hidden=true
 document.visibilitychange()
-assert.equal(pending,0)
+assert.equal(scheduled,null)
 document.hidden=false
 document.visibilitychange()
-canvas.webglcontextlost({preventDefault(){}})
-assert.equal(pending,0)
-canvas.webglcontextrestored()
-assert.equal(typeof pending,'function')
-reduced.change()
-assert.equal(pending,0)
-assert.equal(byId('motion')['aria-label'],'Play motion')
-console.log('Five 3D forms, bounded silhouettes, software depth, rotation, pause and reduced motion passed')
+button.onclick()
+assert.equal(scheduled,null)
+motion.change({matches:false})
+assert.equal(typeof scheduled,'function')
+motion.change({matches:true})
+assert.equal(scheduled,null)
+console.log('Directory previews, planet rendering, motion toggle and visibility checks passed')
