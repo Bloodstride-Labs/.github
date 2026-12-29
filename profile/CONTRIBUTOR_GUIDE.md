@@ -8,7 +8,7 @@ Choose a task in a library you want to use. Each issue includes a starting file 
 
 1. Open the issue and check for an assignee, an active discussion or a linked PR. The searches above filter out assigned and linked work.
 2. Comment with the approach you want to try. If the issue is taken, choose another from the live search.
-3. Read the project README and contribution guide. Run the existing test first, then make one focused change on a branch of your fork.
+3. Read the project README and its CONTRIBUTING.md file. For profile or site changes, use the [organization contribution guide](https://github.com/Bloodstride-Labs/.github/blob/main/CONTRIBUTING.md). Run the existing test first, then make one focused change on a branch of your fork.
 4. Use the PR template, link the issue, include your verification results and fill in the disclosure section.
 
 ## Start without a compiler
@@ -21,9 +21,9 @@ cd cookbook
 python check.py maskstride
 ~~~
 
-Expect two objects and eight foreground pixels from a synthetic image. To try a complete workflow, run `node reports.mjs orders.csv output` with a new output folder. Compare the East total of 40 in the spreadsheet, document and PDF.
+Expect two objects and eight foreground pixels from a synthetic image. To try a complete workflow, run `node reports.mjs orders.csv output` with a new output folder. Compare the East total of 40 in the spreadsheet, document and PDF. For a time series example, run `node downtime.mjs incidents.json` and check why 45 reported minutes yield 35 minutes of downtime.
 
-Choose a starting point by skill. [Explain how missing sales differ from zeros](https://github.com/Bloodstride-Labs/cookbook/issues/3), [test snapshot integrity in Python](https://github.com/Bloodstride-Labs/cookbook/issues/5), or [build a downtime report with two libraries](https://github.com/Bloodstride-Labs/cookbook/issues/7).
+Choose a starting point by skill. [Explain how missing sales differ from zeros](https://github.com/Bloodstride-Labs/cookbook/issues/3), [test snapshot integrity in Python](https://github.com/Bloodstride-Labs/cookbook/issues/5), or [verify generated files in independent readers](https://github.com/Bloodstride-Labs/cookbook/issues/8).
 
 ## A first test you can run locally
 
@@ -104,7 +104,7 @@ Start by sharing an interface and a test plan on the issue. These projects build
 |---|---|---|---|
 | [Forgestride](https://github.com/Bloodstride-Labs/forgestride#readme) | [Resume a two-page workflow attempt across a Python and Node client](https://github.com/Bloodstride-Labs/forgestride/issues/40) | SDK | [`tests/test_client.py`](https://github.com/Bloodstride-Labs/forgestride/blob/HEAD/tests/test_client.py) |
 | [Maskstride](https://github.com/Bloodstride-Labs/maskstride#readme) | [Report dwell time inside a polygon for tracked objects](https://github.com/Bloodstride-Labs/maskstride/issues/59) | Python | [`process_video.py`](https://github.com/Bloodstride-Labs/maskstride/blob/HEAD/process_video.py) |
-| [Peakstride](https://github.com/Bloodstride-Labs/peakstride#readme) | [Cache recently viewed waveform windows by ETag](https://github.com/Bloodstride-Labs/peakstride/issues/47) | JavaScript | [`web/peakstride.mjs`](https://github.com/Bloodstride-Labs/peakstride/blob/HEAD/web/peakstride.mjs) |
+| [Cookbook](https://github.com/Bloodstride-Labs/cookbook#readme) | [Build a reproducible snapshot refresh command](https://github.com/Bloodstride-Labs/cookbook/issues/9) | Python | [source manifest](https://github.com/Bloodstride-Labs/cookbook/blob/main/sources.json) |
 | [Pulse ASGI](https://github.com/Bloodstride-Labs/pulse-asgi#readme) | [Support route-specific concurrency pools without splitting application lifespan](https://github.com/Bloodstride-Labs/pulse-asgi/issues/63) | Python | [`pulse_asgi/admission.py`](https://github.com/Bloodstride-Labs/pulse-asgi/blob/HEAD/pulse_asgi/admission.py) |
 | [Runmask](https://github.com/Bloodstride-Labs/runmask#readme) | [Compute overlap across a batch of offset detections without decoding the canvas](https://github.com/Bloodstride-Labs/runmask/issues/47) | Blood | [`native/lib.blood`](https://github.com/Bloodstride-Labs/runmask/blob/HEAD/native/lib.blood) |
 

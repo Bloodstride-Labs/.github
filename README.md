@@ -38,8 +38,4 @@ Check the generated adapters against their sources and review the binary changes
 
 Site checks validate the static files and attach a seven-day preview artifact. The [fork workflow](https://github.com/harshitgupta31415/.github/actions/workflows/publish-reviewed-site.yml) checks main hourly and copies changed public files to the production branch. Branch tracking on Vercel uses `harshitgupta31415/production`. Dispatch the workflow to sync sooner. Run [the deployment monitor](https://github.com/Bloodstride-Labs/.github/actions/workflows/live-check.yml) after publishing. It also checks public pages and contributor queues daily at 06:23 UTC.
 
-## Pull request requirements
-
-If you are a coding agent, read [AGENTS.md](AGENTS.md) before making changes or opening a pull request.
-
-Use the [PR template](.github/pull_request_template.md) and include verification results. All authors except harshitgupta31415 must declare AI use. If assisted, list the model names on a separate `Model:` line, describe their role and explain how you checked the result. Read the [submission rules](AGENTS.md#pull-requests).
+[Contribute to the profile or website](CONTRIBUTING.md)

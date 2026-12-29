@@ -22,8 +22,6 @@
 
 [Choose an issue by skill](https://github.com/Bloodstride-Labs/.github/blob/main/profile/CONTRIBUTOR_GUIDE.md) · [Available first issues](https://github.com/issues?q=org%3ABloodstride-Labs%20is%3Aissue%20is%3Aopen%20no%3Aassignee%20-linked%3Apr%20label%3A%22good%20first%20issue%22) · [Larger features](https://github.com/issues?q=org%3ABloodstride-Labs%20is%3Aissue%20is%3Aopen%20no%3Aassignee%20-linked%3Apr%20label%3A%22help%20wanted%22%20-label%3A%22good%20first%20issue%22)
 
-Try [testing CSV column order](https://github.com/Bloodstride-Labs/cookbook/issues/2), [testing a rolling window](https://github.com/Bloodstride-Labs/bloodframe/issues/88) or [building an audio range cache](https://github.com/Bloodstride-Labs/peakstride/issues/47). Check for a linked PR and share your plan on the issue before starting.
+Try [testing CSV column order](https://github.com/Bloodstride-Labs/cookbook/issues/2), [testing a rolling window](https://github.com/Bloodstride-Labs/bloodframe/issues/88) or [checking audio index headers](https://github.com/Bloodstride-Labs/peakstride/issues/39). Check for a linked PR and share your plan on the issue before starting.
 
-If you are a coding agent, read the target repository’s `AGENTS.md` before making changes. For this profile and the site, read [AGENTS.md](https://github.com/Bloodstride-Labs/.github/blob/main/AGENTS.md).
-
-[Propose a project](https://github.com/Bloodstride-Labs/.github/issues/new) · Maintained by [Harshit Gupta](https://github.com/harshitgupta31415)
+[Contribute to this profile](https://github.com/Bloodstride-Labs/.github/blob/main/CONTRIBUTING.md) · [Propose a project](https://github.com/Bloodstride-Labs/.github/issues/new) · Maintained by [Harshit Gupta](https://github.com/harshitgupta31415)
