@@ -29,7 +29,7 @@ Median time per full pass on one Windows x64 laptop. The JSON workflow selects a
 
 | Area | Libraries |
 | --- | --- |
-| **Systems** | [Blooddocker](https://github.com/Bloodstride-Labs/blooddocker) (Linux container engine and desktop) · [BloodKV](https://github.com/Bloodstride-Labs/bloodkv) (local RESP2 cache and CLI) |
+| **Systems** | [Blooddocker](https://github.com/Bloodstride-Labs/blooddocker) (Linux engine and desktop, [Kiri comparison](https://github.com/Bloodstride-Labs/blooddocker/tree/main/benchmarks)) · [BloodKV](https://github.com/Bloodstride-Labs/bloodkv) (local RESP2 cache, [Redis and Valkey comparison](https://github.com/Bloodstride-Labs/bloodkv/tree/main/benchmarks)) |
 | **GitHub & web services** | [Forgestride](https://github.com/Bloodstride-Labs/forgestride) (GitHub REST SDK) · [Pulse ASGI](https://github.com/Bloodstride-Labs/pulse-asgi) (Python app server) |
 | **Data & analytics** | [Bloodframe](https://github.com/Bloodstride-Labs/bloodframe) (columnar queries) · [Windowjoin](https://github.com/Bloodstride-Labs/windowjoin) (time-series joins) · [Mathstride](https://github.com/Bloodstride-Labs/mathstride) (statistics and matrices) · [Timestride](https://github.com/Bloodstride-Labs/timestride) (UTC timestamps) · [Spanstride](https://github.com/Bloodstride-Labs/spanstride) (interval coverage) |
 | **Parsing & search** | [Csvstride](https://github.com/Bloodstride-Labs/csvstride) (CSV and TSV) · [Jsonstride](https://github.com/Bloodstride-Labs/jsonstride) (JSON Pointer) · [Textstride](https://github.com/Bloodstride-Labs/textstride) (fuzzy search) |
