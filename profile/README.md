@@ -6,7 +6,7 @@
 
 ## Start contributing
 
-[Choose a first issue](https://github.com/issues?q=org%3ABloodstride-Labs%20is%3Aissue%20is%3Aopen%20no%3Aassignee%20-linked%3Apr%20label%3A%22good%20first%20issue%22) · [Find a partner](https://github.com/issues?q=org%3ABloodstride-Labs%20is%3Aissue%20is%3Aopen%20label%3A%22pair%20programming%22) · [Browse tasks in all 19 repositories](https://github.com/Bloodstride-Labs/.github/blob/main/profile/CONTRIBUTOR_GUIDE.md#choose-a-project)
+[Choose a first issue](https://github.com/issues?q=org%3ABloodstride-Labs%20is%3Aissue%20is%3Aopen%20no%3Aassignee%20-linked%3Apr%20label%3A%22good%20first%20issue%22) · [Find a partner](https://github.com/issues?q=org%3ABloodstride-Labs%20is%3Aissue%20is%3Aopen%20label%3A%22pair%20programming%22) · [Browse tasks in all 20 repositories](https://github.com/Bloodstride-Labs/.github/blob/main/profile/CONTRIBUTOR_GUIDE.md#choose-a-project)
 
 Try [testing a one-cent refund](https://github.com/Bloodstride-Labs/csvstride/issues/44) in Node.js or [checking a latency boundary](https://github.com/Bloodstride-Labs/pulse-asgi/issues/88) in Python. Prefer to work together? Pair up to [turn motion clips into video cues](https://github.com/Bloodstride-Labs/framegate/issues/64) or [keep IDs visible in wide spreadsheets](https://github.com/Bloodstride-Labs/sheetstride/issues/42). Comment on the issue with the part you want to take.
 
@@ -29,6 +29,7 @@ Median time per full pass on one Windows x64 laptop. The JSON workflow selects a
 
 | Area | Libraries |
 | --- | --- |
+| **Containers** | [Blooddocker](https://github.com/Bloodstride-Labs/blooddocker) (experimental Linux container engine and local Docker API) |
 | **GitHub & web services** | [Forgestride](https://github.com/Bloodstride-Labs/forgestride) (GitHub REST SDK) · [Pulse ASGI](https://github.com/Bloodstride-Labs/pulse-asgi) (Python app server) |
 | **Data & analytics** | [Bloodframe](https://github.com/Bloodstride-Labs/bloodframe) (columnar queries) · [Windowjoin](https://github.com/Bloodstride-Labs/windowjoin) (time-series joins) · [Mathstride](https://github.com/Bloodstride-Labs/mathstride) (statistics and matrices) · [Timestride](https://github.com/Bloodstride-Labs/timestride) (UTC timestamps) · [Spanstride](https://github.com/Bloodstride-Labs/spanstride) (interval coverage) |
 | **Parsing & search** | [Csvstride](https://github.com/Bloodstride-Labs/csvstride) (CSV and TSV) · [Jsonstride](https://github.com/Bloodstride-Labs/jsonstride) (JSON Pointer) · [Textstride](https://github.com/Bloodstride-Labs/textstride) (fuzzy search) |
