@@ -2,6 +2,8 @@
 
 This repository hosts the [organization profile](profile/README.md), the [website](https://bloodstride-labs.vercel.app/) and the [project roadmap](PROJECTS.md).
 
+[Find a first issue or a programming partner](profile/CONTRIBUTOR_GUIDE.md#choose-a-project) · [Contributing guidelines](CONTRIBUTING.md)
+
 ## Measured workflows
 
 | Recorded workload | Updated build | Reference | Throughput ratio | Rounds ahead |
