@@ -11,6 +11,12 @@ Choose a task in a library you want to use. Each issue includes a starting file 
 3. Read the project README and its CONTRIBUTING.md file. For profile or site changes, use the [organization contribution guide](https://github.com/Bloodstride-Labs/.github/blob/main/CONTRIBUTING.md). Run the existing test first, then make one focused change on a branch of your fork.
 4. Use the PR template, link the issue, include your verification results and fill in the disclosure section.
 
+## Work with a partner
+
+Browse [open pairing tasks](https://github.com/issues?q=org%3ABloodstride-Labs%20is%3Aopen%20is%3Aissue%20label%3A%22pair%20programming%22). Reply on an issue with the part you want to tackle. Agree on the interface, a test case and who will open the PR. For example, one person can build a local file preview while the other checks that changing files closes the previous stream.
+
+Keep individual commits under their authors’ names. When you write a change together, confirm both names and preferred GitHub-linked email addresses, then [record joint authorship](https://docs.github.com/en/pull-requests/how-tos/commit-changes/creating-a-commit-with-multiple-authors). A GitHub no-reply address works. Keep private addresses out of issue comments. Before merging, check the credit on the commit page and preserve it if squashing.
+
 ## Start without a compiler
 
 The [offline cookbook](https://github.com/Bloodstride-Labs/cookbook) includes a working example for every library. Use Node.js 22+ and Python 3.12+.
