@@ -62,7 +62,8 @@ Use the left task for a small, independent change. Each pairing issue gives two 
 
 | Repository | First issue | Work with a partner |
 | --- | --- | --- |
-| [Blooddocker](https://github.com/Bloodstride-Labs/blooddocker#readme) | [Check command arguments](https://github.com/Bloodstride-Labs/blooddocker/issues/2) · Blood | [Read the last N log lines](https://github.com/Bloodstride-Labs/blooddocker/issues/3) · Blood + Linux |
+| [Blooddocker](https://github.com/Bloodstride-Labs/blooddocker#readme) | [Check command arguments](https://github.com/Bloodstride-Labs/blooddocker/issues/2) · Blood | [Refresh desktop resources](https://github.com/Bloodstride-Labs/blooddocker/issues/8) · Blood + Linux |
+| [BloodKV](https://github.com/Bloodstride-Labs/bloodkv#readme) | [Check duplicate keys](https://github.com/Bloodstride-Labs/bloodkv/issues/2) · Python | [Implement atomic MSET](https://github.com/Bloodstride-Labs/bloodkv/issues/3) · Blood + Python |
 | [Pulse ASGI](https://github.com/Bloodstride-Labs/pulse-asgi#readme) | [Check the 10 s cutoff](https://github.com/Bloodstride-Labs/pulse-asgi/issues/88) · Python | [Gate deployments on p99](https://github.com/Bloodstride-Labs/pulse-asgi/issues/89) · Python + CLI |
 | [Forgestride](https://github.com/Bloodstride-Labs/forgestride#readme) | [Stop asset pagination early](https://github.com/Bloodstride-Labs/forgestride/issues/48) · Node.js | [Diff workflow attempts](https://github.com/Bloodstride-Labs/forgestride/issues/49) · Python + JS |
 
