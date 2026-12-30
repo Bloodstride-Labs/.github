@@ -2,7 +2,13 @@
 
 <p align="center">Open-source libraries built in <a href="https://github.com/anomalyco/blood">Blood</a> for working with data, documents, media and web APIs.</p>
 
-<p align="center"><a href="https://bloodstride-labs.vercel.app/#projects">Try 17 workbenches</a> · <a href="https://bloodstride-labs.vercel.app/workflows/">Report Lab</a> · <a href="https://github.com/Bloodstride-Labs/.github/blob/main/profile/CONTRIBUTOR_GUIDE.md">Find a task</a> · <a href="https://bloodstride-labs.vercel.app/#measurements">Benchmarks</a> · <a href="https://bloodstride-labs.vercel.app/validation/">Release checks</a> · <a href="https://github.com/Bloodstride-Labs/.github/blob/main/PROJECTS.md">Roadmap</a></p>
+<p align="center"><a href="https://bloodstride-labs.vercel.app/#projects">Try 17 workbenches</a> · <a href="https://bloodstride-labs.vercel.app/workflows/">Report Lab</a> · <a href="https://bloodstride-labs.vercel.app/#measurements">Benchmarks</a> · <a href="https://bloodstride-labs.vercel.app/validation/">Release checks</a> · <a href="https://github.com/Bloodstride-Labs/.github/blob/main/PROJECTS.md">Roadmap</a></p>
+
+## Start contributing
+
+[Choose a first issue](https://github.com/issues?q=org%3ABloodstride-Labs%20is%3Aissue%20is%3Aopen%20no%3Aassignee%20-linked%3Apr%20label%3A%22good%20first%20issue%22) · [Find a partner](https://github.com/issues?q=org%3ABloodstride-Labs%20is%3Aissue%20is%3Aopen%20label%3A%22pair%20programming%22) · [Browse tasks in all 19 repositories](https://github.com/Bloodstride-Labs/.github/blob/main/profile/CONTRIBUTOR_GUIDE.md#choose-a-project)
+
+Try [testing a one-cent refund](https://github.com/Bloodstride-Labs/csvstride/issues/44) in Node.js or [checking a latency boundary](https://github.com/Bloodstride-Labs/pulse-asgi/issues/88) in Python. Prefer to work together? Pair up to [turn motion clips into video cues](https://github.com/Bloodstride-Labs/framegate/issues/64) or [keep IDs visible in wide spreadsheets](https://github.com/Bloodstride-Labs/sheetstride/issues/42). Comment on the issue with the part you want to take.
 
 ## Measured workflows
 
@@ -28,11 +34,5 @@ Median time per full pass on one Windows x64 laptop. The JSON workflow selects a
 | **Parsing & search** | [Csvstride](https://github.com/Bloodstride-Labs/csvstride) (CSV and TSV) · [Jsonstride](https://github.com/Bloodstride-Labs/jsonstride) (JSON Pointer) · [Textstride](https://github.com/Bloodstride-Labs/textstride) (fuzzy search) |
 | **Documents** | [Sheetstride](https://github.com/Bloodstride-Labs/sheetstride) (Excel tables) · [Docstride](https://github.com/Bloodstride-Labs/docstride) (Word reports) · [Pagestride](https://github.com/Bloodstride-Labs/pagestride) (PDF export) |
 | **Vision & audio** | [Maskstride](https://github.com/Bloodstride-Labs/maskstride) (segmentation) · [Runmask](https://github.com/Bloodstride-Labs/runmask) (mask encoding) · [Framegate](https://github.com/Bloodstride-Labs/framegate) (frame differences) · [Peakstride](https://github.com/Bloodstride-Labs/peakstride) (waveforms) |
-
-## Start contributing
-
-[Choose an issue by skill](https://github.com/Bloodstride-Labs/.github/blob/main/profile/CONTRIBUTOR_GUIDE.md) · [Available first issues](https://github.com/issues?q=org%3ABloodstride-Labs%20is%3Aissue%20is%3Aopen%20no%3Aassignee%20-linked%3Apr%20label%3A%22good%20first%20issue%22) · [Larger features](https://github.com/issues?q=org%3ABloodstride-Labs%20is%3Aissue%20is%3Aopen%20no%3Aassignee%20-linked%3Apr%20label%3A%22help%20wanted%22%20-label%3A%22good%20first%20issue%22)
-
-Try [testing CSV column order](https://github.com/Bloodstride-Labs/cookbook/issues/2), [testing a rolling window](https://github.com/Bloodstride-Labs/bloodframe/issues/88) or [checking audio index headers](https://github.com/Bloodstride-Labs/peakstride/issues/39). Check for a linked PR and share your plan on the issue before starting.
 
 [Contribute to this profile](https://github.com/Bloodstride-Labs/.github/blob/main/CONTRIBUTING.md) · [Propose a project](https://github.com/Bloodstride-Labs/.github/issues/new) · Maintained by [Harshit Gupta](https://github.com/harshitgupta31415)
